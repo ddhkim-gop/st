@@ -8628,7 +8628,7 @@ window.__STATIC_DATA__ = {
           "weight": "220",
           "years_exp": 6,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "search_rank": 36
         },
         {
@@ -12170,7 +12170,7 @@ window.__STATIC_DATA__ = {
         {
           "name": "Jaleel McLaughlin",
           "position": "RB",
-          "team": "CLE"
+          "team": null
         }
       ],
       "faab": 0,
@@ -13443,7 +13443,7 @@ window.__STATIC_DATA__ = {
         {
           "name": "Jaleel McLaughlin",
           "position": "RB",
-          "team": "CLE"
+          "team": null
         }
       ],
       "dropped": [],
