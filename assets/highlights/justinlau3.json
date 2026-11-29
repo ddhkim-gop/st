@@ -4,6 +4,27 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://x.com/nyjets/status/2127120092865417697",
+      "player": "Adonai Mitchell",
+      "meta": "WR \u00b7 NYJ",
+      "date": "2026-11-29",
+      "author": "nyjets",
+      "text": "on the m\ud83c\udfafney to Adonai Mitchell for the TD\n\n\ud83d\udcfa: #NYJvsMIA on @NFLonCBS | @paramountplus",
+      "verified": true,
+      "faves": 146,
+      "secs": 23,
+      "game_id": "401873089",
+      "game_time": "Q2 6:18",
+      "play_key": "401873089:4018730891678",
+      "played_at": "2026-11-29T19:16:51Z",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2127119801256390656/img/1HVRIDdd1BPfHJA8.jpg",
+      "published": "2026-11-29T19:18:44Z",
+      "video": "https://video.twimg.com/amplify_video/2127119801256390656/vid/avc1/1920x1080/WkqQ1Wc0BAO296tD.mp4",
+      "author_name": "New York Jets",
+      "avatar": "",
+      "author_verified": true
+    },
+    {
       "url": "https://x.com/NFL/status/2126079894539141157",
       "player": "George Pickens",
       "meta": "WR \u00b7 DAL",

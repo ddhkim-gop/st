@@ -4,6 +4,27 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://www.youtube.com/shorts/2WpomrU8lvQ",
+      "player": "Kirk Cousins",
+      "meta": "QB \u00b7 MIN",
+      "date": "2026-11-29",
+      "author": "Vikings",
+      "text": "Kirk Cousins finds T.J. Hockenson for a TOUCHDOWN \ud83d\ude4c | \ud83d\udcfa: NFL on FOX",
+      "verified": true,
+      "faves": 115,
+      "secs": 20,
+      "game_id": "401873084",
+      "game_time": "Q1 4:47",
+      "play_key": "401873084:401873084628",
+      "played_at": "2026-11-29T18:23:01Z",
+      "poster": "https://i.ytimg.com/vi/2WpomrU8lvQ/hqdefault.jpg",
+      "published": "2026-11-29T18:42:09Z",
+      "youtube": "2WpomrU8lvQ",
+      "author_name": "Minnesota Vikings",
+      "avatar": "",
+      "author_verified": true
+    },
+    {
       "url": "https://www.espn.com/video/clip/_/id/50613822/dk-metcalf-makes-nice-td-snag",
       "player": "DK Metcalf",
       "meta": "WR \u00b7 PIT",
