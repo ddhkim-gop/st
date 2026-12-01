@@ -7315,7 +7315,7 @@ window.__STATIC_DATA__ = {
           "years_exp": 3,
           "status": "Active",
           "injury_status": null,
-          "search_rank": 471
+          "search_rank": 473
         },
         {
           "player_id": "NYJ",
@@ -7486,7 +7486,7 @@ window.__STATIC_DATA__ = {
           "years_exp": 11,
           "status": "Active",
           "injury_status": null,
-          "search_rank": 104
+          "search_rank": 105
         },
         {
           "player_id": "4046",
@@ -7777,7 +7777,7 @@ window.__STATIC_DATA__ = {
           "years_exp": 2,
           "status": "Active",
           "injury_status": "Out",
-          "search_rank": 176
+          "search_rank": 177
         },
         {
           "player_id": "11620",
@@ -7792,7 +7792,7 @@ window.__STATIC_DATA__ = {
           "years_exp": 2,
           "status": "Active",
           "injury_status": null,
-          "search_rank": 63
+          "search_rank": 65
         },
         {
           "player_id": "11792",
@@ -7927,7 +7927,7 @@ window.__STATIC_DATA__ = {
           "years_exp": 6,
           "status": "Inactive",
           "injury_status": "IR",
-          "search_rank": 29
+          "search_rank": 27
         },
         {
           "player_id": "7567",
@@ -7941,7 +7941,7 @@ window.__STATIC_DATA__ = {
           "weight": "200",
           "years_exp": 5,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 86
         },
         {
@@ -8001,7 +8001,7 @@ window.__STATIC_DATA__ = {
           "weight": "207",
           "years_exp": 4,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 13
         },
         {
@@ -8098,7 +8098,7 @@ window.__STATIC_DATA__ = {
           "years_exp": 2,
           "status": "Active",
           "injury_status": null,
-          "search_rank": 22
+          "search_rank": 20
         },
         {
           "player_id": "12514",
@@ -8479,7 +8479,7 @@ window.__STATIC_DATA__ = {
           "years_exp": 1,
           "status": "Active",
           "injury_status": null,
-          "search_rank": 48
+          "search_rank": 49
         },
         {
           "player_id": "12545",
@@ -8524,7 +8524,7 @@ window.__STATIC_DATA__ = {
           "years_exp": 0,
           "status": "Active",
           "injury_status": null,
-          "search_rank": 162
+          "search_rank": 161
         },
         {
           "player_id": "1373",
@@ -8749,7 +8749,7 @@ window.__STATIC_DATA__ = {
           "years_exp": 3,
           "status": "Active",
           "injury_status": null,
-          "search_rank": 63
+          "search_rank": 65
         },
         {
           "player_id": "HOU",
@@ -8818,21 +8818,6 @@ window.__STATIC_DATA__ = {
           "search_rank": 19
         },
         {
-          "player_id": "11631",
-          "espn_id": null,
-          "name": "Brian Thomas Jr.",
-          "position": "WR",
-          "team": "JAX",
-          "birth_date": "2002-10-08",
-          "college": "LSU",
-          "height": "74",
-          "weight": "209",
-          "years_exp": 2,
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 75
-        },
-        {
           "player_id": "1166",
           "espn_id": 14880,
           "name": "Kirk Cousins",
@@ -8875,7 +8860,7 @@ window.__STATIC_DATA__ = {
           "years_exp": 1,
           "status": "Active",
           "injury_status": "Questionable",
-          "search_rank": 383
+          "search_rank": 385
         },
         {
           "player_id": "12512",
@@ -8966,21 +8951,6 @@ window.__STATIC_DATA__ = {
           "status": "Active",
           "injury_status": "Questionable",
           "search_rank": 156
-        },
-        {
-          "player_id": "13424",
-          "espn_id": null,
-          "name": "Seth McGowan",
-          "position": "RB",
-          "team": "IND",
-          "birth_date": "2001-10-23",
-          "college": "Kentucky",
-          "height": "72",
-          "weight": "223",
-          "years_exp": 0,
-          "status": "Active",
-          "injury_status": "Out",
-          "search_rank": 375
         },
         {
           "player_id": "2505",
@@ -9547,7 +9517,7 @@ window.__STATIC_DATA__ = {
           "years_exp": 3,
           "status": "Active",
           "injury_status": null,
-          "search_rank": 127
+          "search_rank": 125
         },
         {
           "player_id": "11563",
@@ -10109,6 +10079,50 @@ window.__STATIC_DATA__ = {
     }
   ],
   "transactions": [
+    {
+      "season": "2026",
+      "week": 12,
+      "created": "Dec 1, 2026 • 5:37 AM PT",
+      "transaction_id": "1433486185430274048",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "avocadoshake"
+      ],
+      "added": [],
+      "dropped": [
+        {
+          "name": "Seth McGowan",
+          "position": "RB",
+          "team": "IND"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 12,
+      "created": "Dec 1, 2026 • 5:28 AM PT",
+      "transaction_id": "1433483868777771008",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "avocadoshake"
+      ],
+      "added": [],
+      "dropped": [
+        {
+          "name": "Brian Thomas Jr.",
+          "position": "WR",
+          "team": "JAX"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
     {
       "season": "2026",
       "week": 12,
@@ -29470,67 +29484,67 @@ window.__STATIC_DATA__ = {
     "2026": [
       {
         "name": "avocadoshake",
-        "wins": 8,
+        "wins": 9,
         "losses": 3,
         "ties": 0,
-        "pf": 2381.3,
-        "pa": 2277.46
+        "pf": 2647.18,
+        "pa": 2496.62
       },
       {
         "name": "ochen07",
         "wins": 7,
-        "losses": 4,
+        "losses": 5,
         "ties": 0,
-        "pf": 2513.52,
-        "pa": 2380.28
+        "pf": 2732.68,
+        "pa": 2646.16
       },
       {
         "name": "paddleham",
         "wins": 7,
-        "losses": 4,
+        "losses": 5,
         "ties": 0,
-        "pf": 2366.48,
-        "pa": 2307.74
+        "pf": 2612.32,
+        "pa": 2573.76
       },
       {
         "name": "churlz98",
         "wins": 7,
-        "losses": 4,
+        "losses": 5,
         "ties": 0,
-        "pf": 2303.78,
-        "pa": 2275.72
+        "pf": 2537.08,
+        "pa": 2543.36
       },
       {
         "name": "ddhk",
-        "wins": 5,
+        "wins": 6,
         "losses": 6,
         "ties": 0,
-        "pf": 2398.84,
-        "pa": 2383.36
+        "pf": 2666.48,
+        "pa": 2616.66
       },
       {
         "name": "edelgreco30",
-        "wins": 4,
+        "wins": 5,
         "losses": 7,
         "ties": 0,
-        "pf": 2336.16,
-        "pa": 2335.5
+        "pf": 2602.18,
+        "pa": 2581.34
       },
       {
         "name": "rat444",
-        "wins": 4,
+        "wins": 5,
         "losses": 7,
         "ties": 0,
-        "pf": 2322.26,
-        "pa": 2375.5
+        "pf": 2494.2,
+        "pa": 2522.84
       },
       {
         "name": "justinlau3",
         "wins": 2,
-        "losses": 9,
+        "losses": 10,
         "ties": 0,
-        "pf": 2283.18,
-        "pa": 2569.96
+        "pf": 2430.52,
+        "pa": 2741.9
       }
     ]
   },
