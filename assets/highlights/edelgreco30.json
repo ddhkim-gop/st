@@ -4,6 +4,25 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://www.espn.com/video/clip/_/id/50649474/chuba-hubbard-finds-pay-dirt-huge-gain-red-zone",
+      "player": "Chuba Hubbard",
+      "meta": "RB \u00b7 CAR",
+      "date": "2026-12-01",
+      "author": "ESPN",
+      "text": "Chuba Hubbard finds pay dirt after a huge gain into the red zone",
+      "verified": true,
+      "faves": 0,
+      "secs": 0,
+      "espn_game": "401873094",
+      "game_id": "401873094",
+      "game_time": "Q2 12:35",
+      "play_key": "401873094:4018730941007",
+      "played_at": "2026-12-01T01:52:41Z",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1201/de6dad75-b803-419c-8e45-6f5005330154/de6dad75-b803-419c-8e45-6f5005330154.jpg",
+      "published": "2026-12-01T02:00:07Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1201/de6dad75-b803-419c-8e45-6f5005330154/de6dad75-b803-419c-8e45-6f5005330154.mp4"
+    },
+    {
       "url": "https://x.com/NFLonFOX/status/2127185864531022133",
       "player": "Mike Evans",
       "meta": "WR \u00b7 SF",
