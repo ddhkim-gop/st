@@ -6998,8 +6998,8 @@ window.__STATIC_DATA__ = {
           "height": "72",
           "weight": "216",
           "years_exp": 2,
-          "status": "Inactive",
-          "injury_status": "IR",
+          "status": "Active",
+          "injury_status": null,
           "search_rank": 88
         },
         {
@@ -7014,7 +7014,7 @@ window.__STATIC_DATA__ = {
           "weight": "220",
           "years_exp": 2,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 73
         },
         {
@@ -7380,7 +7380,7 @@ window.__STATIC_DATA__ = {
           "weight": "226",
           "years_exp": 2,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 22
         },
         {
@@ -7410,7 +7410,7 @@ window.__STATIC_DATA__ = {
           "weight": "200",
           "years_exp": 2,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 27
         },
         {
@@ -7440,7 +7440,7 @@ window.__STATIC_DATA__ = {
           "weight": "191",
           "years_exp": 1,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 118
         },
         {
@@ -7470,7 +7470,7 @@ window.__STATIC_DATA__ = {
           "weight": "190",
           "years_exp": 0,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 111
         },
         {
@@ -7590,7 +7590,7 @@ window.__STATIC_DATA__ = {
           "weight": "230",
           "years_exp": 7,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 42
         },
         {
@@ -7821,7 +7821,7 @@ window.__STATIC_DATA__ = {
           "weight": "196",
           "years_exp": 1,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 175
         },
         {
@@ -7940,8 +7940,8 @@ window.__STATIC_DATA__ = {
           "height": "69",
           "weight": "200",
           "years_exp": 5,
-          "status": "Active",
-          "injury_status": "Questionable",
+          "status": "Inactive",
+          "injury_status": "IR",
           "search_rank": 86
         },
         {
@@ -8001,7 +8001,7 @@ window.__STATIC_DATA__ = {
           "weight": "207",
           "years_exp": 4,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 13
         },
         {
@@ -8142,7 +8142,7 @@ window.__STATIC_DATA__ = {
           "weight": "231",
           "years_exp": 12,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 60
         },
         {
@@ -8187,7 +8187,7 @@ window.__STATIC_DATA__ = {
           "weight": "256",
           "years_exp": 8,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": "Doubtful",
           "search_rank": 94
         },
         {
@@ -8874,7 +8874,7 @@ window.__STATIC_DATA__ = {
           "weight": "225",
           "years_exp": 1,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 385
         },
         {
@@ -8953,21 +8953,6 @@ window.__STATIC_DATA__ = {
           "search_rank": 199
         },
         {
-          "player_id": "13301",
-          "espn_id": null,
-          "name": "Antonio Williams",
-          "position": "WR",
-          "team": "WAS",
-          "birth_date": "2004-07-14",
-          "college": "Clemson",
-          "height": "71",
-          "weight": "195",
-          "years_exp": 0,
-          "status": "Active",
-          "injury_status": "Doubtful",
-          "search_rank": 156
-        },
-        {
           "player_id": "13322",
           "espn_id": null,
           "name": "Sam Roush",
@@ -8983,19 +8968,19 @@ window.__STATIC_DATA__ = {
           "search_rank": 630
         },
         {
-          "player_id": "2505",
-          "espn_id": 2576925,
-          "name": "Darren Waller",
+          "player_id": "13421",
+          "espn_id": null,
+          "name": "Eli Raridon",
           "position": "TE",
-          "team": "CAR",
-          "birth_date": "1992-09-13",
-          "college": "Georgia Tech",
+          "team": "NE",
+          "birth_date": "2004-02-12",
+          "college": "Notre Dame",
           "height": "78",
-          "weight": "238",
-          "years_exp": 11,
+          "weight": "245",
+          "years_exp": 0,
           "status": "Active",
           "injury_status": null,
-          "search_rank": 355
+          "search_rank": 363
         },
         {
           "player_id": "3294",
@@ -9069,7 +9054,7 @@ window.__STATIC_DATA__ = {
           "weight": "200",
           "years_exp": 7,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 77
         },
         {
@@ -9225,7 +9210,7 @@ window.__STATIC_DATA__ = {
           "weight": "241",
           "years_exp": 1,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 63
         },
         {
@@ -9285,7 +9270,7 @@ window.__STATIC_DATA__ = {
           "weight": "253",
           "years_exp": 10,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 652
         },
         {
@@ -9681,7 +9666,7 @@ window.__STATIC_DATA__ = {
           "weight": "192",
           "years_exp": 0,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 61
         },
         {
@@ -10109,6 +10094,56 @@ window.__STATIC_DATA__ = {
     }
   ],
   "transactions": [
+    {
+      "season": "2026",
+      "week": 13,
+      "created": "Dec 2, 2026 • 4:04 PM PT",
+      "transaction_id": "1434006397908975616",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "avocadoshake"
+      ],
+      "added": [
+        {
+          "name": "Eli Raridon",
+          "position": "TE",
+          "team": "NE"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Darren Waller",
+          "position": "TE",
+          "team": "CAR"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 13,
+      "created": "Dec 2, 2026 • 3:57 PM PT",
+      "transaction_id": "1434004679993339904",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "avocadoshake"
+      ],
+      "added": [],
+      "dropped": [
+        {
+          "name": "Antonio Williams",
+          "position": "WR",
+          "team": "WAS"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
     {
       "season": "2026",
       "week": 13,
