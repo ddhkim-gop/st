@@ -1,6 +1,6 @@
 {
   "team": "avocadoshake",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -43,27 +43,6 @@
       "video": "https://video.twimg.com/amplify_video/2127598472064806912/vid/avc1/1920x1080/xCSclVwHrl7JJosO.mp4",
       "author_name": "Tampa Bay Buccaneers",
       "avatar": "",
-      "author_verified": true
-    },
-    {
-      "url": "https://x.com/NFL/status/2127238146635300909",
-      "player": "Fernando Mendoza",
-      "meta": "QB \u00b7 LV",
-      "date": "2026-11-30",
-      "author": "NFL",
-      "text": "Fernando Mendoza connects with Michael Mayer in the end zone!\n\nLVvsCLE on NBC/Peacock\nStream on @NFLPlus",
-      "verified": true,
-      "faves": 2522,
-      "secs": 16,
-      "game_id": "401873086",
-      "game_time": "Q3 13:21",
-      "play_key": "401873086:4018730862258",
-      "played_at": "2026-11-30T03:06:29Z",
-      "poster": "https://pbs.twimg.com/amplify_video_thumb/2127238024216100864/img/Va0U4UUXTCR8JYsA.jpg",
-      "published": "2026-11-30T03:07:50Z",
-      "video": "https://video.twimg.com/amplify_video/2127238024216100864/vid/avc1/1920x1080/E0WSXjcbXl0iyBb2.mp4",
-      "author_name": "NFL",
-      "avatar": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_normal.jpg",
       "author_verified": true
     },
     {
@@ -124,6 +103,48 @@
       "published": "2026-11-29T22:20:45Z",
       "video": "https://video.twimg.com/amplify_video/2127165361518694400/vid/avc1/1920x1080/IW798-__ImYKMv00.mp4",
       "author_name": "New England Patriots",
+      "avatar": "",
+      "author_verified": true
+    },
+    {
+      "url": "https://x.com/Jaguars/status/2127140729872932999",
+      "player": "Cam Little",
+      "meta": "K \u00b7 JAX",
+      "date": "2026-11-29",
+      "author": "Jaguars",
+      "text": "Cam Little makes it 34-20\n\n#TENvsJAX",
+      "verified": true,
+      "faves": 109,
+      "secs": 8,
+      "game_id": "401873090",
+      "game_time": "Q4 7:28",
+      "play_key": "401873090:4018730903740",
+      "played_at": "2026-11-29T20:40:15Z",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2088683839442788352/img/XISorwuu9TI2iLQz.jpg",
+      "published": "2026-11-29T20:40:45Z",
+      "video": "https://video.twimg.com/amplify_video/2088683839442788352/vid/avc1/1080x1080/TVU0iXBt1PcfWNvo.mp4",
+      "author_name": "Jacksonville Jaguars",
+      "avatar": "https://pbs.twimg.com/profile_images/2117679003343396864/74pm70W2_normal.jpg",
+      "author_verified": true
+    },
+    {
+      "url": "https://www.youtube.com/shorts/gcHyUfxfurM",
+      "player": "Cam Ward",
+      "meta": "QB \u00b7 TEN",
+      "date": "2026-11-29",
+      "author": "Titans",
+      "text": "Elic with a diving catch for the TD\ud83d\udcfa: @NFLonFOX",
+      "verified": true,
+      "faves": 73,
+      "secs": 41,
+      "game_id": "401873090",
+      "game_time": "Q3 7:56",
+      "play_key": "401873090:4018730902759",
+      "played_at": "2026-11-29T19:59:56Z",
+      "poster": "https://i.ytimg.com/vi/gcHyUfxfurM/hqdefault.jpg",
+      "published": "2026-11-29T20:05:47Z",
+      "youtube": "gcHyUfxfurM",
+      "author_name": "Tennessee Titans",
       "avatar": "",
       "author_verified": true
     },
@@ -311,6 +332,19 @@
       "author_verified": true
     },
     {
+      "url": "https://x.com/rannyxkmj/status/2097884866348216770",
+      "player": "Eli Raridon",
+      "meta": "TE \u00b7 NE",
+      "date": "2026-12-03",
+      "author": "rannyxkmj",
+      "text": "Eli Raridon & Drake Maye - 2-yard TD catch in NFL debut, first TD of the 2026 season vs SEA (NE #82, ref signals TD, NE 0-0 1st & Goal, NBC, watched)",
+      "verified": true,
+      "faves": 0,
+      "secs": 0,
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2097854363138129920/img/OelPyqX03hZUtBIM.jpg?name=orig",
+      "video": "https://video.twimg.com/amplify_video/2097854363138129920/vid/avc1/1920x1080/-r33PWfiu9ui8OZ3.mp4?tag=29"
+    },
+    {
       "url": "https://x.com/NFL/status/2127583177174884583",
       "player": "Bucky Irving",
       "meta": "RB \u00b7 TB",
@@ -326,21 +360,6 @@
       "author_name": "NFL",
       "avatar": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_normal.jpg",
       "author_verified": true
-    },
-    {
-      "url": "https://www.espn.com/video/clip/_/id/50641720/mendoza-gets-first-win-raiders-beat-browns-road",
-      "player": "Fernando Mendoza",
-      "meta": "QB \u00b7 LV",
-      "date": "2026-11-30",
-      "author": "ESPN",
-      "text": "Mendoza gets first win as the Raiders beat the Browns on the road",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873086",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1130/3915c8bc-9fec-487c-82df-83c74f8155a1/3915c8bc-9fec-487c-82df-83c74f8155a1.jpg",
-      "published": "2026-11-30T04:39:00Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1130/3915c8bc-9fec-487c-82df-83c74f8155a1/3915c8bc-9fec-487c-82df-83c74f8155a1.mp4"
     },
     {
       "url": "https://www.espn.com/video/clip/_/id/50636049/ravens-pull-trick-play-big-gain-justice-hill",
