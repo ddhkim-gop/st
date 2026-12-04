@@ -4863,6 +4863,26 @@
   "published": "2026-12-01T04:10:49Z",
   "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1201/28aea26f-3ac8-4b02-b243-d5cd30966b0e/28aea26f-3ac8-4b02-b243-d5cd30966b0e.mp4"
  },
+ "https://www.espn.com/video/clip/_/id/50680126/pat-mahomes-tosses-early-pick-kamren-kinchen": {
+  "espn_game": "401873096",
+  "game_id": "401873096",
+  "game_time": "Q1 0:17",
+  "play_key": "401873096:401873096955",
+  "played_at": "2026-12-04T01:51:33Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1204/ed99f078-72b8-4e25-a9ac-bbcef5258cac/ed99f078-72b8-4e25-a9ac-bbcef5258cac.jpg",
+  "published": "2026-12-04T01:51:17Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1204/ed99f078-72b8-4e25-a9ac-bbcef5258cac/ed99f078-72b8-4e25-a9ac-bbcef5258cac.mp4"
+ },
+ "https://www.espn.com/video/clip/_/id/50680441/matthew-stafford-fires-max-klare-rams-td": {
+  "espn_game": "401873096",
+  "game_id": "401873096",
+  "game_time": "Q2 8:36",
+  "play_key": "401873096:4018730961346",
+  "played_at": "2026-12-04T02:08:53Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1204/000857e7-c708-4739-af3b-28a6ef49662c/000857e7-c708-4739-af3b-28a6ef49662c.jpg",
+  "published": "2026-12-04T02:20:38Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1204/000857e7-c708-4739-af3b-28a6ef49662c/000857e7-c708-4739-af3b-28a6ef49662c.mp4"
+ },
  "https://www.youtube.com/shorts/-9mLHMkLMRw": {
   "poster": "https://i.ytimg.com/vi/-9mLHMkLMRw/hqdefault.jpg",
   "published": "2026-09-21T18:33:52Z",
@@ -7128,6 +7148,15 @@
   "poster": "https://i.ytimg.com/vi/NZJNGQ3hmuU/hqdefault.jpg",
   "published": "2026-10-02T16:47:06Z",
   "youtube": "NZJNGQ3hmuU"
+ },
+ "https://www.youtube.com/shorts/NdFjY9Q3o-o": {
+  "game_id": "401873096",
+  "game_time": "Q4 10:55",
+  "play_key": "401873096:4018730963451",
+  "played_at": "2026-12-04T03:37:26Z",
+  "poster": "https://i.ytimg.com/vi/NdFjY9Q3o-o/hqdefault.jpg",
+  "published": "2026-12-04T03:56:38Z",
+  "youtube": "NdFjY9Q3o-o"
  },
  "https://www.youtube.com/shorts/NiKchhnHVMI": {
   "poster": "https://i.ytimg.com/vi/NiKchhnHVMI/hqdefault.jpg",
@@ -9909,6 +9938,11 @@
   "poster": "https://i.ytimg.com/vi/rJbeebhcHhU/hqdefault.jpg",
   "published": "2026-11-20T02:21:32Z",
   "youtube": "rJbeebhcHhU"
+ },
+ "https://www.youtube.com/shorts/rKhuRWwZ35g": {
+  "poster": "https://i.ytimg.com/vi/rKhuRWwZ35g/hqdefault.jpg",
+  "published": "2026-12-04T04:46:52Z",
+  "youtube": "rKhuRWwZ35g"
  },
  "https://www.youtube.com/shorts/rU05qavcTSQ": {
   "poster": "https://i.ytimg.com/vi/rU05qavcTSQ/hqdefault.jpg",
@@ -17961,6 +17995,16 @@
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2128693148339810305/img/HNVS-e3H89GiHlul.jpg",
   "published": "2026-12-04T03:30:10Z",
   "video": "https://video.twimg.com/amplify_video/2128693148339810305/vid/avc1/1920x1080/E2naDIK3CDLJ_8gV.mp4"
+ },
+ "https://x.com/NFL/status/2128697012493357388": {
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2128696876887412736/img/tYlUPHezkM6Im-sB.jpg",
+  "published": "2026-12-04T03:44:51Z",
+  "video": "https://video.twimg.com/amplify_video/2128696876887412736/vid/avc1/1920x1080/hfqjtmfFUIEQD6oc.mp4"
+ },
+ "https://x.com/NFL/status/2128697721091764609": {
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2128697611112882176/img/SKf9XYl-pYEeEGYC.jpg",
+  "published": "2026-12-04T03:47:40Z",
+  "video": "https://video.twimg.com/amplify_video/2128697611112882176/vid/avc1/1920x1080/D2XpoFDbYBzTXfUF.mp4"
  },
  "https://x.com/NFLBrasil/status/2093514185812431184": {
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2093514163834269696/img/j7GWyppCmf8GOls3.jpg?name=orig",
