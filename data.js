@@ -7093,21 +7093,6 @@ window.__STATIC_DATA__ = {
           "search_rank": 201
         },
         {
-          "player_id": "13286",
-          "espn_id": null,
-          "name": "Jadarian Price",
-          "position": "RB",
-          "team": "SEA",
-          "birth_date": "2003-10-09",
-          "college": "Notre Dame",
-          "height": "71",
-          "weight": "209",
-          "years_exp": 0,
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 52
-        },
-        {
           "player_id": "13337",
           "espn_id": null,
           "name": "Emmett Johnson",
@@ -7269,7 +7254,7 @@ window.__STATIC_DATA__ = {
           "weight": "190",
           "years_exp": 4,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 5
         },
         {
@@ -7881,7 +7866,7 @@ window.__STATIC_DATA__ = {
           "weight": "205",
           "years_exp": 9,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 196
         },
         {
@@ -7911,7 +7896,7 @@ window.__STATIC_DATA__ = {
           "weight": "215",
           "years_exp": 6,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 15
         },
         {
@@ -7956,7 +7941,7 @@ window.__STATIC_DATA__ = {
           "weight": "258",
           "years_exp": 5,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 230
         },
         {
@@ -8210,7 +8195,7 @@ window.__STATIC_DATA__ = {
           "espn_id": 4241985,
           "name": "J.K. Dobbins",
           "position": "RB",
-          "team": "DEN",
+          "team": null,
           "birth_date": "1998-12-17",
           "college": "Ohio State",
           "height": "70",
@@ -8452,19 +8437,19 @@ window.__STATIC_DATA__ = {
           "search_rank": 91
         },
         {
-          "player_id": "11564",
+          "player_id": "11559",
           "espn_id": null,
-          "name": "Drake Maye",
+          "name": "Michael Penix Jr.",
           "position": "QB",
-          "team": "NE",
-          "birth_date": "2002-08-30",
-          "college": "North Carolina",
-          "height": "76",
-          "weight": "225",
+          "team": "ATL",
+          "birth_date": "2000-05-08",
+          "college": "Washington",
+          "height": "75",
+          "weight": "220",
           "years_exp": 2,
           "status": "Active",
-          "injury_status": "Out",
-          "search_rank": 11
+          "injury_status": null,
+          "search_rank": 228
         },
         {
           "player_id": "12518",
@@ -8492,7 +8477,7 @@ window.__STATIC_DATA__ = {
           "height": "77",
           "weight": "219",
           "years_exp": 1,
-          "status": "Inactive",
+          "status": "Active",
           "injury_status": "Out",
           "search_rank": 88
         },
@@ -8512,6 +8497,21 @@ window.__STATIC_DATA__ = {
           "search_rank": 194
         },
         {
+          "player_id": "13394",
+          "espn_id": null,
+          "name": "Josh Cameron",
+          "position": "WR",
+          "team": "JAX",
+          "birth_date": "2003-03-18",
+          "college": "Baylor",
+          "height": "73",
+          "weight": "224",
+          "years_exp": 0,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 656
+        },
+        {
           "player_id": "13414",
           "espn_id": null,
           "name": "Kaelon Black",
@@ -8525,21 +8525,6 @@ window.__STATIC_DATA__ = {
           "status": "Active",
           "injury_status": null,
           "search_rank": 161
-        },
-        {
-          "player_id": "1373",
-          "espn_id": 15864,
-          "name": "Geno Smith",
-          "position": "QB",
-          "team": "NYJ",
-          "birth_date": "1990-10-10",
-          "college": "West Virginia",
-          "height": "74",
-          "weight": "221",
-          "years_exp": 13,
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 210
         },
         {
           "player_id": "1479",
@@ -8598,7 +8583,7 @@ window.__STATIC_DATA__ = {
           "weight": "214",
           "years_exp": 17,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 65
         },
         {
@@ -8737,6 +8722,21 @@ window.__STATIC_DATA__ = {
           "search_rank": 120
         },
         {
+          "player_id": "8135",
+          "espn_id": null,
+          "name": "Treylon Burks",
+          "position": "WR",
+          "team": "WAS",
+          "birth_date": "2000-03-23",
+          "college": "Arkansas",
+          "height": "74",
+          "weight": "225",
+          "years_exp": 4,
+          "status": "Active",
+          "injury_status": "Questionable",
+          "search_rank": 679
+        },
+        {
           "player_id": "9484",
           "espn_id": null,
           "name": "Tucker Kraft",
@@ -8750,21 +8750,6 @@ window.__STATIC_DATA__ = {
           "status": "Active",
           "injury_status": null,
           "search_rank": 65
-        },
-        {
-          "player_id": "HOU",
-          "espn_id": null,
-          "name": "Houston Texans",
-          "position": "DEF",
-          "team": "HOU",
-          "birth_date": null,
-          "college": null,
-          "height": null,
-          "weight": null,
-          "years_exp": null,
-          "status": null,
-          "injury_status": null,
-          "search_rank": null
         },
         {
           "player_id": "MIN",
@@ -8874,7 +8859,7 @@ window.__STATIC_DATA__ = {
           "weight": "225",
           "years_exp": 1,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 385
         },
         {
@@ -9024,7 +9009,7 @@ window.__STATIC_DATA__ = {
           "weight": "235",
           "years_exp": 7,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 73
         },
         {
@@ -10094,6 +10079,112 @@ window.__STATIC_DATA__ = {
     }
   ],
   "transactions": [
+    {
+      "season": "2026",
+      "week": 13,
+      "created": "Dec 3, 2026 • 4:23 PM PT",
+      "transaction_id": "1434373527569457152",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "ddhk"
+      ],
+      "added": [],
+      "dropped": [
+        {
+          "name": "Jadarian Price",
+          "position": "RB",
+          "team": "SEA"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 13,
+      "created": "Dec 3, 2026 • 4:20 PM PT",
+      "transaction_id": "1434372775845306368",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "rat444"
+      ],
+      "added": [
+        {
+          "name": "Treylon Burks",
+          "position": "WR",
+          "team": "WAS"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Geno Smith",
+          "position": "QB",
+          "team": "NYJ"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 13,
+      "created": "Dec 3, 2026 • 4:20 PM PT",
+      "transaction_id": "1434372687878189056",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "rat444"
+      ],
+      "added": [
+        {
+          "name": "Josh Cameron",
+          "position": "WR",
+          "team": "JAX"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Houston Texans",
+          "position": "DEF",
+          "team": "HOU"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 13,
+      "created": "Dec 3, 2026 • 4:18 PM PT",
+      "transaction_id": "1434372341571268608",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "rat444"
+      ],
+      "added": [
+        {
+          "name": "Michael Penix Jr.",
+          "position": "QB",
+          "team": "ATL"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Drake Maye",
+          "position": "QB",
+          "team": "NE"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
     {
       "season": "2026",
       "week": 13,
