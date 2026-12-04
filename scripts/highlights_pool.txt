@@ -774,6 +774,9 @@ https://x.com/ChicagoBears/status/2126030127381336173
 https://x.com/ChicagoBears/status/2126045547739910512
 https://x.com/ChicagoBears/status/2126057723577922014
 https://x.com/Chiefs/status/2106851118496006565
+https://x.com/Chiefs/status/2128693438606610793
+https://x.com/Chiefs/status/2128695222096072992
+https://x.com/Chiefs/status/2128696529322139856
 https://x.com/Colts/status/2106756950566355249
 https://x.com/Colts/status/2106766647734292611
 https://x.com/Colts/status/2127119953400668248
@@ -921,8 +924,6 @@ https://x.com/NFL/status/2108391133898305792
 https://x.com/NFL/status/2108391656336552296
 https://x.com/NFL/status/2108396520860966930
 https://x.com/NFL/status/2108402594401906716
-https://x.com/NFL/status/2125789791119655387
-https://x.com/NFL/status/2125791770990575971
 https://x.com/NFL/status/2125990326611620194
 https://x.com/NFL/status/2126022014515483055
 https://x.com/NFL/status/2126024275467604446
@@ -1002,6 +1003,8 @@ https://x.com/NFL/status/2128647177622917557
 https://x.com/NFL/status/2128671662916980839
 https://x.com/NFL/status/2128675105022808112
 https://x.com/NFL/status/2128680905023893719
+https://x.com/NFL/status/2128686691741540596
+https://x.com/NFL/status/2128693318397919359
 https://x.com/NFLTDsVideos/status/2098243863588540602
 https://x.com/NFLTDsVideos/status/2099189736858419294
 https://x.com/NFLTDsVideos/status/2099201418368262610
