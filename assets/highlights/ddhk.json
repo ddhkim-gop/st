@@ -1,6 +1,6 @@
 {
   "team": "ddhk",
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -286,48 +286,6 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1126/24e2e220a9b84f7fa3437036720d98331200/24e2e220a9b84f7fa3437036720d98331200.jpg",
       "published": "2026-11-27T00:48:20Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1127/24e2e220-a9b8-4f7f-a343-7036720d9833/24e2e220-a9b8-4f7f-a343-7036720d9833.mp4"
-    },
-    {
-      "url": "https://x.com/NFL/status/2126090268839694342",
-      "player": "DeVonta Smith",
-      "meta": "WR \u00b7 PHI",
-      "date": "2026-11-26",
-      "author": "NFL",
-      "text": "JOE MILTON GOES DEEP TO DEVONTA SMITH\n\nPHIvsDAL on FOX/FOX One/Tubi\nStream on @NFLPlus",
-      "verified": true,
-      "faves": 5482,
-      "secs": 16,
-      "game_id": "401873080",
-      "game_time": "Q2 4:06",
-      "play_key": "401873080:4018730801853",
-      "played_at": "2026-11-26T23:05:35Z",
-      "poster": "https://pbs.twimg.com/amplify_video_thumb/2126090202057965568/img/D9WYmUNFse-PVHO6.jpg",
-      "published": "2026-11-26T23:06:35Z",
-      "video": "https://video.twimg.com/amplify_video/2126090202057965568/vid/avc1/1920x1080/7Bc3dVpa71OD2jD8.mp4",
-      "author_name": "NFL",
-      "avatar": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_normal.jpg",
-      "author_verified": true
-    },
-    {
-      "url": "https://x.com/NFL/status/2126084914538021010",
-      "player": "DeVonta Smith",
-      "meta": "WR \u00b7 PHI",
-      "date": "2026-11-26",
-      "author": "NFL",
-      "text": "DeVonta Smith gets UP to make this catch \ud83d\ude33\n\nPHIvsDAL on FOX/FOX One/Tubi\nStream on @NFLPlus",
-      "verified": true,
-      "faves": 455,
-      "secs": 10,
-      "game_id": "401873080",
-      "game_time": "Q2 11:35",
-      "play_key": "401873080:4018730801363",
-      "played_at": "2026-11-26T22:44:29Z",
-      "poster": "https://pbs.twimg.com/amplify_video_thumb/2126084843893309440/img/HSjOh2xf4q1eyLQ3.jpg",
-      "published": "2026-11-26T22:45:19Z",
-      "video": "https://video.twimg.com/amplify_video/2126084843893309440/vid/avc1/1920x1080/OcqdimwTjYGzjAVw.mp4",
-      "author_name": "NFL",
-      "avatar": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_normal.jpg",
-      "author_verified": true
     },
     {
       "url": "https://x.com/NFL/status/2127600241688097135",
