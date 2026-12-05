@@ -4873,15 +4873,31 @@
   "published": "2026-12-04T01:51:17Z",
   "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1204/ed99f078-72b8-4e25-a9ac-bbcef5258cac/ed99f078-72b8-4e25-a9ac-bbcef5258cac.mp4"
  },
+ "https://www.espn.com/video/clip/_/id/50680126/pat-mahomes-tosses-early-pick-kamren-kinchens": {
+  "espn_game": "401873096",
+  "game_id": "401873096",
+  "game_time": "Q1 3:21",
+  "play_key": "401873096:401873096689",
+  "played_at": "2026-12-04T01:40:11Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1203/ed99f07872b84e25a9acbbcef5258cac1429/ed99f07872b84e25a9acbbcef5258cac1429.jpg",
+  "published": "2026-12-04T01:51:17Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1204/ed99f078-72b8-4e25-a9ac-bbcef5258cac/ed99f078-72b8-4e25-a9ac-bbcef5258cac.mp4"
+ },
  "https://www.espn.com/video/clip/_/id/50680441/matthew-stafford-fires-max-klare-rams-td": {
   "espn_game": "401873096",
   "game_id": "401873096",
   "game_time": "Q2 8:36",
   "play_key": "401873096:4018730961346",
   "played_at": "2026-12-04T02:08:53Z",
-  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1204/000857e7-c708-4739-af3b-28a6ef49662c/000857e7-c708-4739-af3b-28a6ef49662c.jpg",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1203/000857e7c7084739af3b28a6ef49662c1411/000857e7c7084739af3b28a6ef49662c1411.jpg",
   "published": "2026-12-04T02:20:38Z",
   "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1204/000857e7-c708-4739-af3b-28a6ef49662c/000857e7-c708-4739-af3b-28a6ef49662c.mp4"
+ },
+ "https://www.espn.com/video/clip/_/id/50681349/walker-iii-leaps-td-kelce-gets-2-point-conversion-delight-t-swift": {
+  "espn_game": "401873096",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1204/cf98211c-d059-4b75-b5d9-0a7528d02ba1/cf98211c-d059-4b75-b5d9-0a7528d02ba1.jpg",
+  "published": "2026-12-04T03:50:33Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1204/cf98211c-d059-4b75-b5d9-0a7528d02ba1/cf98211c-d059-4b75-b5d9-0a7528d02ba1.mp4"
  },
  "https://www.youtube.com/shorts/-9mLHMkLMRw": {
   "poster": "https://i.ytimg.com/vi/-9mLHMkLMRw/hqdefault.jpg",
@@ -5207,6 +5223,11 @@
   "poster": "https://i.ytimg.com/vi/2WpomrU8lvQ/hqdefault.jpg",
   "published": "2026-11-29T18:42:09Z",
   "youtube": "2WpomrU8lvQ"
+ },
+ "https://www.youtube.com/shorts/2XMBDo61dm4": {
+  "poster": "https://i.ytimg.com/vi/2XMBDo61dm4/hqdefault.jpg",
+  "published": "2026-12-04T19:52:51Z",
+  "youtube": "2XMBDo61dm4"
  },
  "https://www.youtube.com/shorts/2jJxWxiQEeM": {
   "game_id": "401873031",
@@ -7109,6 +7130,11 @@
   "poster": "https://i.ytimg.com/vi/MpCzOIKqYiQ/hqdefault.jpg",
   "published": "2026-10-07T18:16:34Z",
   "youtube": "MpCzOIKqYiQ"
+ },
+ "https://www.youtube.com/shorts/Mq0ABgzC5no": {
+  "poster": "https://i.ytimg.com/vi/Mq0ABgzC5no/hqdefault.jpg",
+  "published": "2026-12-04T21:41:06Z",
+  "youtube": "Mq0ABgzC5no"
  },
  "https://www.youtube.com/shorts/Mv5KgfhnnLg": {
   "poster": "https://i.ytimg.com/vi/Mv5KgfhnnLg/hqdefault.jpg",
@@ -10092,6 +10118,11 @@
   "poster": "https://i.ytimg.com/vi/tNs0HCshxOk/hqdefault.jpg",
   "published": "2026-12-03T22:09:53Z",
   "youtube": "tNs0HCshxOk"
+ },
+ "https://www.youtube.com/shorts/tPiO8SqRcnY": {
+  "poster": "https://i.ytimg.com/vi/tPiO8SqRcnY/hqdefault.jpg",
+  "published": "2026-12-04T15:53:09Z",
+  "youtube": "tPiO8SqRcnY"
  },
  "https://www.youtube.com/shorts/tQGa4zq4o54": {
   "poster": "https://i.ytimg.com/vi/tQGa4zq4o54/hqdefault.jpg",
