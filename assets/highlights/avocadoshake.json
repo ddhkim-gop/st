@@ -1,6 +1,6 @@
 {
   "team": "avocadoshake",
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -129,8 +129,8 @@
     },
     {
       "url": "https://www.youtube.com/shorts/gcHyUfxfurM",
-      "player": "Cam Ward",
-      "meta": "QB \u00b7 TEN",
+      "player": "Elic Ayomanor & Cam Ward",
+      "meta": "WR \u00b7 TEN",
       "date": "2026-11-29",
       "author": "Titans",
       "text": "Elic with a diving catch for the TD\ud83d\udcfa: @NFLonFOX",
@@ -189,48 +189,10 @@
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1129/8d109b9e-4dfa-43ce-bb4b-2f7647f56745/8d109b9e-4dfa-43ce-bb4b-2f7647f56745.mp4"
     },
     {
-      "url": "https://www.espn.com/video/clip/_/id/50613822/dk-metcalf-makes-nice-td-snag",
-      "player": "DK Metcalf",
-      "meta": "WR \u00b7 PIT",
-      "date": "2026-11-27",
-      "author": "ESPN",
-      "text": "DK Metcalf makes nice TD snag",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873083",
-      "game_id": "401873083",
-      "game_time": "Q1 1:40",
-      "play_key": "401873083:401873083773",
-      "played_at": "2026-11-27T20:33:54Z",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1127/6aa2ac3bc9bf43dbbd142bd73ab5ae581080/6aa2ac3bc9bf43dbbd142bd73ab5ae581080.jpg",
-      "published": "2026-11-27T20:41:22Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1127/6aa2ac3b-c9bf-43db-bd14-2bd73ab5ae58/6aa2ac3b-c9bf-43db-bd14-2bd73ab5ae58.mp4"
-    },
-    {
-      "url": "https://www.espn.com/video/clip/_/id/50607562/airborne-dak-prescott-reaches-pylon-contact-wild-td",
-      "player": "Dak Prescott",
-      "meta": "QB \u00b7 DAL",
-      "date": "2026-11-27",
-      "author": "ESPN",
-      "text": "Airborne Dak Prescott reaches for the pylon through contact for wild TD",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873080",
-      "game_id": "401873080",
-      "game_time": "Q4 10:11",
-      "play_key": "401873080:4018730803546",
-      "played_at": "2026-11-27T00:38:17Z",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1126/6292659daa4e41a18d3baee387f9314b1199/6292659daa4e41a18d3baee387f9314b1199.jpg",
-      "published": "2026-11-27T00:48:39Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1127/6292659d-aa4e-41a1-8d3b-aee387f9314b/6292659d-aa4e-41a1-8d3b-aee387f9314b.mp4"
-    },
-    {
       "url": "https://x.com/rannyxkmj/status/2097884866348216770",
       "player": "Eli Raridon",
       "meta": "TE \u00b7 NE",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "author": "rannyxkmj",
       "text": "Eli Raridon & Drake Maye - 2-yard TD catch in NFL debut, first TD of the 2026 season vs SEA (NE #82, ref signals TD, NE 0-0 1st & Goal, NBC, watched)",
       "verified": true,
