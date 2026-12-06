@@ -8833,21 +8833,6 @@ window.__STATIC_DATA__ = {
           "search_rank": 132
         },
         {
-          "player_id": "12185",
-          "espn_id": null,
-          "name": "Spencer Shrader",
-          "position": "K",
-          "team": "IND",
-          "birth_date": "1999-05-19",
-          "college": "Notre Dame",
-          "height": "74",
-          "weight": "201",
-          "years_exp": 2,
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 355
-        },
-        {
           "player_id": "12495",
           "espn_id": null,
           "name": "Ollie Gordon II",
@@ -8906,21 +8891,6 @@ window.__STATIC_DATA__ = {
           "status": "Active",
           "injury_status": null,
           "search_rank": 40
-        },
-        {
-          "player_id": "12522",
-          "espn_id": null,
-          "name": "Cam Ward",
-          "position": "QB",
-          "team": "TEN",
-          "birth_date": "2002-05-25",
-          "college": "Miami (FL)",
-          "height": "74",
-          "weight": "219",
-          "years_exp": 1,
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 116
         },
         {
           "player_id": "13287",
@@ -9073,6 +9043,21 @@ window.__STATIC_DATA__ = {
           "search_rank": 220
         },
         {
+          "player_id": "6783",
+          "espn_id": 4241463,
+          "name": "Jerry Jeudy",
+          "position": "WR",
+          "team": "CLE",
+          "birth_date": "1999-04-24",
+          "college": "Alabama",
+          "height": "73",
+          "weight": "195",
+          "years_exp": 6,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 160
+        },
+        {
           "player_id": "6803",
           "espn_id": 4360438,
           "name": "Brandon Aiyuk",
@@ -9116,6 +9101,21 @@ window.__STATIC_DATA__ = {
           "status": "Active",
           "injury_status": "Out",
           "search_rank": 68
+        },
+        {
+          "player_id": "9756",
+          "espn_id": null,
+          "name": "Jordan Addison",
+          "position": "WR",
+          "team": "MIN",
+          "birth_date": "2002-01-27",
+          "college": "USC",
+          "height": "71",
+          "weight": "179",
+          "years_exp": 3,
+          "status": "Active",
+          "injury_status": "Questionable",
+          "search_rank": 99
         },
         {
           "player_id": "PIT",
@@ -9786,7 +9786,7 @@ window.__STATIC_DATA__ = {
           "weight": "220",
           "years_exp": 4,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 56
         },
         {
@@ -10094,6 +10094,62 @@ window.__STATIC_DATA__ = {
     }
   ],
   "transactions": [
+    {
+      "season": "2026",
+      "week": 13,
+      "created": "Dec 5, 2026 • 8:55 PM PT",
+      "transaction_id": "1435166744896339968",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "avocadoshake"
+      ],
+      "added": [
+        {
+          "name": "Jordan Addison",
+          "position": "WR",
+          "team": "MIN"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Spencer Shrader",
+          "position": "K",
+          "team": "IND"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 13,
+      "created": "Dec 5, 2026 • 8:47 PM PT",
+      "transaction_id": "1435164637866778624",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "avocadoshake"
+      ],
+      "added": [
+        {
+          "name": "Jerry Jeudy",
+          "position": "WR",
+          "team": "CLE"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Cam Ward",
+          "position": "QB",
+          "team": "TEN"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
     {
       "season": "2026",
       "week": 13,
