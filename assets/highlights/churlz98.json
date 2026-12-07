@@ -4,6 +4,27 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://x.com/steelers/status/2129769811811172775",
+      "player": "Chris Boswell",
+      "meta": "K \u00b7 PIT",
+      "date": "2026-12-07",
+      "author": "steelers",
+      "text": "In Boz we trust \ud83e\udee1\n\n#ProBowlVote\u00a0 + Chris Boswell",
+      "verified": true,
+      "faves": 447,
+      "secs": 38,
+      "game_id": "401873107",
+      "game_time": "Q2 0:05",
+      "play_key": "401873107:4018731072151",
+      "played_at": "2026-12-07T02:42:56Z",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2129769735030022144/img/FTLVkxbWlf6bqNlC.jpg",
+      "published": "2026-12-07T02:47:47Z",
+      "video": "https://video.twimg.com/amplify_video/2129769735030022144/vid/avc1/1080x1350/JlXxr5owX4CRImFI.mp4",
+      "author_name": "Pittsburgh Steelers",
+      "avatar": "https://pbs.twimg.com/profile_images/1982652036136030208/ptD9zAsL_normal.jpg",
+      "author_verified": true
+    },
+    {
       "url": "https://x.com/Broncos/status/2129714385681621465",
       "player": "RJ Harvey & Bo Nix",
       "meta": "QB \u00b7 DEN",
