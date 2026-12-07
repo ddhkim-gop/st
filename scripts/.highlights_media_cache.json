@@ -4899,6 +4899,16 @@
   "published": "2026-12-04T03:50:33Z",
   "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1204/cf98211c-d059-4b75-b5d9-0a7528d02ba1/cf98211c-d059-4b75-b5d9-0a7528d02ba1.mp4"
  },
+ "https://www.espn.com/video/clip/_/id/50704273/carnell-tate-scores-83-yard-td-titans-first-play-scrimmage": {
+  "espn_game": "401873102",
+  "game_id": "401873102",
+  "game_time": "Q1 14:42",
+  "play_key": "401873102:40187310279",
+  "played_at": "2026-12-06T18:03:44Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1206/f21cafb2eca14c6bb21af22eef0b9b0e988/f21cafb2eca14c6bb21af22eef0b9b0e988.jpg",
+  "published": "2026-12-06T18:14:48Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1206/f21cafb2-eca1-4c6b-b21a-f22eef0b9b0e/f21cafb2-eca1-4c6b-b21a-f22eef0b9b0e.mp4"
+ },
  "https://www.espn.com/video/clip/_/id/50704412/jared-goff-goes-deep-isaac-teslaa-lions-td": {
   "espn_game": "401873098",
   "game_id": "401873098",
@@ -4925,7 +4935,7 @@
   "game_time": "Q1 7:56",
   "play_key": "401873097:401873097476",
   "played_at": "2026-12-06T18:20:38Z",
-  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1206/4717bc63-0274-4e49-b5b8-9dda3593962f/4717bc63-0274-4e49-b5b8-9dda3593962f.jpg",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1206/4717bc6302744e49b5b89dda3593962f996/4717bc6302744e49b5b89dda3593962f996.jpg",
   "published": "2026-12-06T18:33:18Z",
   "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1206/4717bc63-0274-4e49-b5b8-9dda3593962f/4717bc63-0274-4e49-b5b8-9dda3593962f.mp4"
  },
@@ -5188,6 +5198,46 @@
   "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1206/f2f6389fec1249218e1c39d0747b14df1130/f2f6389fec1249218e1c39d0747b14df1130.jpg",
   "published": "2026-12-06T23:41:37Z",
   "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1206/f2f6389f-ec12-4921-8e1c-39d0747b14df/f2f6389f-ec12-4921-8e1c-39d0747b14df.mp4"
+ },
+ "https://www.espn.com/video/clip/_/id/50710279/dk-metcalf-comes-acrobatic-catch": {
+  "espn_game": "401873107",
+  "game_id": "401873107",
+  "game_time": "Q2 11:21",
+  "play_key": "401873107:4018731071307",
+  "played_at": "2026-12-07T02:10:53Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1207/e7ccf5d3-1ab4-4529-ac36-4fd2867af23e/e7ccf5d3-1ab4-4529-ac36-4fd2867af23e.jpg",
+  "published": "2026-12-07T02:11:33Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1207/e7ccf5d3-1ab4-4529-ac36-4fd2867af23e/e7ccf5d3-1ab4-4529-ac36-4fd2867af23e.mp4"
+ },
+ "https://www.espn.com/video/clip/_/id/50710681/mason-rudolph-finds-pat-freiermuth-steelers-touchdown": {
+  "espn_game": "401873107",
+  "game_id": "401873107",
+  "game_time": "Q2 0:05",
+  "play_key": "401873107:4018731072103",
+  "played_at": "2026-12-07T02:41:40Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1206/051e7e6be48a4c2ca97c7de638067b7b1340/051e7e6be48a4c2ca97c7de638067b7b1340.jpg",
+  "published": "2026-12-07T02:55:16Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1207/051e7e6b-e48a-4c2c-a97c-7de638067b7b/051e7e6b-e48a-4c2c-a97c-7de638067b7b.mp4"
+ },
+ "https://www.espn.com/video/clip/_/id/50710758/cj-stroud-connects-marlin-klein-texans-td": {
+  "espn_game": "401873107",
+  "game_id": "401873107",
+  "game_time": "Q3 8:46",
+  "play_key": "401873107:4018731072513",
+  "played_at": "2026-12-07T03:06:30Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1206/838e54a20f864e2892a394e2d472f7441341/838e54a20f864e2892a394e2d472f7441341.jpg",
+  "published": "2026-12-07T03:17:11Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1207/838e54a2-0f86-4e28-92a3-94e2d472f744/838e54a2-0f86-4e28-92a3-94e2d472f744.mp4"
+ },
+ "https://www.espn.com/video/clip/_/id/50710976/cj-stroud-gets-pummeled-tj-watt": {
+  "espn_game": "401873107",
+  "game_id": "401873107",
+  "game_time": "Q2 1:16",
+  "play_key": "401873107:4018731071791",
+  "played_at": "2026-12-07T02:29:28Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1207/4f1af34d-7765-4328-ae0b-26a559785df3/4f1af34d-7765-4328-ae0b-26a559785df3.jpg",
+  "published": "2026-12-07T03:45:57Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1207/4f1af34d-7765-4328-ae0b-26a559785df3/4f1af34d-7765-4328-ae0b-26a559785df3.mp4"
  },
  "https://www.youtube.com/shorts/-9mLHMkLMRw": {
   "poster": "https://i.ytimg.com/vi/-9mLHMkLMRw/hqdefault.jpg",
@@ -13553,6 +13603,15 @@
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2127132507791314944/img/v9uyh-ilRVslRc3o.jpg",
   "published": "2026-11-29T20:09:55Z",
   "video": "https://video.twimg.com/amplify_video/2127132507791314944/vid/avc1/1920x1080/m4mYHcihK5kiSRAK.mp4"
+ },
+ "https://x.com/HoustonTexans/status/2129775135833866470": {
+  "game_id": "401873107",
+  "game_time": "Q3 8:46",
+  "play_key": "401873107:4018731072513",
+  "played_at": "2026-12-07T03:06:30Z",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2129774805184393216/img/yBVl385-hrjEGNsz.jpg",
+  "published": "2026-12-07T03:08:56Z",
+  "video": "https://video.twimg.com/amplify_video/2129774805184393216/vid/avc1/1920x1080/QGSEWS0Aq4UCJ5RV.mp4"
  },
  "https://x.com/IndStFB/status/2093862345038541083": {
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2093861811648946177/img/9Ty4pZsGtNVnEaqo.jpg?name=orig",
