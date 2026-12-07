@@ -8803,19 +8803,19 @@ window.__STATIC_DATA__ = {
           "search_rank": 260
         },
         {
-          "player_id": "11786",
+          "player_id": "12185",
           "espn_id": null,
-          "name": "Cam Little",
+          "name": "Spencer Shrader",
           "position": "K",
-          "team": "JAX",
-          "birth_date": "2003-08-17",
-          "college": "Arkansas",
-          "height": "73",
-          "weight": "172",
+          "team": "IND",
+          "birth_date": "1999-05-19",
+          "college": "Notre Dame",
+          "height": "74",
+          "weight": "201",
           "years_exp": 2,
           "status": "Active",
           "injury_status": null,
-          "search_rank": 132
+          "search_rank": 355
         },
         {
           "player_id": "12495",
