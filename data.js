@@ -7635,7 +7635,7 @@ window.__STATIC_DATA__ = {
           "weight": "185",
           "years_exp": 3,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 484
         },
         {
@@ -7986,7 +7986,7 @@ window.__STATIC_DATA__ = {
           "weight": "207",
           "years_exp": 4,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 13
         },
         {
@@ -8195,7 +8195,7 @@ window.__STATIC_DATA__ = {
           "espn_id": 4241985,
           "name": "J.K. Dobbins",
           "position": "RB",
-          "team": null,
+          "team": "JAX",
           "birth_date": "1998-12-17",
           "college": "Ohio State",
           "height": "70",
@@ -9099,7 +9099,7 @@ window.__STATIC_DATA__ = {
           "weight": "179",
           "years_exp": 3,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 99
         },
         {
