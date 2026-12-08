@@ -30074,67 +30074,67 @@ window.__STATIC_DATA__ = {
     "2026": [
       {
         "name": "avocadoshake",
-        "wins": 9,
+        "wins": 10,
         "losses": 3,
         "ties": 0,
-        "pf": 2647.18,
-        "pa": 2496.62
+        "pf": 2844.68,
+        "pa": 2671.82
+      },
+      {
+        "name": "paddleham",
+        "wins": 8,
+        "losses": 5,
+        "ties": 0,
+        "pf": 2822.8,
+        "pa": 2769.6
       },
       {
         "name": "ochen07",
         "wins": 7,
-        "losses": 5,
+        "losses": 6,
         "ties": 0,
-        "pf": 2732.68,
-        "pa": 2646.16
+        "pf": 2928.52,
+        "pa": 2856.64
       },
       {
-        "name": "paddleham",
+        "name": "ddhk",
         "wins": 7,
-        "losses": 5,
+        "losses": 6,
         "ties": 0,
-        "pf": 2612.32,
-        "pa": 2573.76
+        "pf": 2894.12,
+        "pa": 2783.3
       },
       {
         "name": "churlz98",
         "wins": 7,
-        "losses": 5,
-        "ties": 0,
-        "pf": 2537.08,
-        "pa": 2543.36
-      },
-      {
-        "name": "ddhk",
-        "wins": 6,
         "losses": 6,
         "ties": 0,
-        "pf": 2666.48,
-        "pa": 2616.66
+        "pf": 2712.28,
+        "pa": 2740.86
       },
       {
         "name": "edelgreco30",
         "wins": 5,
-        "losses": 7,
+        "losses": 8,
         "ties": 0,
-        "pf": 2602.18,
-        "pa": 2581.34
+        "pf": 2736.7,
+        "pa": 2783.46
       },
       {
         "name": "rat444",
         "wins": 5,
-        "losses": 7,
+        "losses": 8,
         "ties": 0,
-        "pf": 2494.2,
-        "pa": 2522.84
+        "pf": 2660.84,
+        "pa": 2750.48
       },
       {
         "name": "justinlau3",
-        "wins": 2,
+        "wins": 3,
         "losses": 10,
         "ties": 0,
-        "pf": 2430.52,
-        "pa": 2741.9
+        "pf": 2632.64,
+        "pa": 2876.42
       }
     ]
   },
