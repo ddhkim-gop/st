@@ -5425,6 +5425,26 @@
   "published": "2026-12-11T00:27:00Z",
   "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1210/dm_261210_jets_ia/dm_261210_jets_ia.mp4"
  },
+ "https://www.espn.com/video/clip/_/id/50748126/vikings-deploy-trickery-set-jordan-mason-td": {
+  "espn_game": "401873109",
+  "game_id": "401873109",
+  "game_time": "Q3 6:09",
+  "play_key": "401873109:4018731092489",
+  "played_at": "2026-12-11T03:07:57Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1210/4e70fc65b7854eb888d8091b2a3125ab1340/4e70fc65b7854eb888d8091b2a3125ab1340.jpg",
+  "published": "2026-12-11T03:17:01Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1211/4e70fc65-b785-4eb8-88d8-091b2a3125ab/4e70fc65-b785-4eb8-88d8-091b2a3125ab.mp4"
+ },
+ "https://www.espn.com/video/clip/_/id/50748334/aaron-jones-sr-loses-ball-patriots-defense-recovers-it": {
+  "espn_game": "401873109",
+  "game_id": "401873109",
+  "game_time": "Q4 13:26",
+  "play_key": "401873109:4018731093246",
+  "played_at": "2026-12-11T03:38:46Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1211/3189038f-31c4-4444-8d15-1e582bc1b82b/3189038f-31c4-4444-8d15-1e582bc1b82b.jpg",
+  "published": "2026-12-11T03:43:00Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1211/3189038f-31c4-4444-8d15-1e582bc1b82b/3189038f-31c4-4444-8d15-1e582bc1b82b.mp4"
+ },
  "https://www.youtube.com/shorts/-9mLHMkLMRw": {
   "poster": "https://i.ytimg.com/vi/-9mLHMkLMRw/hqdefault.jpg",
   "published": "2026-09-21T18:33:52Z",
@@ -7459,6 +7479,15 @@
   "poster": "https://i.ytimg.com/vi/IVKONWbR3nE/hqdefault.jpg",
   "published": "2026-11-01T17:27:32Z",
   "youtube": "IVKONWbR3nE"
+ },
+ "https://www.youtube.com/shorts/IXIREkGIoow": {
+  "game_id": "401873109",
+  "game_time": "Q3 6:09",
+  "play_key": "401873109:4018731092489",
+  "played_at": "2026-12-11T03:07:57Z",
+  "poster": "https://i.ytimg.com/vi/IXIREkGIoow/hqdefault.jpg",
+  "published": "2026-12-11T03:19:09Z",
+  "youtube": "IXIREkGIoow"
  },
  "https://www.youtube.com/shorts/I_zZkCboGyU": {
   "poster": "https://i.ytimg.com/vi/I_zZkCboGyU/hqdefault.jpg",
@@ -20027,6 +20056,11 @@
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2131233062952554496/img/aE9TjCPIxmr1Pf8l.jpg",
   "published": "2026-12-11T03:43:13Z",
   "video": "https://video.twimg.com/amplify_video/2131233062952554496/vid/avc1/1920x1080/LGtI6JeTKPK61QtL.mp4"
+ },
+ "https://x.com/NFL/status/2131242102533300407": {
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2131241960761630720/img/0eSi3m3z85SJzUcO.jpg",
+  "published": "2026-12-11T04:18:08Z",
+  "video": "https://video.twimg.com/amplify_video/2131241960761630720/vid/avc1/1920x1080/x7YRj0nMkWyDA6xa.mp4"
  },
  "https://x.com/NFLBrasil/status/2093514185812431184": {
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2093514163834269696/img/j7GWyppCmf8GOls3.jpg?name=orig",
