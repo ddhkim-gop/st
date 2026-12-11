@@ -8352,7 +8352,7 @@ window.__STATIC_DATA__ = {
           "weight": "253",
           "years_exp": 3,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 104
         },
         {
@@ -8452,19 +8452,19 @@ window.__STATIC_DATA__ = {
           "search_rank": 91
         },
         {
-          "player_id": "11559",
+          "player_id": "11786",
           "espn_id": null,
-          "name": "Michael Penix Jr.",
-          "position": "QB",
-          "team": "ATL",
-          "birth_date": "2000-05-08",
-          "college": "Washington",
-          "height": "75",
-          "weight": "220",
+          "name": "Cam Little",
+          "position": "K",
+          "team": "JAX",
+          "birth_date": "2003-08-17",
+          "college": "Arkansas",
+          "height": "73",
+          "weight": "172",
           "years_exp": 2,
-          "status": "Inactive",
-          "injury_status": "IR",
-          "search_rank": 228
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 132
         },
         {
           "player_id": "12518",
@@ -8480,6 +8480,21 @@ window.__STATIC_DATA__ = {
           "status": "Active",
           "injury_status": null,
           "search_rank": 49
+        },
+        {
+          "player_id": "13269",
+          "espn_id": null,
+          "name": "Fernando Mendoza",
+          "position": "QB",
+          "team": "LV",
+          "birth_date": "2003-10-01",
+          "college": "Indiana",
+          "height": "77",
+          "weight": "225",
+          "years_exp": 0,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 108
         },
         {
           "player_id": "13274",
@@ -8613,7 +8628,7 @@ window.__STATIC_DATA__ = {
           "weight": "220",
           "years_exp": 6,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 36
         },
         {
@@ -8645,21 +8660,6 @@ window.__STATIC_DATA__ = {
           "status": "Active",
           "injury_status": null,
           "search_rank": 4
-        },
-        {
-          "player_id": "7571",
-          "espn_id": null,
-          "name": "Rashod Bateman",
-          "position": "WR",
-          "team": "BAL",
-          "birth_date": "1999-11-29",
-          "college": "Minnesota",
-          "height": "73",
-          "weight": "193",
-          "years_exp": 5,
-          "status": "Active",
-          "injury_status": "Questionable",
-          "search_rank": 203
         },
         {
           "player_id": "7588",
@@ -9024,7 +9024,7 @@ window.__STATIC_DATA__ = {
           "weight": "200",
           "years_exp": 7,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 77
         },
         {
@@ -10094,6 +10094,62 @@ window.__STATIC_DATA__ = {
     }
   ],
   "transactions": [
+    {
+      "season": "2026",
+      "week": 14,
+      "created": "Dec 10, 2026 • 4:31 PM PT",
+      "transaction_id": "1436912146666508288",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "rat444"
+      ],
+      "added": [
+        {
+          "name": "Fernando Mendoza",
+          "position": "QB",
+          "team": "LV"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Michael Penix Jr.",
+          "position": "QB",
+          "team": "ATL"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "created": "Dec 10, 2026 • 4:30 PM PT",
+      "transaction_id": "1436912066244931584",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "rat444"
+      ],
+      "added": [
+        {
+          "name": "Cam Little",
+          "position": "K",
+          "team": "JAX"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Rashod Bateman",
+          "position": "WR",
+          "team": "BAL"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
     {
       "season": "2026",
       "week": 14,
