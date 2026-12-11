@@ -4,6 +4,27 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://x.com/Vikings/status/2131207149531398588",
+      "player": "Kirk Cousins",
+      "meta": "QB \u00b7 MIN",
+      "date": "2026-12-11",
+      "author": "Vikings",
+      "text": "This throw goodness Kirko \n\n@KirkCousins8 @JJettas2 #ProBowlVote\n\n\ud83d\udcfa: @NFLonPrime | @FOX9",
+      "verified": true,
+      "faves": 260,
+      "secs": 41,
+      "game_id": "401873109",
+      "game_time": "Q2 7:09",
+      "play_key": "401873109:4018731091161",
+      "played_at": "2026-12-11T01:59:52Z",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131206535841779713/img/_9wv3LDDIop9Xks6.jpg",
+      "published": "2026-12-11T01:59:15Z",
+      "video": "https://video.twimg.com/amplify_video/2131206535841779713/vid/avc1/1920x1080/Yrw5crCQIVjL23iS.mp4",
+      "author_name": "Minnesota Vikings",
+      "avatar": "https://pbs.twimg.com/profile_images/2099520032837353472/2HCCKw5J_normal.jpg",
+      "author_verified": true
+    },
+    {
       "url": "https://x.com/NFL/status/2131197885345886246",
       "player": "Jordan Addison",
       "meta": "WR \u00b7 MIN",
@@ -11,7 +32,7 @@
       "author": "NFL",
       "text": "Acrobatic catch from Jordan Addison \ud83d\udd25\n\nMINvsNE on Prime\nStream on @NFLPlus",
       "verified": true,
-      "faves": 360,
+      "faves": 565,
       "secs": 23,
       "game_id": "401873109",
       "game_time": "Q1 12:14",
@@ -122,7 +143,7 @@
       "published": "2026-12-06T22:00:45Z",
       "video": "https://video.twimg.com/amplify_video/2129695789920165888/vid/avc1/1920x1080/d1s_diFZIpsKsu-V.mp4",
       "author_name": "Minnesota Vikings",
-      "avatar": "",
+      "avatar": "https://pbs.twimg.com/profile_images/2099520032837353472/2HCCKw5J_normal.jpg",
       "author_verified": true
     },
     {
