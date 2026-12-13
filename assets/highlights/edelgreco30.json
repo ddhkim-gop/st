@@ -4,6 +4,27 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://www.youtube.com/shorts/1mYudhFL-bA",
+      "player": "Chuba Hubbard",
+      "meta": "RB \u00b7 CAR",
+      "date": "2026-12-13",
+      "author": "CarolinaPanthers",
+      "text": "Chuba Up the Gut for 6\ufe0f\u20e3! \ud83c\udfc8 #nfl #carolinapanthers",
+      "verified": true,
+      "faves": 58,
+      "secs": 11,
+      "game_id": "401873115",
+      "game_time": "Q1 7:54",
+      "play_key": "401873115:401873115577",
+      "played_at": "2026-12-13T18:22:03Z",
+      "poster": "https://i.ytimg.com/vi/1mYudhFL-bA/hqdefault.jpg",
+      "published": "2026-12-13T18:34:27Z",
+      "youtube": "1mYudhFL-bA",
+      "author_name": "Carolina Panthers",
+      "avatar": "",
+      "author_verified": true
+    },
+    {
       "url": "https://www.espn.com/video/clip/_/id/50709146/bryce-young-connects-tetairoa-mcmillan-td",
       "player": "Tetairoa McMillan",
       "meta": "WR \u00b7 CAR",
