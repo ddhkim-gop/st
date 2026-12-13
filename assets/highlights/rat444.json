@@ -4,6 +4,27 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://x.com/Buccaneers/status/2132224965550154183",
+      "player": "Cade Otton",
+      "meta": "TE \u00b7 TB",
+      "date": "2026-12-13",
+      "author": "Buccaneers",
+      "text": "CADE OTTON FOR THE WIN!!!! \ud83e\udd2f",
+      "verified": true,
+      "faves": 755,
+      "secs": 9,
+      "game_id": "401873116",
+      "game_time": "Q4 0:00",
+      "play_key": "401873116:4018731164456",
+      "played_at": "2026-12-13T21:21:37Z",
+      "poster": "https://pbs.twimg.com/media/HSrBT9UWwAEg58p.jpg",
+      "published": "2026-12-13T21:23:41Z",
+      "video": "https://video.twimg.com/amplify_video/2101691549092380672/vid/avc1/1080x1350/2-GzIgv5SGIgIbxh.mp4",
+      "author_name": "Tampa Bay Buccaneers",
+      "avatar": "https://pbs.twimg.com/profile_images/2130675260953329665/j92-vnPB_normal.jpg",
+      "author_verified": true
+    },
+    {
       "url": "https://x.com/Colts/status/2132204708462813259",
       "player": "Tyler Warren",
       "meta": "TE \u00b7 IND",
