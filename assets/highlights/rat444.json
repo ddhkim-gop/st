@@ -4,6 +4,27 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://x.com/Colts/status/2132204708462813259",
+      "player": "Tyler Warren",
+      "meta": "TE \u00b7 IND",
+      "date": "2026-12-13",
+      "author": "Colts",
+      "text": "Jonathan Taylor TOUCHDOWN \n\n\ud83d\udcfa FOX",
+      "verified": true,
+      "faves": 379,
+      "secs": 12,
+      "game_id": "401873114",
+      "game_time": "Q3 9:13",
+      "play_key": "401873114:4018731142634",
+      "played_at": "2026-12-13T19:53:26Z",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2132204652032618497/img/PR40zYfNjLm_7nr7.jpg",
+      "published": "2026-12-13T20:03:11Z",
+      "video": "https://video.twimg.com/amplify_video/2132204652032618497/vid/avc1/1920x1080/yQzKBFVRCCWwIFyV.mp4",
+      "author_name": "Indianapolis Colts",
+      "avatar": "",
+      "author_verified": true
+    },
+    {
       "url": "https://x.com/NFL/status/2132192961282863433",
       "player": "Derrick Henry",
       "meta": "RB \u00b7 BAL",
@@ -183,6 +204,38 @@
       "author_name": "San Francisco 49ers",
       "avatar": "",
       "author_verified": true
+    },
+    {
+      "url": "https://x.com/NFL/status/2132213114041151835",
+      "player": "Fernando Mendoza",
+      "meta": "QB \u00b7 LV",
+      "date": "2026-12-13",
+      "author": "NFL",
+      "text": "Pregame reps with Fernando Mendoza \ud83d\udcaa\n\nLACvsLV \u2013 4:05pm ET on CBS/Paramount+\nStream on @NFLPlus",
+      "verified": false,
+      "faves": 122,
+      "secs": 17,
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2132212268649914368/img/WZTi8Pu247UM6SyC.jpg",
+      "published": "2026-12-13T20:36:35Z",
+      "video": "https://video.twimg.com/amplify_video/2132212268649914368/vid/avc1/1080x1920/9hF3HMRg4iTVxvcO.mp4",
+      "author_name": "NFL",
+      "avatar": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_normal.jpg",
+      "author_verified": true
+    },
+    {
+      "url": "https://www.espn.com/video/clip/_/id/50772003/chase-brown-rushes-put-bengals-ahead",
+      "player": "Ja'Marr Chase",
+      "meta": "WR \u00b7 CIN",
+      "date": "2026-12-13",
+      "author": "ESPN",
+      "text": "Chase Brown rushes in to put Bengals ahead",
+      "verified": true,
+      "faves": 0,
+      "secs": 0,
+      "espn_game": "401873119",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1213/7b81083b-e4e4-4a54-959a-ced67e099bbd/7b81083b-e4e4-4a54-959a-ced67e099bbd.jpg",
+      "published": "2026-12-13T20:32:26Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1213/7b81083b-e4e4-4a54-959a-ced67e099bbd/7b81083b-e4e4-4a54-959a-ced67e099bbd.mp4"
     }
   ]
 }
