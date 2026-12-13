@@ -4,6 +4,27 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://x.com/NFL/status/2132231865675489386",
+      "player": "George Kittle",
+      "meta": "TE \u00b7 SF",
+      "date": "2026-12-13",
+      "author": "NFL",
+      "text": "Double digit TD catches for Kittle this season \ud83d\udd25\n\nLARvsSF on FOX/FOX One\nStream on @NFLPlus",
+      "verified": true,
+      "faves": 284,
+      "secs": 14,
+      "game_id": "401873120",
+      "game_time": "Q1 4:15",
+      "play_key": "401873120:401873120646",
+      "played_at": "2026-12-13T21:49:24Z",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2132231716299538432/img/KVXkfCNC7yhEb0BI.jpg",
+      "published": "2026-12-13T21:51:06Z",
+      "video": "https://video.twimg.com/amplify_video/2132231716299538432/vid/avc1/1920x1080/Lt2000UQYeo3pMm5.mp4",
+      "author_name": "NFL",
+      "avatar": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_normal.jpg",
+      "author_verified": true
+    },
+    {
       "url": "https://x.com/Chiefs/status/2132214275691200676",
       "player": "Patrick Mahomes",
       "meta": "QB \u00b7 KC",
