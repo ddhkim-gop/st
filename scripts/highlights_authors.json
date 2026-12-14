@@ -70,7 +70,7 @@
   "verified": true
  },
  "Buccaneers": {
-  "avatar": "https://pbs.twimg.com/profile_images/2130675260953329665/j92-vnPB_normal.jpg",
+  "avatar": "",
   "name": "Tampa Bay Buccaneers",
   "verified": true
  },
@@ -315,7 +315,7 @@
   "verified": true
  },
  "Seahawks": {
-  "avatar": "",
+  "avatar": "https://pbs.twimg.com/profile_images/2131087879531331585/ufW8DJGR_normal.jpg",
   "name": "Seattle Seahawks",
   "verified": true
  },
