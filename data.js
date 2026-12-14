@@ -8733,7 +8733,7 @@ window.__STATIC_DATA__ = {
           "weight": "259",
           "years_exp": 3,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Out",
           "search_rank": 65
         },
         {
