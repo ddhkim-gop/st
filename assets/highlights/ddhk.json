@@ -4,6 +4,27 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://x.com/BuffaloBills/status/2132334677239136604",
+      "player": "Josh Allen",
+      "meta": "QB \u00b7 BUF",
+      "date": "2026-12-14",
+      "author": "BuffaloBills",
+      "text": "JOSHHHHHH!!\n\n\ud83d\udcfa: NBC",
+      "verified": true,
+      "faves": 1747,
+      "secs": 12,
+      "game_id": "401873122",
+      "game_time": "Q4 0:21",
+      "play_key": "401873122:4018731224240",
+      "played_at": "2026-12-14T04:35:26Z",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2132334480346034177/img/UAUu-GQ7WvmwMVG8.jpg",
+      "published": "2026-12-14T04:39:38Z",
+      "video": "https://video.twimg.com/amplify_video/2132334480346034177/vid/avc1/1920x1080/NO8tEXDyLLXkQzq6.mp4",
+      "author_name": "Buffalo Bills",
+      "avatar": "https://pbs.twimg.com/profile_images/2125273361345310721/hqpmFwpy_normal.jpg",
+      "author_verified": true
+    },
+    {
       "url": "https://x.com/NFL/status/2132328006710693888",
       "player": "Josh Allen",
       "meta": "QB \u00b7 BUF",
