@@ -71,7 +71,7 @@ if ! git diff --quiet scripts/highlights_reviewed.json assets/highlights 2>/dev/
   # blocklist - and on any match (or if the guard can't run) stays local.
   if git show --format= HEAD | python3 -c '
 import sys
-sys.path.insert(0, "/Users/ddhk/Skyler/projects/skyler/app/data")
+sys.path.insert(0, "/Users/ddhk/Skyler/projects/ai/skyler/app/data")
 from egress_guard import guard_outbound
 guard_outbound("", [{"role": "user", "content": sys.stdin.read()}])
 ' >> "$LOG" 2>&1; then
