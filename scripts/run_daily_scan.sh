@@ -66,24 +66,15 @@ if ! git diff --quiet scripts/highlights_reviewed.json assets/highlights 2>/dev/
   git commit -q -m "Highlights: nightly ESPN auto-seed (week $WEEK)" >> "$LOG" 2>&1 \
     && echo "  committed" >> "$LOG" 2>&1
   # Nightly push turned on by David 2026-09-28 (this league sits outside the
-  # vault's GitHub allowlist by his explicit call). It runs unattended, so the
-  # commit first goes through the vault's own egress guard - Skyler's
-  # blocklist - and on any match (or if the guard can't run) stays local.
-  if git show --format= HEAD | python3 -c '
-import sys
-sys.path.insert(0, "/Users/ddhk/Skyler/projects/ai/skyler/app/data")
-from egress_guard import guard_outbound
-guard_outbound("", [{"role": "user", "content": sys.stdin.read()}])
-' >> "$LOG" 2>&1; then
-    if git pull --rebase --autostash -q origin main >> "$LOG" 2>&1; then
-      git push -q origin main >> "$LOG" 2>&1 && echo "  pushed" >> "$LOG" 2>&1
-    else
-      # Never leave the repo mid-rebase: the commit stays on main for the next run.
-      { [ -d .git/rebase-merge ] || [ -d .git/rebase-apply ]; } && git rebase --abort >> "$LOG" 2>&1
-      echo "  PUSH SKIPPED: pull --rebase failed; rebase undone, next run retries" >> "$LOG"
-    fi
+  # vault's GitHub allowlist by his explicit call). The egress-guard check that
+  # used to gate it was dropped 2026-12-14 at David's request (the guard module
+  # itself was removed 2026-12-11), so st now pushes like the other leagues.
+  if git pull --rebase --autostash -q origin main >> "$LOG" 2>&1; then
+    git push -q origin main >> "$LOG" 2>&1 && echo "  pushed" >> "$LOG" 2>&1
   else
-    echo "  PUSH SKIPPED: egress guard matched this commit (or could not run) - left local" >> "$LOG"
+    # Never leave the repo mid-rebase: the commit stays on main for the next run.
+    { [ -d .git/rebase-merge ] || [ -d .git/rebase-apply ]; } && git rebase --abort >> "$LOG" 2>&1
+    echo "  PUSH SKIPPED: pull --rebase failed; rebase undone, next run retries" >> "$LOG"
   fi
 else
   echo "  no highlight changes; nothing pushed" >> "$LOG"
