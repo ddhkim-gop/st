@@ -4,6 +4,27 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://x.com/BuffaloBills/status/2132310027616522749",
+      "player": "Khalil Shakir",
+      "meta": "WR \u00b7 BUF",
+      "date": "2026-12-14",
+      "author": "BuffaloBills",
+      "text": "TD @king_khalil2 \u203c\ufe0f\n\n\ud83d\udcfa: NBC",
+      "verified": true,
+      "faves": 443,
+      "secs": 10,
+      "game_id": "401873122",
+      "game_time": "Q2 0:08",
+      "play_key": "401873122:4018731222230",
+      "played_at": "2026-12-14T02:58:43Z",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2132309535402409984/img/6Cteur2s8VGFJOq2.jpg",
+      "published": "2026-12-14T03:01:41Z",
+      "video": "https://video.twimg.com/amplify_video/2132309535402409984/vid/avc1/1920x1080/0l97r207XsyXZAtU.mp4",
+      "author_name": "Buffalo Bills",
+      "avatar": "https://pbs.twimg.com/profile_images/2125273361345310721/hqpmFwpy_normal.jpg",
+      "author_verified": true
+    },
+    {
       "url": "https://x.com/NFL/status/2132263013009027236",
       "player": "Tre Tucker",
       "meta": "WR \u00b7 LV",
