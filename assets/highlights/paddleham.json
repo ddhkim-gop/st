@@ -4,6 +4,27 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://x.com/NFL/status/2132306267280744878",
+      "player": "Matthew Golden",
+      "meta": "WR \u00b7 GB",
+      "date": "2026-12-14",
+      "author": "NFL",
+      "text": "Matthew Golden turned on the jets for this TD \ud83d\udca8\n\nBUFvsGB on NBC/Peacock\nStream on @NFLPlus",
+      "verified": true,
+      "faves": 729,
+      "secs": 16,
+      "game_id": "401873122",
+      "game_time": "Q2 2:49",
+      "play_key": "401873122:4018731221869",
+      "played_at": "2026-12-14T02:44:44Z",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2132305942570319872/img/tcSr7WK6AgMNHQJO.jpg",
+      "published": "2026-12-14T02:46:45Z",
+      "video": "https://video.twimg.com/amplify_video/2132305942570319872/vid/avc1/1920x1080/FHqsZdc5ieGW3-e3.mp4",
+      "author_name": "NFL",
+      "avatar": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_normal.jpg",
+      "author_verified": true
+    },
+    {
       "url": "https://x.com/packers/status/2132297185957949458",
       "player": "Josh Jacobs",
       "meta": "RB \u00b7 GB",
