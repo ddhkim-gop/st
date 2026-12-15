@@ -6988,21 +6988,6 @@ window.__STATIC_DATA__ = {
           "search_rank": 135
         },
         {
-          "player_id": "11583",
-          "espn_id": null,
-          "name": "Jonathon Brooks",
-          "position": "RB",
-          "team": "CAR",
-          "birth_date": "2003-07-21",
-          "college": "Texas",
-          "height": "72",
-          "weight": "216",
-          "years_exp": 2,
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 88
-        },
-        {
           "player_id": "11628",
           "espn_id": null,
           "name": "Marvin Harrison Jr.",
@@ -7033,19 +7018,19 @@ window.__STATIC_DATA__ = {
           "search_rank": 132
         },
         {
-          "player_id": "12524",
+          "player_id": "11729",
           "espn_id": null,
-          "name": "Shedeur Sanders",
-          "position": "QB",
-          "team": "CLE",
-          "birth_date": "2002-02-07",
-          "college": "Colorado",
-          "height": "74",
-          "weight": "212",
-          "years_exp": 1,
+          "name": "Sione Vaki",
+          "position": "RB",
+          "team": "DET",
+          "birth_date": "2001-07-30",
+          "college": "Utah",
+          "height": "71",
+          "weight": "216",
+          "years_exp": 2,
           "status": "Active",
-          "injury_status": null,
-          "search_rank": 227
+          "injury_status": "Out",
+          "search_rank": 527
         },
         {
           "player_id": "12533",
@@ -7076,21 +7061,6 @@ window.__STATIC_DATA__ = {
           "status": "Active",
           "injury_status": null,
           "search_rank": 62
-        },
-        {
-          "player_id": "13285",
-          "espn_id": null,
-          "name": "Malachi Fields",
-          "position": "WR",
-          "team": "NYG",
-          "birth_date": "2003-08-26",
-          "college": "Notre Dame",
-          "height": "76",
-          "weight": "222",
-          "years_exp": 0,
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 201
         },
         {
           "player_id": "13337",
@@ -7303,11 +7273,41 @@ window.__STATIC_DATA__ = {
           "search_rank": 27
         },
         {
-          "player_id": "PHI",
+          "player_id": "9229",
           "espn_id": null,
-          "name": "Philadelphia Eagles",
+          "name": "Anthony Richardson Sr.",
+          "position": "QB",
+          "team": "IND",
+          "birth_date": "2002-05-22",
+          "college": "Florida",
+          "height": "76",
+          "weight": "244",
+          "years_exp": 3,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 473
+        },
+        {
+          "player_id": "CHI",
+          "espn_id": null,
+          "name": "Chicago Bears",
           "position": "DEF",
-          "team": "PHI",
+          "team": "CHI",
+          "birth_date": null,
+          "college": null,
+          "height": null,
+          "weight": null,
+          "years_exp": null,
+          "status": null,
+          "injury_status": null,
+          "search_rank": null
+        },
+        {
+          "player_id": "CLE",
+          "espn_id": null,
+          "name": "Cleveland Browns",
+          "position": "DEF",
+          "team": "CLE",
           "birth_date": null,
           "college": null,
           "height": null,
@@ -7365,7 +7365,7 @@ window.__STATIC_DATA__ = {
           "weight": "226",
           "years_exp": 2,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 22
         },
         {
@@ -7425,7 +7425,7 @@ window.__STATIC_DATA__ = {
           "weight": "191",
           "years_exp": 1,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 118
         },
         {
@@ -7485,7 +7485,7 @@ window.__STATIC_DATA__ = {
           "weight": "225",
           "years_exp": 9,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 39
         },
         {
@@ -7574,8 +7574,8 @@ window.__STATIC_DATA__ = {
           "height": "71",
           "weight": "230",
           "years_exp": 7,
-          "status": "Active",
-          "injury_status": null,
+          "status": "Inactive",
+          "injury_status": "IR",
           "search_rank": 42
         },
         {
@@ -7635,7 +7635,7 @@ window.__STATIC_DATA__ = {
           "weight": "185",
           "years_exp": 3,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 484
         },
         {
@@ -7791,7 +7791,7 @@ window.__STATIC_DATA__ = {
           "weight": "209",
           "years_exp": 1,
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": "Questionable",
           "search_rank": 44
         },
         {
@@ -7956,7 +7956,7 @@ window.__STATIC_DATA__ = {
           "weight": "215",
           "years_exp": 4,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 19
         },
         {
@@ -7986,7 +7986,7 @@ window.__STATIC_DATA__ = {
           "weight": "207",
           "years_exp": 4,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 13
         },
         {
@@ -8082,7 +8082,7 @@ window.__STATIC_DATA__ = {
           "weight": "210",
           "years_exp": 2,
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": null,
           "search_rank": 20
         },
         {
@@ -8187,7 +8187,7 @@ window.__STATIC_DATA__ = {
           "weight": "204",
           "years_exp": 6,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Out",
           "search_rank": 46
         },
         {
@@ -8247,7 +8247,7 @@ window.__STATIC_DATA__ = {
           "weight": "218",
           "years_exp": 6,
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": "Questionable",
           "search_rank": 65
         },
         {
@@ -8337,7 +8337,7 @@ window.__STATIC_DATA__ = {
           "weight": "253",
           "years_exp": 3,
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": null,
           "search_rank": 104
         },
         {
@@ -8437,19 +8437,19 @@ window.__STATIC_DATA__ = {
           "search_rank": 91
         },
         {
-          "player_id": "11559",
+          "player_id": "11786",
           "espn_id": null,
-          "name": "Michael Penix Jr.",
-          "position": "QB",
-          "team": "ATL",
-          "birth_date": "2000-05-08",
-          "college": "Washington",
-          "height": "75",
-          "weight": "220",
+          "name": "Cam Little",
+          "position": "K",
+          "team": "JAX",
+          "birth_date": "2003-08-17",
+          "college": "Arkansas",
+          "height": "73",
+          "weight": "172",
           "years_exp": 2,
           "status": "Active",
-          "injury_status": "Out",
-          "search_rank": 228
+          "injury_status": null,
+          "search_rank": 132
         },
         {
           "player_id": "12518",
@@ -8465,6 +8465,21 @@ window.__STATIC_DATA__ = {
           "status": "Active",
           "injury_status": null,
           "search_rank": 49
+        },
+        {
+          "player_id": "13269",
+          "espn_id": null,
+          "name": "Fernando Mendoza",
+          "position": "QB",
+          "team": "LV",
+          "birth_date": "2003-10-01",
+          "college": "Indiana",
+          "height": "77",
+          "weight": "225",
+          "years_exp": 0,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 108
         },
         {
           "player_id": "13274",
@@ -8523,7 +8538,7 @@ window.__STATIC_DATA__ = {
           "weight": "211",
           "years_exp": 13,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 180
         },
         {
@@ -8553,7 +8568,7 @@ window.__STATIC_DATA__ = {
           "weight": "209",
           "years_exp": 9,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "search_rank": 88
         },
         {
@@ -8583,7 +8598,7 @@ window.__STATIC_DATA__ = {
           "weight": "214",
           "years_exp": 17,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 65
         },
         {
@@ -8598,7 +8613,7 @@ window.__STATIC_DATA__ = {
           "weight": "220",
           "years_exp": 6,
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": null,
           "search_rank": 36
         },
         {
@@ -8632,21 +8647,6 @@ window.__STATIC_DATA__ = {
           "search_rank": 4
         },
         {
-          "player_id": "7571",
-          "espn_id": null,
-          "name": "Rashod Bateman",
-          "position": "WR",
-          "team": "BAL",
-          "birth_date": "1999-11-29",
-          "college": "Minnesota",
-          "height": "73",
-          "weight": "193",
-          "years_exp": 5,
-          "status": "Active",
-          "injury_status": "Questionable",
-          "search_rank": 203
-        },
-        {
           "player_id": "7588",
           "espn_id": null,
           "name": "Javonte Williams",
@@ -8658,7 +8658,7 @@ window.__STATIC_DATA__ = {
           "weight": "222",
           "years_exp": 5,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 30
         },
         {
@@ -8733,7 +8733,7 @@ window.__STATIC_DATA__ = {
           "weight": "259",
           "years_exp": 3,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Out",
           "search_rank": 65
         },
         {
@@ -8784,7 +8784,7 @@ window.__STATIC_DATA__ = {
           "weight": "235",
           "years_exp": 2,
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": null,
           "search_rank": 19
         },
         {
@@ -8829,7 +8829,7 @@ window.__STATIC_DATA__ = {
           "weight": "225",
           "years_exp": 1,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "search_rank": 385
         },
         {
@@ -8859,7 +8859,7 @@ window.__STATIC_DATA__ = {
           "weight": "221",
           "years_exp": 1,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "search_rank": 45
         },
         {
@@ -8876,6 +8876,21 @@ window.__STATIC_DATA__ = {
           "status": "Active",
           "injury_status": null,
           "search_rank": 40
+        },
+        {
+          "player_id": "12522",
+          "espn_id": null,
+          "name": "Cam Ward",
+          "position": "QB",
+          "team": "TEN",
+          "birth_date": "2002-05-25",
+          "college": "Miami (FL)",
+          "height": "74",
+          "weight": "219",
+          "years_exp": 1,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 116
         },
         {
           "player_id": "13287",
@@ -8904,23 +8919,8 @@ window.__STATIC_DATA__ = {
           "weight": "208",
           "years_exp": 0,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 199
-        },
-        {
-          "player_id": "13322",
-          "espn_id": null,
-          "name": "Sam Roush",
-          "position": "TE",
-          "team": "CHI",
-          "birth_date": "2003-09-06",
-          "college": "Stanford",
-          "height": "77",
-          "weight": "267",
-          "years_exp": 0,
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 630
         },
         {
           "player_id": "13421",
@@ -8994,7 +8994,7 @@ window.__STATIC_DATA__ = {
           "weight": "215",
           "years_exp": 7,
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": null,
           "search_rank": 130
         },
         {
@@ -9069,7 +9069,7 @@ window.__STATIC_DATA__ = {
           "weight": "202",
           "years_exp": 3,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "search_rank": 1
         },
         {
@@ -9099,7 +9099,7 @@ window.__STATIC_DATA__ = {
           "weight": "179",
           "years_exp": 3,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 99
         },
         {
@@ -9225,7 +9225,7 @@ window.__STATIC_DATA__ = {
           "weight": "215",
           "years_exp": 0,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Out",
           "search_rank": 153
         },
         {
@@ -9546,7 +9546,7 @@ window.__STATIC_DATA__ = {
           "weight": "215",
           "years_exp": 1,
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": null,
           "search_rank": 37
         },
         {
@@ -9563,6 +9563,21 @@ window.__STATIC_DATA__ = {
           "status": "Active",
           "injury_status": null,
           "search_rank": 56
+        },
+        {
+          "player_id": "12492",
+          "espn_id": null,
+          "name": "Pat Bryant",
+          "position": "WR",
+          "team": "DEN",
+          "birth_date": "2002-12-10",
+          "college": "Illinois",
+          "height": "74",
+          "weight": "204",
+          "years_exp": 1,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 172
         },
         {
           "player_id": "12517",
@@ -9608,21 +9623,6 @@ window.__STATIC_DATA__ = {
           "status": "Inactive",
           "injury_status": "IR",
           "search_rank": 39
-        },
-        {
-          "player_id": "12530",
-          "espn_id": null,
-          "name": "Travis Hunter",
-          "position": "WR/DB",
-          "team": "JAX",
-          "birth_date": "2003-05-18",
-          "college": "Colorado",
-          "height": "73",
-          "weight": "185",
-          "years_exp": 1,
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 104
         },
         {
           "player_id": "12718",
@@ -9726,7 +9726,7 @@ window.__STATIC_DATA__ = {
           "weight": "198",
           "years_exp": 6,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 10
         },
         {
@@ -9756,7 +9756,7 @@ window.__STATIC_DATA__ = {
           "weight": "184",
           "years_exp": 4,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 53
         },
         {
@@ -10079,6 +10079,296 @@ window.__STATIC_DATA__ = {
     }
   ],
   "transactions": [
+    {
+      "season": "2026",
+      "week": 14,
+      "created": "Dec 13, 2026 • 8:06 AM PT",
+      "transaction_id": "1437872266250575872",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "ddhk"
+      ],
+      "added": [],
+      "dropped": [
+        {
+          "name": "Isiah Pacheco",
+          "position": "RB",
+          "team": "DET"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "created": "Dec 10, 2026 • 4:31 PM PT",
+      "transaction_id": "1436912146666508288",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "rat444"
+      ],
+      "added": [
+        {
+          "name": "Fernando Mendoza",
+          "position": "QB",
+          "team": "LV"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Michael Penix Jr.",
+          "position": "QB",
+          "team": "ATL"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "created": "Dec 10, 2026 • 4:30 PM PT",
+      "transaction_id": "1436912066244931584",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "rat444"
+      ],
+      "added": [
+        {
+          "name": "Cam Little",
+          "position": "K",
+          "team": "JAX"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Rashod Bateman",
+          "position": "WR",
+          "team": "BAL"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "created": "Dec 9, 2026 • 12:25 AM PT",
+      "transaction_id": "1436306848302006272",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "ddhk"
+      ],
+      "added": [
+        {
+          "name": "Anthony Richardson Sr.",
+          "position": "QB",
+          "team": "IND"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Shedeur Sanders",
+          "position": "QB",
+          "team": "CLE"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "created": "Dec 9, 2026 • 12:23 AM PT",
+      "transaction_id": "1436306209639514112",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "ddhk"
+      ],
+      "added": [
+        {
+          "name": "Chicago Bears",
+          "position": "DEF",
+          "team": "CHI"
+        }
+      ],
+      "dropped": [],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "created": "Dec 9, 2026 • 12:21 AM PT",
+      "transaction_id": "1436305681710850048",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "ddhk"
+      ],
+      "added": [
+        {
+          "name": "Isiah Pacheco",
+          "position": "RB",
+          "team": "DET"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Jonathon Brooks",
+          "position": "RB",
+          "team": "CAR"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "created": "Dec 9, 2026 • 12:20 AM PT",
+      "transaction_id": "1436305416211419136",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "ddhk"
+      ],
+      "added": [
+        {
+          "name": "Sione Vaki",
+          "position": "RB",
+          "team": "DET"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Malachi Fields",
+          "position": "WR",
+          "team": "NYG"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "created": "Dec 9, 2026 • 12:19 AM PT",
+      "transaction_id": "1436305154524577792",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "ddhk"
+      ],
+      "added": [
+        {
+          "name": "Cleveland Browns",
+          "position": "DEF",
+          "team": "CLE"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Philadelphia Eagles",
+          "position": "DEF",
+          "team": "PHI"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 13,
+      "created": "Dec 8, 2026 • 9:03 AM PT",
+      "transaction_id": "1436074804653338624",
+      "type": "waiver",
+      "status": "complete",
+      "teams": [
+        "churlz98"
+      ],
+      "added": [
+        {
+          "name": "Pat Bryant",
+          "position": "WR",
+          "team": "DEN"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Travis Hunter",
+          "position": "WR/DB",
+          "team": "JAX"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 15,
+      "notes": "Your waiver claim was processed successfully!"
+    },
+    {
+      "season": "2026",
+      "week": 13,
+      "created": "Dec 7, 2026 • 8:51 PM PT",
+      "transaction_id": "1435890530855682048",
+      "type": "waiver",
+      "status": "failed",
+      "teams": [
+        "avocadoshake"
+      ],
+      "added": [
+        {
+          "name": "Pat Bryant",
+          "position": "WR",
+          "team": "DEN"
+        }
+      ],
+      "dropped": [],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": "This player was claimed by another owner."
+    },
+    {
+      "season": "2026",
+      "week": 13,
+      "created": "Dec 6, 2026 • 11:28 PM PT",
+      "transaction_id": "1435567659553923072",
+      "type": "waiver",
+      "status": "complete",
+      "teams": [
+        "avocadoshake"
+      ],
+      "added": [
+        {
+          "name": "Cam Ward",
+          "position": "QB",
+          "team": "TEN"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Sam Roush",
+          "position": "TE",
+          "team": "CHI"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 2,
+      "notes": "Your waiver claim was processed successfully!"
+    },
     {
       "season": "2026",
       "week": 13,
@@ -14604,7 +14894,7 @@ window.__STATIC_DATA__ = {
         {
           "name": "Joe Mixon",
           "position": "RB",
-          "team": null
+          "team": "SEA"
         }
       ],
       "faab": 0,
@@ -14931,7 +15221,7 @@ window.__STATIC_DATA__ = {
         {
           "name": "Joe Mixon",
           "position": "RB",
-          "team": null
+          "team": "SEA"
         }
       ],
       "dropped": [
@@ -30074,67 +30364,67 @@ window.__STATIC_DATA__ = {
     "2026": [
       {
         "name": "avocadoshake",
-        "wins": 9,
+        "wins": 10,
         "losses": 3,
         "ties": 0,
-        "pf": 2647.18,
-        "pa": 2496.62
+        "pf": 2844.68,
+        "pa": 2671.82
+      },
+      {
+        "name": "paddleham",
+        "wins": 8,
+        "losses": 5,
+        "ties": 0,
+        "pf": 2822.8,
+        "pa": 2769.6
       },
       {
         "name": "ochen07",
         "wins": 7,
-        "losses": 5,
+        "losses": 6,
         "ties": 0,
-        "pf": 2732.68,
-        "pa": 2646.16
+        "pf": 2928.52,
+        "pa": 2856.64
       },
       {
-        "name": "paddleham",
+        "name": "ddhk",
         "wins": 7,
-        "losses": 5,
+        "losses": 6,
         "ties": 0,
-        "pf": 2612.32,
-        "pa": 2573.76
+        "pf": 2894.12,
+        "pa": 2783.3
       },
       {
         "name": "churlz98",
         "wins": 7,
-        "losses": 5,
-        "ties": 0,
-        "pf": 2537.08,
-        "pa": 2543.36
-      },
-      {
-        "name": "ddhk",
-        "wins": 6,
         "losses": 6,
         "ties": 0,
-        "pf": 2666.48,
-        "pa": 2616.66
+        "pf": 2712.28,
+        "pa": 2740.86
       },
       {
         "name": "edelgreco30",
         "wins": 5,
-        "losses": 7,
+        "losses": 8,
         "ties": 0,
-        "pf": 2602.18,
-        "pa": 2581.34
+        "pf": 2736.7,
+        "pa": 2783.46
       },
       {
         "name": "rat444",
         "wins": 5,
-        "losses": 7,
+        "losses": 8,
         "ties": 0,
-        "pf": 2494.2,
-        "pa": 2522.84
+        "pf": 2660.84,
+        "pa": 2750.48
       },
       {
         "name": "justinlau3",
-        "wins": 2,
+        "wins": 3,
         "losses": 10,
         "ties": 0,
-        "pf": 2430.52,
-        "pa": 2741.9
+        "pf": 2632.64,
+        "pa": 2876.42
       }
     ]
   },
