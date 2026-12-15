@@ -5943,7 +5943,7 @@
  },
  "https://www.espn.com/video/clip/_/id/50785082/dk-metcalf-creates-separation-travis-hunter-big-gain": {
   "espn_game": "401873123",
-  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1215/b72ec103-3c6d-4743-867c-62fc894160a7/b72ec103-3c6d-4743-867c-62fc894160a7.jpg",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1214/b72ec1033c6d4743867c62fc894160a71345/b72ec1033c6d4743867c62fc894160a71345.jpg",
   "published": "2026-12-15T02:14:05Z",
   "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1215/b72ec103-3c6d-4743-867c-62fc894160a7/b72ec103-3c6d-4743-867c-62fc894160a7.mp4"
  },
@@ -5953,7 +5953,7 @@
   "game_time": "Q2 6:53",
   "play_key": "401873123:4018731231539",
   "played_at": "2026-12-15T02:14:15Z",
-  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1215/9d652e6d-6791-44e6-a1e9-8b59be4dda7c/9d652e6d-6791-44e6-a1e9-8b59be4dda7c.jpg",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1214/9d652e6d679144e6a1e98b59be4dda7c1347/9d652e6d679144e6a1e98b59be4dda7c1347.jpg",
   "published": "2026-12-15T02:24:47Z",
   "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1215/9d652e6d-6791-44e6-a1e9-8b59be4dda7c/9d652e6d-6791-44e6-a1e9-8b59be4dda7c.mp4"
  },
@@ -5963,9 +5963,29 @@
   "game_time": "Q2 1:07",
   "play_key": "401873123:4018731231956",
   "played_at": "2026-12-15T02:34:54Z",
-  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1215/bf74e4a8-0091-48a3-a7d6-655b447f2cc6/bf74e4a8-0091-48a3-a7d6-655b447f2cc6.jpg",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1214/bf74e4a8009148a3a7d6655b447f2cc61345/bf74e4a8009148a3a7d6655b447f2cc61345.jpg",
   "published": "2026-12-15T02:45:15Z",
   "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1215/bf74e4a8-0091-48a3-a7d6-655b447f2cc6/bf74e4a8-0091-48a3-a7d6-655b447f2cc6.mp4"
+ },
+ "https://www.espn.com/video/clip/_/id/50785861/jaguars-deny-mason-rudolph-dk-metcalf-fourth-down": {
+  "espn_game": "401873123",
+  "game_id": "401873123",
+  "game_time": "Q4 6:52",
+  "play_key": "401873123:4018731233498",
+  "played_at": "2026-12-15T03:50:57Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1215/a1bb1464-4cb7-4c24-a613-46ec8935303f/a1bb1464-4cb7-4c24-a613-46ec8935303f.jpg",
+  "published": "2026-12-15T03:53:05Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1215/a1bb1464-4cb7-4c24-a613-46ec8935303f/a1bb1464-4cb7-4c24-a613-46ec8935303f.mp4"
+ },
+ "https://www.espn.com/video/clip/_/id/50785990/jakobi-meyers-scores-td-jaguars-continue-rout-steelers": {
+  "espn_game": "401873123",
+  "game_id": "401873123",
+  "game_time": "Q4 7:27",
+  "play_key": "401873123:4018731233402",
+  "played_at": "2026-12-15T03:45:51Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1215/b2a2202a-307e-4024-9df3-79459f51074f/b2a2202a-307e-4024-9df3-79459f51074f.jpg",
+  "published": "2026-12-15T04:02:17Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1215/b2a2202a-307e-4024-9df3-79459f51074f/b2a2202a-307e-4024-9df3-79459f51074f.mp4"
  },
  "https://www.youtube.com/shorts/-9mLHMkLMRw": {
   "poster": "https://i.ytimg.com/vi/-9mLHMkLMRw/hqdefault.jpg",
@@ -10873,6 +10893,11 @@
   "published": "2026-11-08T19:00:20Z",
   "youtube": "hQeYwk32JCo"
  },
+ "https://www.youtube.com/shorts/hQtwtk3L9Z4": {
+  "poster": "https://i.ytimg.com/vi/hQtwtk3L9Z4/hqdefault.jpg",
+  "published": "2026-12-14T23:25:20Z",
+  "youtube": "hQtwtk3L9Z4"
+ },
  "https://www.youtube.com/shorts/hSoS2N725NE": {
   "poster": "https://i.ytimg.com/vi/hSoS2N725NE/hqdefault.jpg",
   "published": "2026-12-06T23:50:29Z",
@@ -15427,6 +15452,24 @@
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2088683839442788352/img/XISorwuu9TI2iLQz.jpg",
   "published": "2026-12-06T19:03:09Z",
   "video": "https://video.twimg.com/amplify_video/2088683839442788352/vid/avc1/1080x1080/TVU0iXBt1PcfWNvo.mp4"
+ },
+ "https://x.com/Jaguars/status/2132666633323782331": {
+  "game_id": "401873123",
+  "game_time": "Q2 1:07",
+  "play_key": "401873123:4018731231956",
+  "played_at": "2026-12-15T02:34:54Z",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2132665832958504960/img/yrnjMkbuu763JO7i.jpg",
+  "published": "2026-12-15T02:38:43Z",
+  "video": "https://video.twimg.com/amplify_video/2132665832958504960/vid/avc1/1920x1080/qOC5Z_5-LTn3U4G8.mp4"
+ },
+ "https://x.com/Jaguars/status/2132683951152005170": {
+  "game_id": "401873123",
+  "game_time": "Q4 7:27",
+  "play_key": "401873123:4018731233402",
+  "played_at": "2026-12-15T03:45:51Z",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2132683037414735872/img/1W4-QCTAPCguvkFJ.jpg",
+  "published": "2026-12-15T03:47:31Z",
+  "video": "https://video.twimg.com/amplify_video/2132683037414735872/vid/avc1/1920x1080/ayJn_EmLtxnwkH41.mp4"
  },
  "https://x.com/JamesCookMuse/status/2095517719374307408": {
   "poster": "https://pbs.twimg.com/amplify_video_thumb/1843002707139051520/img/WK7_x035YPNSDl7d.jpg?name=orig",
