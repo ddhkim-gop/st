@@ -7791,7 +7791,7 @@ window.__STATIC_DATA__ = {
           "weight": "209",
           "years_exp": 1,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 44
         },
         {
@@ -8127,7 +8127,7 @@ window.__STATIC_DATA__ = {
           "weight": "231",
           "years_exp": 12,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 60
         },
         {
@@ -8247,7 +8247,7 @@ window.__STATIC_DATA__ = {
           "weight": "218",
           "years_exp": 6,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 65
         },
         {
@@ -8994,7 +8994,7 @@ window.__STATIC_DATA__ = {
           "weight": "215",
           "years_exp": 7,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 130
         },
         {
@@ -9375,7 +9375,7 @@ window.__STATIC_DATA__ = {
           "weight": "220",
           "years_exp": 5,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 42
         },
         {
@@ -9516,7 +9516,7 @@ window.__STATIC_DATA__ = {
           "weight": "224",
           "years_exp": 3,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Out",
           "search_rank": 125
         },
         {
@@ -30365,66 +30365,66 @@ window.__STATIC_DATA__ = {
       {
         "name": "avocadoshake",
         "wins": 10,
-        "losses": 3,
+        "losses": 4,
         "ties": 0,
-        "pf": 2844.68,
-        "pa": 2671.82
+        "pf": 3017.36,
+        "pa": 2851.56
+      },
+      {
+        "name": "ddhk",
+        "wins": 8,
+        "losses": 6,
+        "ties": 0,
+        "pf": 3134.66,
+        "pa": 3017.3
       },
       {
         "name": "paddleham",
         "wins": 8,
-        "losses": 5,
+        "losses": 6,
         "ties": 0,
-        "pf": 2822.8,
-        "pa": 2769.6
+        "pf": 3061.74,
+        "pa": 3018.58
+      },
+      {
+        "name": "churlz98",
+        "wins": 8,
+        "losses": 6,
+        "ties": 0,
+        "pf": 2953.62,
+        "pa": 2942.6
       },
       {
         "name": "ochen07",
         "wins": 7,
-        "losses": 6,
+        "losses": 7,
         "ties": 0,
-        "pf": 2928.52,
-        "pa": 2856.64
+        "pf": 3130.26,
+        "pa": 3097.98
       },
       {
-        "name": "ddhk",
-        "wins": 7,
-        "losses": 6,
+        "name": "rat444",
+        "wins": 6,
+        "losses": 8,
         "ties": 0,
-        "pf": 2894.12,
-        "pa": 2783.3
-      },
-      {
-        "name": "churlz98",
-        "wins": 7,
-        "losses": 6,
-        "ties": 0,
-        "pf": 2712.28,
-        "pa": 2740.86
+        "pf": 2840.58,
+        "pa": 2923.16
       },
       {
         "name": "edelgreco30",
         "wins": 5,
-        "losses": 8,
+        "losses": 9,
         "ties": 0,
-        "pf": 2736.7,
-        "pa": 2783.46
-      },
-      {
-        "name": "rat444",
-        "wins": 5,
-        "losses": 8,
-        "ties": 0,
-        "pf": 2660.84,
-        "pa": 2750.48
+        "pf": 2970.7,
+        "pa": 3023.99
       },
       {
         "name": "justinlau3",
-        "wins": 3,
+        "wins": 4,
         "losses": 10,
         "ties": 0,
-        "pf": 2632.64,
-        "pa": 2876.42
+        "pf": 2881.62,
+        "pa": 3115.36
       }
     ]
   },
