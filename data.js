@@ -8923,21 +8923,6 @@ window.__STATIC_DATA__ = {
           "search_rank": 199
         },
         {
-          "player_id": "13421",
-          "espn_id": null,
-          "name": "Eli Raridon",
-          "position": "TE",
-          "team": "NE",
-          "birth_date": "2004-02-12",
-          "college": "Notre Dame",
-          "height": "78",
-          "weight": "245",
-          "years_exp": 0,
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 363
-        },
-        {
           "player_id": "3294",
           "espn_id": 2577417,
           "name": "Dak Prescott",
@@ -9026,21 +9011,6 @@ window.__STATIC_DATA__ = {
           "status": "Active",
           "injury_status": null,
           "search_rank": 220
-        },
-        {
-          "player_id": "6783",
-          "espn_id": 4241463,
-          "name": "Jerry Jeudy",
-          "position": "WR",
-          "team": "CLE",
-          "birth_date": "1999-04-24",
-          "college": "Alabama",
-          "height": "73",
-          "weight": "195",
-          "years_exp": 6,
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 160
         },
         {
           "player_id": "6803",
@@ -10079,6 +10049,50 @@ window.__STATIC_DATA__ = {
     }
   ],
   "transactions": [
+    {
+      "season": "2026",
+      "week": 15,
+      "created": "Dec 16, 2026 • 9:41 PM PT",
+      "transaction_id": "1439164631930146816",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "avocadoshake"
+      ],
+      "added": [],
+      "dropped": [
+        {
+          "name": "Jerry Jeudy",
+          "position": "WR",
+          "team": "CLE"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 15,
+      "created": "Dec 16, 2026 • 9:41 PM PT",
+      "transaction_id": "1439164592809865216",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "avocadoshake"
+      ],
+      "added": [],
+      "dropped": [
+        {
+          "name": "Eli Raridon",
+          "position": "TE",
+          "team": "NE"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
     {
       "season": "2026",
       "week": 15,
