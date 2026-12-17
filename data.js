@@ -9805,11 +9805,11 @@ window.__STATIC_DATA__ = {
           "search_rank": 1
         },
         {
-          "player_id": "LAR",
+          "player_id": "SF",
           "espn_id": null,
-          "name": "Los Angeles Rams",
+          "name": "San Francisco 49ers",
           "position": "DEF",
-          "team": "LAR",
+          "team": "SF",
           "birth_date": null,
           "college": null,
           "height": null,
@@ -10049,6 +10049,34 @@ window.__STATIC_DATA__ = {
     }
   ],
   "transactions": [
+    {
+      "season": "2026",
+      "week": 15,
+      "created": "Dec 17, 2026 • 8:18 AM PT",
+      "transaction_id": "1439324807026982912",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "churlz98"
+      ],
+      "added": [
+        {
+          "name": "San Francisco 49ers",
+          "position": "DEF",
+          "team": "SF"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Los Angeles Rams",
+          "position": "DEF",
+          "team": "LAR"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
     {
       "season": "2026",
       "week": 15,
