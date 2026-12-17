@@ -1,6 +1,6 @@
 {
   "team": "edelgreco30",
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -196,21 +196,6 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1213/8563d16e-6764-4c7e-9581-629ae256ddaf/8563d16e-6764-4c7e-9581-629ae256ddaf.jpg",
       "published": "2026-12-13T18:40:52Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1213/8563d16e-6764-4c7e-9581-629ae256ddaf/8563d16e-6764-4c7e-9581-629ae256ddaf.mp4"
-    },
-    {
-      "url": "https://www.espn.com/video/clip/_/id/50735554/could-daniels-aiyuk-field-together-week",
-      "player": "Jayden Daniels",
-      "meta": "QB \u00b7 WAS",
-      "date": "2026-12-09",
-      "author": "ESPN",
-      "text": "Could Daniels and Aiyuk be on the field together this week?. John Keim discusses the possibility both Jayden Daniels and Brandon Aiyuk will be on the field in Week 14.",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873113",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1209/dm_261209_Commanders_IA/dm_261209_Commanders_IA.jpg",
-      "published": "2026-12-09T22:45:20Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1209/dm_261209_Commanders_IA/dm_261209_Commanders_IA.mp4"
     }
   ]
 }

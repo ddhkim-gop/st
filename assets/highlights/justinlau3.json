@@ -1,6 +1,6 @@
 {
   "team": "justinlau3",
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -290,6 +290,27 @@
       "author_verified": true
     },
     {
+      "url": "https://www.youtube.com/shorts/G5ICjJQttWk",
+      "player": "Bryce Young",
+      "meta": "QB \u00b7 CAR",
+      "date": "2026-12-13",
+      "author": "CarolinaPanthers",
+      "text": "Tommy Tremble's 58-yard catch-and-run for the TD! #carolinapanthers #nfl #NOvsCAR",
+      "verified": true,
+      "faves": 31,
+      "secs": 22,
+      "game_id": "401873115",
+      "game_time": "Q2 7:38",
+      "play_key": "401873115:4018731151706",
+      "played_at": "2026-12-13T19:09:39Z",
+      "poster": "https://i.ytimg.com/vi/G5ICjJQttWk/hqdefault.jpg",
+      "published": "2026-12-13T19:30:00Z",
+      "youtube": "G5ICjJQttWk",
+      "author_name": "Carolina Panthers",
+      "avatar": "",
+      "author_verified": true
+    },
+    {
       "url": "https://www.espn.com/video/clip/_/id/50771148/kyle-monangai-pads-bears-lead-td-run",
       "player": "Kyle Monangai",
       "meta": "RB \u00b7 CHI",
@@ -309,23 +330,25 @@
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1213/c74116ac-6fc6-4cce-845e-f081c715ef54/c74116ac-6fc6-4cce-845e-f081c715ef54.mp4"
     },
     {
-      "url": "https://www.espn.com/video/clip/_/id/50770899/bryce-young-finds-tommy-tremble-panthers-opening-td",
+      "url": "https://www.youtube.com/shorts/tG2vvAoUo04",
       "player": "Bryce Young",
       "meta": "QB \u00b7 CAR",
       "date": "2026-12-13",
-      "author": "ESPN",
-      "text": "Bryce Young finds Tommy Tremble for Panthers' opening TD",
+      "author": "CarolinaPanthers",
+      "text": "Bryce Young hits Tommy Tremble for the TD vs. Saints! #carolinapanthers #nfl #NOvsCAR",
       "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873115",
+      "faves": 52,
+      "secs": 16,
       "game_id": "401873115",
       "game_time": "Q1 10:54",
       "play_key": "401873115:401873115331",
       "played_at": "2026-12-13T18:10:02Z",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1213/a25fc31c-ab59-4675-8adc-8a1054b4dd1e/a25fc31c-ab59-4675-8adc-8a1054b4dd1e.jpg",
-      "published": "2026-12-13T18:24:22Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1213/a25fc31c-ab59-4675-8adc-8a1054b4dd1e/a25fc31c-ab59-4675-8adc-8a1054b4dd1e.mp4"
+      "poster": "https://i.ytimg.com/vi/tG2vvAoUo04/hqdefault.jpg",
+      "published": "2026-12-13T18:25:48Z",
+      "youtube": "tG2vvAoUo04",
+      "author_name": "Carolina Panthers",
+      "avatar": "",
+      "author_verified": true
     },
     {
       "url": "https://www.youtube.com/shorts/QS9-e04n5F8",

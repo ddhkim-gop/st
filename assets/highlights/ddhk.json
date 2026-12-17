@@ -1,6 +1,6 @@
 {
   "team": "ddhk",
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -229,6 +229,27 @@
       "author_verified": true
     },
     {
+      "url": "https://www.youtube.com/shorts/G5ICjJQttWk",
+      "player": "Tommy Tremble",
+      "meta": "TE \u00b7 CAR",
+      "date": "2026-12-13",
+      "author": "CarolinaPanthers",
+      "text": "Tommy Tremble's 58-yard catch-and-run for the TD! #carolinapanthers #nfl #NOvsCAR",
+      "verified": true,
+      "faves": 31,
+      "secs": 22,
+      "game_id": "401873115",
+      "game_time": "Q2 7:38",
+      "play_key": "401873115:4018731151706",
+      "played_at": "2026-12-13T19:09:39Z",
+      "poster": "https://i.ytimg.com/vi/G5ICjJQttWk/hqdefault.jpg",
+      "published": "2026-12-13T19:30:00Z",
+      "youtube": "G5ICjJQttWk",
+      "author_name": "Carolina Panthers",
+      "avatar": "",
+      "author_verified": true
+    },
+    {
       "url": "https://x.com/Colts/status/2132189260585247184",
       "player": "Anthony Richardson Sr.",
       "meta": "QB \u00b7 IND",
@@ -246,6 +267,27 @@
       "published": "2026-12-13T19:01:48Z",
       "video": "https://video.twimg.com/amplify_video/2132189044943605760/vid/avc1/1920x1080/4xkvYH81GLPxUMBK.mp4",
       "author_name": "Indianapolis Colts",
+      "avatar": "",
+      "author_verified": true
+    },
+    {
+      "url": "https://www.youtube.com/shorts/tG2vvAoUo04",
+      "player": "Tommy Tremble",
+      "meta": "TE \u00b7 CAR",
+      "date": "2026-12-13",
+      "author": "CarolinaPanthers",
+      "text": "Bryce Young hits Tommy Tremble for the TD vs. Saints! #carolinapanthers #nfl #NOvsCAR",
+      "verified": true,
+      "faves": 52,
+      "secs": 16,
+      "game_id": "401873115",
+      "game_time": "Q1 10:54",
+      "play_key": "401873115:401873115331",
+      "played_at": "2026-12-13T18:10:02Z",
+      "poster": "https://i.ytimg.com/vi/tG2vvAoUo04/hqdefault.jpg",
+      "published": "2026-12-13T18:25:48Z",
+      "youtube": "tG2vvAoUo04",
+      "author_name": "Carolina Panthers",
       "avatar": "",
       "author_verified": true
     },
