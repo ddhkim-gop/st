@@ -4,6 +4,27 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://x.com/49ers/status/2133736849659363596",
+      "player": "Christian McCaffrey",
+      "meta": "RB \u00b7 SF",
+      "date": "2026-12-18",
+      "author": "49ers",
+      "text": "CMC YA! \ud83d\udc4b\n\n\ud83d\udcfa: NFL on Prime",
+      "verified": true,
+      "faves": 874,
+      "secs": 19,
+      "game_id": "401873124",
+      "game_time": "Q1 10:36",
+      "play_key": "401873124:401873124331",
+      "played_at": "2026-12-18T01:27:37Z",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2133736411534860288/img/4lX2mW8ESiSXKllx.jpg",
+      "published": "2026-12-18T01:31:22Z",
+      "video": "https://video.twimg.com/amplify_video/2133736411534860288/vid/avc1/1920x1080/cq18e5xaPQ4tHfx0.mp4",
+      "author_name": "San Francisco 49ers",
+      "avatar": "https://pbs.twimg.com/profile_images/2133337119078944768/XFiunQUW_normal.jpg",
+      "author_verified": true
+    },
+    {
       "url": "https://www.espn.com/video/clip/_/id/50785412/bhayshul-tuten-takes-direct-snap-end-zone-jags",
       "player": "Bhayshul Tuten",
       "meta": "RB \u00b7 JAX",
