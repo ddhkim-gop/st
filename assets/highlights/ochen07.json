@@ -4,25 +4,23 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
-      "url": "https://x.com/49ers/status/2133736849659363596",
+      "url": "https://www.espn.com/video/clip/_/id/50814195/christian-mccaffrey-races-sideline-50-yard-td",
       "player": "Christian McCaffrey",
       "meta": "RB \u00b7 SF",
       "date": "2026-12-18",
-      "author": "49ers",
-      "text": "CMC YA! \ud83d\udc4b\n\n\ud83d\udcfa: NFL on Prime",
+      "author": "ESPN",
+      "text": "Christian McCaffrey races up sideline for 50-yard TD",
       "verified": true,
-      "faves": 874,
-      "secs": 19,
+      "faves": 0,
+      "secs": 0,
+      "espn_game": "401873124",
       "game_id": "401873124",
       "game_time": "Q1 10:36",
       "play_key": "401873124:401873124331",
       "played_at": "2026-12-18T01:27:37Z",
-      "poster": "https://pbs.twimg.com/amplify_video_thumb/2133736411534860288/img/4lX2mW8ESiSXKllx.jpg",
-      "published": "2026-12-18T01:31:22Z",
-      "video": "https://video.twimg.com/amplify_video/2133736411534860288/vid/avc1/1920x1080/cq18e5xaPQ4tHfx0.mp4",
-      "author_name": "San Francisco 49ers",
-      "avatar": "https://pbs.twimg.com/profile_images/2133337119078944768/XFiunQUW_normal.jpg",
-      "author_verified": true
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1217/e071183ba3964c16920e79e3e0dab5b31256/e071183ba3964c16920e79e3e0dab5b31256.jpg",
+      "published": "2026-12-18T01:40:13Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1218/e071183b-a396-4c16-920e-79e3e0dab5b3/e071183b-a396-4c16-920e-79e3e0dab5b3.mp4"
     },
     {
       "url": "https://www.espn.com/video/clip/_/id/50785412/bhayshul-tuten-takes-direct-snap-end-zone-jags",
@@ -266,6 +264,23 @@
       "game_id": "401873119",
       "author_name": "FOX Sports: NFL",
       "avatar": "https://pbs.twimg.com/profile_images/1889457774159167488/SooiqbNH_normal.jpg",
+      "author_verified": true
+    },
+    {
+      "url": "https://www.youtube.com/shorts/TJw4B7PFNp8",
+      "player": "Drake London",
+      "meta": "WR \u00b7 ATL",
+      "date": "2026-12-17",
+      "author": "AtlantaFalcons",
+      "text": "Drake London loves a spin move #nfl #falcons #drakelondon",
+      "verified": false,
+      "faves": 55,
+      "secs": 46,
+      "poster": "https://i.ytimg.com/vi/TJw4B7PFNp8/hqdefault.jpg",
+      "published": "2026-12-17T15:58:13Z",
+      "youtube": "TJw4B7PFNp8",
+      "author_name": "Atlanta Falcons",
+      "avatar": "",
       "author_verified": true
     },
     {
