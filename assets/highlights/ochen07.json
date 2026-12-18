@@ -1,6 +1,6 @@
 {
   "team": "ochen07",
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -40,7 +40,7 @@
       "published": "2026-12-13T22:59:50Z",
       "video": "https://video.twimg.com/amplify_video/2132248834168516608/vid/avc1/1920x1080/ya-yE8deOGuRiy8W.mp4",
       "author_name": "San Francisco 49ers",
-      "avatar": "",
+      "avatar": "https://pbs.twimg.com/profile_images/2133337119078944768/XFiunQUW_normal.jpg",
       "author_verified": true
     },
     {
@@ -276,21 +276,6 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1213/a515ecba00fb4c0b8572a8cd8a6c160f992/a515ecba00fb4c0b8572a8cd8a6c160f992.jpg",
       "published": "2026-12-13T20:05:09Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1213/a515ecba-00fb-4c0b-8572-a8cd8a6c160f/a515ecba-00fb-4c0b-8572-a8cd8a6c160f.mp4"
-    },
-    {
-      "url": "https://www.espn.com/video/clip/_/id/50737023/inside-joe-burrow-mindset-ahead-showdown-chiefs",
-      "player": "Joe Burrow",
-      "meta": "QB \u00b7 CIN",
-      "date": "2026-12-10",
-      "author": "ESPN",
-      "text": "Inside Joe Burrow's mindset ahead of showdown with Chiefs. Ben Baby examines how the Bengals can get their offense back on track against the Chiefs.",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873119",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1209/dm_261209_bengals_show_ia/dm_261209_bengals_show_ia.jpg",
-      "published": "2026-12-10T01:45:21Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1209/dm_261209_bengals_show_ia/dm_261209_bengals_show_ia.mp4"
     }
   ]
 }
