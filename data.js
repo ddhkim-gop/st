@@ -13227,7 +13227,7 @@ window.__STATIC_DATA__ = {
         {
           "name": "Jaleel McLaughlin",
           "position": "RB",
-          "team": null
+          "team": "LAC"
         }
       ],
       "faab": 0,
@@ -14500,7 +14500,7 @@ window.__STATIC_DATA__ = {
         {
           "name": "Jaleel McLaughlin",
           "position": "RB",
-          "team": null
+          "team": "LAC"
         }
       ],
       "dropped": [],
