@@ -6025,7 +6025,7 @@
   "game_time": "Q2 9:57",
   "play_key": "401873124:4018731241249",
   "played_at": "2026-12-18T02:02:50Z",
-  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1217/dab5441d505e49b8a545c78147dc12ac1280/dab5441d505e49b8a545c78147dc12ac1280.jpg",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1217/dab5441d505e49b8a545c78147dc12ac1418/dab5441d505e49b8a545c78147dc12ac1418.jpg",
   "published": "2026-12-18T02:15:08Z",
   "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1218/dab5441d-505e-49b8-a545-c78147dc12ac/dab5441d-505e-49b8-a545-c78147dc12ac.mp4"
  },
@@ -6038,6 +6038,12 @@
   "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1217/85284bfb062c42e88e90c473441dd2d01346/85284bfb062c42e88e90c473441dd2d01346.jpg",
   "published": "2026-12-18T03:11:06Z",
   "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1218/85284bfb-062c-42e8-8e90-c473441dd2d0/85284bfb-062c-42e8-8e90-c473441dd2d0.mp4"
+ },
+ "https://www.espn.com/video/clip/_/id/50818284/dan-orlovsky-calls-malik-nabers-step-vs-denzel-ward": {
+  "espn_game": "401873130",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1218/ss_20261218_094209866_3796020/ss_20261218_094209866_3796020.jpg",
+  "published": "2026-12-18T14:42:08Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1218/ss_20261218_094209866_3796020/ss_20261218_094209866_3796020.mp4"
  },
  "https://www.youtube.com/shorts/-9mLHMkLMRw": {
   "poster": "https://i.ytimg.com/vi/-9mLHMkLMRw/hqdefault.jpg",
@@ -6076,6 +6082,11 @@
   "poster": "https://i.ytimg.com/vi/-HVTeuI6MBE/hqdefault.jpg",
   "published": "2026-10-23T22:23:01Z",
   "youtube": "-HVTeuI6MBE"
+ },
+ "https://www.youtube.com/shorts/-KBsn6SHi10": {
+  "poster": "https://i.ytimg.com/vi/-KBsn6SHi10/hqdefault.jpg",
+  "published": "2026-12-17T19:14:02Z",
+  "youtube": "-KBsn6SHi10"
  },
  "https://www.youtube.com/shorts/-Prt969WqGo": {
   "poster": "https://i.ytimg.com/vi/-Prt969WqGo/hqdefault.jpg",
@@ -10695,6 +10706,11 @@
   "published": "2026-11-29T15:12:18Z",
   "youtube": "fGNiWRQBHtM"
  },
+ "https://www.youtube.com/shorts/fMnfBA8yjFg": {
+  "poster": "https://i.ytimg.com/vi/fMnfBA8yjFg/hqdefault.jpg",
+  "published": "2026-12-17T13:52:43Z",
+  "youtube": "fMnfBA8yjFg"
+ },
  "https://www.youtube.com/shorts/fSSM9ox5ZUI": {
   "game_id": "401873093",
   "game_time": "Q2 1:46",
@@ -12551,6 +12567,11 @@
   "poster": "https://i.ytimg.com/vi/viJhbjWRSgE/hqdefault.jpg",
   "published": "2026-09-28T20:13:11Z",
   "youtube": "viJhbjWRSgE"
+ },
+ "https://www.youtube.com/shorts/vpdIX5lB1dQ": {
+  "poster": "https://i.ytimg.com/vi/vpdIX5lB1dQ/hqdefault.jpg",
+  "published": "2026-12-17T13:49:11Z",
+  "youtube": "vpdIX5lB1dQ"
  },
  "https://www.youtube.com/shorts/vvRgfkoD0WA": {
   "game_id": "401873014",
