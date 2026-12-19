@@ -1,6 +1,6 @@
 {
   "team": "churlz98",
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -349,25 +349,6 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1213/bd6f69039dc64ab4963cfe81c1151bbf808/bd6f69039dc64ab4963cfe81c1151bbf808.jpg",
       "published": "2026-12-13T18:25:26Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1213/bd6f6903-9dc6-4ab4-963c-fe81c1151bbf/bd6f6903-9dc6-4ab4-963c-fe81c1151bbf.mp4"
-    },
-    {
-      "url": "https://www.espn.com/video/clip/_/id/50748126/vikings-deploy-trickery-set-jordan-mason-td",
-      "player": "Jordan Mason",
-      "meta": "RB \u00b7 MIN",
-      "date": "2026-12-11",
-      "author": "ESPN",
-      "text": "Vikings deploy trickery to set up a Jordan Mason TD",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873109",
-      "game_id": "401873109",
-      "game_time": "Q3 6:09",
-      "play_key": "401873109:4018731092489",
-      "played_at": "2026-12-11T03:07:57Z",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1210/4e70fc65b7854eb888d8091b2a3125ab1340/4e70fc65b7854eb888d8091b2a3125ab1340.jpg",
-      "published": "2026-12-11T03:17:01Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1211/4e70fc65-b785-4eb8-88d8-091b2a3125ab/4e70fc65-b785-4eb8-88d8-091b2a3125ab.mp4"
     }
   ]
 }
