@@ -659,6 +659,7 @@ https://www.espn.com/video/clip/_/id/50785861/jaguars-deny-mason-rudolph-dk-metc
 https://www.espn.com/video/clip/_/id/50785990/jakobi-meyers-scores-td-jaguars-continue-rout-steelers
 https://www.espn.com/video/clip/_/id/50786409/dk-metcalf-travis-hunter-get-chippy-fourth-quarter
 https://www.espn.com/video/clip/_/id/50786518/travis-hunter-addresses-field-exchange-dk-metcalf
+https://www.espn.com/video/clip/_/id/50809249/why-taylor-lewan-adam-schefter-counting-patrick-mahomes
 https://www.espn.com/video/clip/_/id/50814195/christian-mccaffrey-races-sideline-50-yard-td
 https://www.espn.com/video/clip/_/id/50814318/kaelon-black-speeds-49ers-td
 https://www.espn.com/video/clip/_/id/50814480/purdy-throws-dart-kittle-extend-49ers-lead
@@ -679,7 +680,6 @@ https://www.youtube.com/shorts/2XMBDo61dm4
 https://www.youtube.com/shorts/2bg0NwRbZgA
 https://www.youtube.com/shorts/2dodN8n_imc
 https://www.youtube.com/shorts/2yWk5Or6g8A
-https://www.youtube.com/shorts/4Vwgezl8G5Q
 https://www.youtube.com/shorts/5ajzLOycYjE
 https://www.youtube.com/shorts/68JDUfaCgD4
 https://www.youtube.com/shorts/6uoe_12OFX4
@@ -703,7 +703,6 @@ https://www.youtube.com/shorts/FB930gccWkM
 https://www.youtube.com/shorts/FGqsUIyiZxc
 https://www.youtube.com/shorts/FNcUWcBF48c
 https://www.youtube.com/shorts/FiMISdgyayA
-https://www.youtube.com/shorts/FsHpGVZaPr8
 https://www.youtube.com/shorts/FvdjEnK4yjM
 https://www.youtube.com/shorts/G5ICjJQttWk
 https://www.youtube.com/shorts/GCCDZJwaAuM
@@ -790,7 +789,6 @@ https://www.youtube.com/shorts/fMnfBA8yjFg
 https://www.youtube.com/shorts/fWV7VOTJXyQ
 https://www.youtube.com/shorts/fWgfJ3FUUQI
 https://www.youtube.com/shorts/flwD3bCeI_8
-https://www.youtube.com/shorts/fxnbi-k4ijw
 https://www.youtube.com/shorts/g-a_VJnJeFU
 https://www.youtube.com/shorts/g66_HSNddnU
 https://www.youtube.com/shorts/gIdO_jNyg8s
@@ -1368,6 +1366,7 @@ https://x.com/NFLonFOX/status/2132272548276731935
 https://x.com/NFLonFOX/status/2132276515127865508
 https://x.com/NFLonFOX/status/2132602827038208499
 https://x.com/NFLonFOX/status/2133281113435242627
+https://x.com/NFLonFOX/status/2134396958676533424
 https://x.com/Nate_Tice/status/2095691914121265331
 https://x.com/NotJustFootball/status/2095953794605645913
 https://x.com/OwenGregorian/status/2096200858102813005
@@ -1433,6 +1432,7 @@ https://x.com/Schultz_Report/status/2090918231456301160
 https://x.com/Seahawks/status/2132244932853432568
 https://x.com/Seahawks/status/2132253043915956502
 https://x.com/Seahawks/status/2132265697967587777
+https://x.com/Seahawks/status/2134399699004129321
 https://x.com/SleeperNFL/status/2095982885870408110
 https://x.com/SleeperNFL/status/2095994367551172832
 https://x.com/SleeperNFL/status/2096049173191922038
