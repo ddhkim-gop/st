@@ -4,6 +4,27 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://x.com/ChicagoBears/status/2134460427287265453",
+      "player": "Kyle Monangai",
+      "meta": "RB \u00b7 CHI",
+      "date": "2026-12-20",
+      "author": "ChicagoBears",
+      "text": "MONANGAIIIIIIIIIII\n\n#ProBowlVote + @kylemonangai",
+      "verified": true,
+      "faves": 2606,
+      "secs": 13,
+      "game_id": "401873126",
+      "game_time": "Q1 11:20",
+      "play_key": "401873126:401873126215",
+      "played_at": "2026-12-20T01:25:33Z",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2134460325084659712/img/Rgh0gVtniUF0kbbY.jpg",
+      "published": "2026-12-20T01:26:36Z",
+      "video": "https://video.twimg.com/amplify_video/2134460325084659712/vid/avc1/1920x1080/mtcjtrCZw6Rgsq-K.mp4",
+      "author_name": "Chicago Bears",
+      "avatar": "https://pbs.twimg.com/profile_images/2095215291395665920/hTWEqaly_normal.jpg",
+      "author_verified": true
+    },
+    {
       "url": "https://www.espn.com/video/clip/_/id/50785990/jakobi-meyers-scores-td-jaguars-continue-rout-steelers",
       "player": "Trevor Lawrence",
       "meta": "QB \u00b7 JAX",

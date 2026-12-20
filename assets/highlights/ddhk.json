@@ -4,6 +4,27 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://x.com/NFL/status/2134467213314896125",
+      "player": "DJ Moore & Josh Allen",
+      "meta": "WR \u00b7 BUF",
+      "date": "2026-12-20",
+      "author": "NFL",
+      "text": "Buffalo's turn!\n\nDJ Moore scores against his former team!\n\nCHIvsBUF on CBS/Paramount+\u2028Stream on @NFLPlus",
+      "verified": true,
+      "faves": 688,
+      "secs": 8,
+      "game_id": "401873126",
+      "game_time": "Q1 2:10",
+      "play_key": "401873126:401873126806",
+      "played_at": "2026-12-20T01:52:02Z",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2134466984150810624/img/pa5GxePF4u67ZW1Q.jpg",
+      "published": "2026-12-20T01:53:34Z",
+      "video": "https://video.twimg.com/amplify_video/2134466984150810624/vid/avc1/1920x1080/GKlfj4T34D_Hg9n6.mp4",
+      "author_name": "NFL",
+      "avatar": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_normal.jpg",
+      "author_verified": true
+    },
+    {
       "url": "https://www.espn.com/video/clip/_/id/50832117/devonta-smith-breaks-away-electric-73-yard-eagles-td",
       "player": "DeVonta Smith",
       "meta": "WR \u00b7 PHI",
@@ -329,6 +350,40 @@
       "youtube": "QS9-e04n5F8",
       "author_name": "Carolina Panthers",
       "avatar": "",
+      "author_verified": true
+    },
+    {
+      "url": "https://x.com/NFL/status/2134459706865557816",
+      "player": "James Cook III",
+      "meta": "RB \u00b7 BUF",
+      "date": "2026-12-20",
+      "author": "NFL",
+      "text": "James Cook has a rushing TD in 12 straight games. Will he make it 13? \ud83d\udc40\n\nCHIvsBUF on CBS/Paramount+\u2028Stream on @NFLPlus",
+      "verified": false,
+      "faves": 412,
+      "secs": 7,
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2134459271190605824/img/D6w7ivZRsyMH8-Xy.jpg",
+      "published": "2026-12-20T01:23:45Z",
+      "video": "https://video.twimg.com/amplify_video/2134459271190605824/vid/avc1/1080x1920/FO5GNiqZGVB3VZZM.mp4",
+      "author_name": "NFL",
+      "avatar": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_normal.jpg",
+      "author_verified": true
+    },
+    {
+      "url": "https://x.com/NFL/status/2134471129146544188",
+      "player": "DJ Moore",
+      "meta": "WR \u00b7 BUF",
+      "date": "2026-12-20",
+      "author": "NFL",
+      "text": "Another big play from DJ Moore!\n\nHe has 5 catches for 109 yards already \u203c\ufe0f\n\nCHIvsBUF on CBS/Paramount+\u2028Stream on @NFLPlus",
+      "verified": false,
+      "faves": 51,
+      "secs": 13,
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2134471034187509760/img/ML-hLFrVKgZIMK9d.jpg",
+      "published": "2026-12-20T02:09:08Z",
+      "video": "https://video.twimg.com/amplify_video/2134471034187509760/vid/avc1/1920x1080/AWEIkb9ZXkgbNj8x.mp4",
+      "author_name": "NFL",
+      "avatar": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_normal.jpg",
       "author_verified": true
     }
   ]
