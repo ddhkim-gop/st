@@ -8382,6 +8382,15 @@
   "published": "2026-10-08T23:00:18Z",
   "youtube": "Iuqeeg2fIKw"
  },
+ "https://www.youtube.com/shorts/J-MyQbjyrz8": {
+  "game_id": "401873126",
+  "game_time": "Q4 11:22",
+  "play_key": "401873126:4018731263258",
+  "played_at": "2026-12-20T03:49:07Z",
+  "poster": "https://i.ytimg.com/vi/J-MyQbjyrz8/hqdefault.jpg",
+  "published": "2026-12-20T04:09:33Z",
+  "youtube": "J-MyQbjyrz8"
+ },
  "https://www.youtube.com/shorts/J0cAnqHv2U4": {
   "poster": "https://i.ytimg.com/vi/J0cAnqHv2U4/hqdefault.jpg",
   "published": "2026-11-23T00:20:03Z",
@@ -22498,6 +22507,44 @@
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2134496464290324480/img/e-Kz_LT4_QizmwPz.jpg",
   "published": "2026-12-20T03:49:57Z",
   "video": "https://video.twimg.com/amplify_video/2134496464290324480/vid/avc1/1920x1080/tXEoFOfmGEHBvgb1.mp4"
+ },
+ "https://x.com/NFL/status/2134498461106274355": {
+  "game_id": "401873126",
+  "game_time": "Q4 8:24",
+  "play_key": "401873126:4018731263561",
+  "played_at": "2026-12-20T03:59:23Z",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2134498402927058944/img/qgQHvvN6ofykRQJk.jpg",
+  "published": "2026-12-20T03:57:44Z",
+  "video": "https://video.twimg.com/amplify_video/2134498402927058944/vid/avc1/1920x1080/3XAHNAv_dPJ5s_Sw.mp4"
+ },
+ "https://x.com/NFL/status/2134500331874865358": {
+  "game_id": "401873126",
+  "game_time": "Q4 5:34",
+  "play_key": "401873126:4018731263757",
+  "played_at": "2026-12-20T04:06:28Z",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2134500250908008448/img/u7kSAcQIUJC0smC5.jpg",
+  "published": "2026-12-20T04:05:10Z",
+  "video": "https://video.twimg.com/amplify_video/2134500250908008448/vid/avc1/1920x1080/Ja-loQwu_HFAOoPW.mp4"
+ },
+ "https://x.com/NFL/status/2134506673465327939": {
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2134506607908470784/img/c27idOQpHrCBoRAA.jpg",
+  "published": "2026-12-20T04:30:22Z",
+  "video": "https://video.twimg.com/amplify_video/2134506607908470784/vid/avc1/1920x1080/WguV_Tmak-RrN2UV.mp4"
+ },
+ "https://x.com/NFL/status/2134511141963567586": {
+  "poster": "https://pbs.twimg.com/media/HZ9Ocvja0AAdcrd.jpg",
+  "published": "2026-12-20T04:48:08Z",
+  "video": "https://video.twimg.com/amplify_video/2134510826036035584/vid/avc1/1080x1920/SMC2Jvg_vGhfs0zY.mp4"
+ },
+ "https://x.com/NFL/status/2134512081269600314": {
+  "poster": "https://pbs.twimg.com/media/HZ9PX89bQAEDUXZ.jpg",
+  "published": "2026-12-20T04:51:52Z",
+  "video": "https://video.twimg.com/amplify_video/2134511760350793728/vid/avc1/1080x1920/iNxmaU296DSGjLrZ.mp4"
+ },
+ "https://x.com/NFL/status/2134516753279676880": {
+  "poster": "https://pbs.twimg.com/media/HZ9Tn7QboAAzCHZ.jpg",
+  "published": "2026-12-20T05:10:26Z",
+  "video": "https://video.twimg.com/amplify_video/2134516071768158208/vid/avc1/1080x1920/qjW6QGpNdX1gT2il.mp4"
  },
  "https://x.com/NFLBrasil/status/2093514185812431184": {
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2093514163834269696/img/j7GWyppCmf8GOls3.jpg?name=orig",
