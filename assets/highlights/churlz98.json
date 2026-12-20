@@ -4,6 +4,27 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://x.com/NFL/status/2134739275178799152",
+      "player": "Cam Skattebo",
+      "meta": "RB \u00b7 NYG",
+      "date": "2026-12-20",
+      "author": "NFL",
+      "text": "Skattebo TD. Skattebo backflip.\n\nCLEvsNYG on CBS/Paramount+\nStream on @NFLPlus",
+      "verified": true,
+      "faves": 430,
+      "secs": 14,
+      "game_id": "401873130",
+      "game_time": "Q3 5:52",
+      "play_key": "401873130:4018731302438",
+      "played_at": "2026-12-20T19:53:42Z",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2134739176616792065/img/p7uWbv5rKhmiW4kG.jpg",
+      "published": "2026-12-20T19:54:39Z",
+      "video": "https://video.twimg.com/amplify_video/2134739176616792065/vid/avc1/1920x1080/hq1MJDHbsbm52kIu.mp4",
+      "author_name": "NFL",
+      "avatar": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_normal.jpg",
+      "author_verified": true
+    },
+    {
       "url": "https://www.espn.com/video/clip/_/id/50832405/sam-darnold-finds-cooper-kupp-go-ahead-seahawks-td",
       "player": "Sam Darnold",
       "meta": "QB \u00b7 SEA",
