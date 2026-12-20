@@ -4,6 +4,27 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://x.com/NFL/status/2134772508490691013",
+      "player": "Tre Tucker",
+      "meta": "WR \u00b7 LV",
+      "date": "2026-12-20",
+      "author": "NFL",
+      "text": "Fernando Mendoza connects with Tre Tucker for the TD \u203c\ufe0f\n\nDENvsLV on CBS/Paramount+\nStream on @NFLPlus",
+      "verified": true,
+      "faves": 551,
+      "secs": 8,
+      "game_id": "401873137",
+      "game_time": "Q2 12:12",
+      "play_key": "401873137:4018731371087",
+      "played_at": "2026-12-20T22:05:26Z",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2134772305838698496/img/UODcaWYT3ariQTga.jpg",
+      "published": "2026-12-20T22:06:42Z",
+      "video": "https://video.twimg.com/amplify_video/2134772305838698496/vid/avc1/1920x1080/1lgzuObsn4VWLr9Y.mp4",
+      "author_name": "NFL",
+      "avatar": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_normal.jpg",
+      "author_verified": true
+    },
+    {
       "url": "https://x.com/Colts/status/2134753896559988757",
       "player": "Tyler Warren",
       "meta": "TE \u00b7 IND",
