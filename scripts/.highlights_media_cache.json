@@ -6057,7 +6057,7 @@
   "game_time": "Q3 7:14",
   "play_key": "401873125:4018731252242",
   "played_at": "2026-12-19T23:41:16Z",
-  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1219/f418ee38-d9f3-4fbf-b563-bb84ff028cd2/f418ee38-d9f3-4fbf-b563-bb84ff028cd2.jpg",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1219/f418ee38d9f34fbfb563bb84ff028cd21206/f418ee38d9f34fbfb563bb84ff028cd21206.jpg",
   "published": "2026-12-19T23:55:25Z",
   "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1219/f418ee38-d9f3-4fbf-b563-bb84ff028cd2/f418ee38-d9f3-4fbf-b563-bb84ff028cd2.mp4"
  },
@@ -6067,7 +6067,7 @@
   "game_time": "Q3 1:29",
   "play_key": "401873125:4018731252576",
   "played_at": "2026-12-19T23:55:57Z",
-  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1220/4a688fb1-be57-457b-95d0-1319d06cdbc8/4a688fb1-be57-457b-95d0-1319d06cdbc8.jpg",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1219/4a688fb1be57457b95d01319d06cdbc81202/4a688fb1be57457b95d01319d06cdbc81202.jpg",
   "published": "2026-12-20T00:14:59Z",
   "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/4a688fb1-be57-457b-95d0-1319d06cdbc8/4a688fb1-be57-457b-95d0-1319d06cdbc8.mp4"
  },
@@ -9936,6 +9936,11 @@
   "published": "2026-12-14T23:07:03Z",
   "youtube": "XJ145aWMPGo"
  },
+ "https://www.youtube.com/shorts/XOx1Eg9bI1g": {
+  "poster": "https://i.ytimg.com/vi/XOx1Eg9bI1g/hqdefault.jpg",
+  "published": "2026-12-19T19:37:29Z",
+  "youtube": "XOx1Eg9bI1g"
+ },
  "https://www.youtube.com/shorts/XTnRzy75qUU": {
   "game_id": "401873122",
   "game_time": "Q2 0:08",
@@ -12885,6 +12890,11 @@
   "poster": "https://i.ytimg.com/vi/w_2JESJkMgk/hqdefault.jpg",
   "published": "2026-12-06T21:33:09Z",
   "youtube": "w_2JESJkMgk"
+ },
+ "https://www.youtube.com/shorts/w_u05ytqTV0": {
+  "poster": "https://i.ytimg.com/vi/w_u05ytqTV0/hqdefault.jpg",
+  "published": "2026-12-20T01:59:44Z",
+  "youtube": "w_u05ytqTV0"
  },
  "https://www.youtube.com/shorts/wdK1i92WxLQ": {
   "poster": "https://i.ytimg.com/vi/wdK1i92WxLQ/hqdefault.jpg",
