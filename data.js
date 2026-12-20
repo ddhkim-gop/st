@@ -8467,21 +8467,6 @@ window.__STATIC_DATA__ = {
           "search_rank": 49
         },
         {
-          "player_id": "13269",
-          "espn_id": null,
-          "name": "Fernando Mendoza",
-          "position": "QB",
-          "team": "LV",
-          "birth_date": "2003-10-01",
-          "college": "Indiana",
-          "height": "77",
-          "weight": "225",
-          "years_exp": 0,
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 108
-        },
-        {
           "player_id": "13274",
           "espn_id": null,
           "name": "Germie Bernard",
@@ -8495,6 +8480,21 @@ window.__STATIC_DATA__ = {
           "status": "Active",
           "injury_status": null,
           "search_rank": 194
+        },
+        {
+          "player_id": "13301",
+          "espn_id": null,
+          "name": "Antonio Williams",
+          "position": "WR",
+          "team": "WAS",
+          "birth_date": "2004-07-14",
+          "college": "Clemson",
+          "height": "71",
+          "weight": "195",
+          "years_exp": 0,
+          "status": "Active",
+          "injury_status": "Questionable",
+          "search_rank": 156
         },
         {
           "player_id": "13394",
@@ -8600,6 +8600,21 @@ window.__STATIC_DATA__ = {
           "status": "Active",
           "injury_status": null,
           "search_rank": 65
+        },
+        {
+          "player_id": "4892",
+          "espn_id": 3052587,
+          "name": "Baker Mayfield",
+          "position": "QB",
+          "team": "TB",
+          "birth_date": "1995-04-14",
+          "college": "Oklahoma",
+          "height": "73",
+          "weight": "215",
+          "years_exp": 8,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 77
         },
         {
           "player_id": "6801",
@@ -8720,21 +8735,6 @@ window.__STATIC_DATA__ = {
           "status": "Active",
           "injury_status": null,
           "search_rank": 679
-        },
-        {
-          "player_id": "9484",
-          "espn_id": null,
-          "name": "Tucker Kraft",
-          "position": "TE",
-          "team": "GB",
-          "birth_date": "2000-11-03",
-          "college": "South Dakota State",
-          "height": "77",
-          "weight": "259",
-          "years_exp": 3,
-          "status": "Inactive",
-          "injury_status": "IR",
-          "search_rank": 65
         },
         {
           "player_id": "MIN",
@@ -10064,6 +10064,62 @@ window.__STATIC_DATA__ = {
     }
   ],
   "transactions": [
+    {
+      "season": "2026",
+      "week": 15,
+      "created": "Dec 19, 2026 • 8:01 PM PT",
+      "transaction_id": "1440226687009722368",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "rat444"
+      ],
+      "added": [
+        {
+          "name": "Antonio Williams",
+          "position": "WR",
+          "team": "WAS"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Tucker Kraft",
+          "position": "TE",
+          "team": "GB"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 15,
+      "created": "Dec 19, 2026 • 8:00 PM PT",
+      "transaction_id": "1440226296901681152",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "rat444"
+      ],
+      "added": [
+        {
+          "name": "Baker Mayfield",
+          "position": "QB",
+          "team": "TB"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Fernando Mendoza",
+          "position": "QB",
+          "team": "LV"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
     {
       "season": "2026",
       "week": 15,
