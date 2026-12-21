@@ -4,6 +4,27 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://www.youtube.com/shorts/Hx1KpWA8byM",
+      "player": "Justin Jefferson",
+      "meta": "WR \u00b7 MIN",
+      "date": "2026-12-21",
+      "author": "Vikings",
+      "text": "JUSTIN JEFFERSON PRIMETIME TOUCHDOWN \u203c\ufe0f | \ud83d\udcfa: SNF on NBC",
+      "verified": true,
+      "faves": 81,
+      "secs": 13,
+      "game_id": "401873138",
+      "game_time": "Q4 14:08",
+      "play_key": "401873138:4018731383087",
+      "played_at": "2026-12-21T03:38:26Z",
+      "poster": "https://i.ytimg.com/vi/Hx1KpWA8byM/hqdefault.jpg",
+      "published": "2026-12-21T03:37:14Z",
+      "youtube": "Hx1KpWA8byM",
+      "author_name": "Minnesota Vikings",
+      "avatar": "",
+      "author_verified": true
+    },
+    {
       "url": "https://x.com/packers/status/2134749518105104384",
       "player": "Jordan Love",
       "meta": "QB \u00b7 GB",

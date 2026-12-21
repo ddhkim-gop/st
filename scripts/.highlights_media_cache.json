@@ -6411,6 +6411,16 @@
   "published": "2026-12-20T21:04:17Z",
   "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/efa8301d-b87c-44e9-88e6-9c169c52ff36/efa8301d-b87c-44e9-88e6-9c169c52ff36.mp4"
  },
+ "https://www.espn.com/video/clip/_/id/50840783/cam-skattebo-gives-certain-td-secure-giants-win": {
+  "espn_game": "401873130",
+  "game_id": "401873130",
+  "game_time": "Q3 5:52",
+  "play_key": "401873130:4018731302438",
+  "played_at": "2026-12-20T19:53:42Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1220/c7444ee1-a498-437c-bdcd-e6e0e574b47e/c7444ee1-a498-437c-bdcd-e6e0e574b47e.jpg",
+  "published": "2026-12-20T21:24:47Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/c7444ee1-a498-437c-bdcd-e6e0e574b47e/c7444ee1-a498-437c-bdcd-e6e0e574b47e.mp4"
+ },
  "https://www.espn.com/video/clip/_/id/50841474/dak-prescott-keeps-a-cowboys-td": {
   "espn_game": "401873136",
   "game_id": "401873136",
@@ -7393,6 +7403,11 @@
   "poster": "https://i.ytimg.com/vi/7EixP0O2anw/hqdefault.jpg",
   "published": "2026-11-02T19:22:42Z",
   "youtube": "7EixP0O2anw"
+ },
+ "https://www.youtube.com/shorts/7J3MzHkSmC4": {
+  "poster": "https://i.ytimg.com/vi/7J3MzHkSmC4/hqdefault.jpg",
+  "published": "2026-12-21T01:28:25Z",
+  "youtube": "7J3MzHkSmC4"
  },
  "https://www.youtube.com/shorts/7K0MjTkzqSo": {
   "poster": "https://i.ytimg.com/vi/7K0MjTkzqSo/hqdefault.jpg",
@@ -8728,6 +8743,15 @@
   "published": "2026-11-29T17:35:03Z",
   "youtube": "Hu7etcrfjPM"
  },
+ "https://www.youtube.com/shorts/Hx1KpWA8byM": {
+  "game_id": "401873138",
+  "game_time": "Q4 14:08",
+  "play_key": "401873138:4018731383087",
+  "played_at": "2026-12-21T03:38:26Z",
+  "poster": "https://i.ytimg.com/vi/Hx1KpWA8byM/hqdefault.jpg",
+  "published": "2026-12-21T03:37:14Z",
+  "youtube": "Hx1KpWA8byM"
+ },
  "https://www.youtube.com/shorts/HxqEXb1QnUY": {
   "game_id": "401873019",
   "game_time": "Q3 0:00",
@@ -9859,6 +9883,15 @@
   "poster": "https://i.ytimg.com/vi/Rcn3skq3Y0Q/hqdefault.jpg",
   "published": "2026-11-03T23:00:39Z",
   "youtube": "Rcn3skq3Y0Q"
+ },
+ "https://www.youtube.com/shorts/ReXEAbv9vnM": {
+  "game_id": "401873138",
+  "game_time": "Q1 3:27",
+  "play_key": "401873138:401873138599",
+  "played_at": "2026-12-21T01:41:42Z",
+  "poster": "https://i.ytimg.com/vi/ReXEAbv9vnM/hqdefault.jpg",
+  "published": "2026-12-21T01:52:18Z",
+  "youtube": "ReXEAbv9vnM"
  },
  "https://www.youtube.com/shorts/RfJbK1wBuWU": {
   "game_id": "401873108",
@@ -23674,6 +23707,11 @@
   "poster": "https://pbs.twimg.com/media/HaBlUujbYAAp5Xw.jpg",
   "published": "2026-12-21T01:06:08Z",
   "video": "https://video.twimg.com/amplify_video/2134817013235404800/vid/avc1/1080x1920/BfYN3f5YRgxCn6nD.mp4"
+ },
+ "https://x.com/NFL/status/2134853313669841125": {
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2134853169146732544/img/pZVUM6RpbCRVLMiF.jpg",
+  "published": "2026-12-21T03:27:48Z",
+  "video": "https://video.twimg.com/amplify_video/2134853169146732544/vid/avc1/1920x1080/4Js-VwiMMNiCkIO9.mp4"
  },
  "https://x.com/NFLBrasil/status/2093514185812431184": {
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2093514163834269696/img/j7GWyppCmf8GOls3.jpg?name=orig",
