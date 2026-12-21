@@ -23635,6 +23635,11 @@
   "published": "2026-12-21T00:45:36Z",
   "video": "https://video.twimg.com/amplify_video/2134811311569780736/vid/avc1/1920x1080/xpVDmL5Pss-Mwry_.mp4"
  },
+ "https://x.com/NFL/status/2134817661326696475": {
+  "poster": "https://pbs.twimg.com/media/HaBlUujbYAAp5Xw.jpg",
+  "published": "2026-12-21T01:06:08Z",
+  "video": "https://video.twimg.com/amplify_video/2134817013235404800/vid/avc1/1080x1920/BfYN3f5YRgxCn6nD.mp4"
+ },
  "https://x.com/NFLBrasil/status/2093514185812431184": {
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2093514163834269696/img/j7GWyppCmf8GOls3.jpg?name=orig",
   "video": "https://video.twimg.com/amplify_video/2093514163834269696/vid/avc1/1280x720/y5dLJwg1_3YNaVlG.mp4?tag=16"
@@ -25313,6 +25318,24 @@
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2134775119323320320/img/IVkNxdP1VxMjcygn.jpg",
   "published": "2026-12-20T22:18:22Z",
   "video": "https://video.twimg.com/amplify_video/2134775119323320320/vid/avc1/1920x1080/WB-xGMLx4BfbbF96.mp4"
+ },
+ "https://x.com/RamsNFL/status/2134795293061517316": {
+  "game_id": "401873136",
+  "game_time": "Q3 0:32",
+  "play_key": "401873136:4018731362733",
+  "played_at": "2026-12-20T23:33:32Z",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2134794473809043456/img/7ymHbLNPnVMYj_g5.jpg",
+  "published": "2026-12-20T23:37:15Z",
+  "video": "https://video.twimg.com/amplify_video/2134794473809043456/vid/avc1/1920x1080/Z8BFVi2ei-1Xo0Rf.mp4"
+ },
+ "https://x.com/RamsNFL/status/2134800640211927046": {
+  "game_id": "401873136",
+  "game_time": "Q4 5:13",
+  "play_key": "401873136:4018731363248",
+  "played_at": "2026-12-20T23:55:57Z",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2134800167434059776/img/mcfzdyoko72yXQp8.jpg",
+  "published": "2026-12-20T23:58:29Z",
+  "video": "https://video.twimg.com/amplify_video/2134800167434059776/vid/avc1/1920x1080/60mf-4UrBoJyW9HJ.mp4"
  },
  "https://x.com/Ravens/status/2106793972064465325": {
   "game_id": "401872973",
