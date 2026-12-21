@@ -8758,6 +8758,21 @@ window.__STATIC_DATA__ = {
       "roster_id": 6,
       "players": [
         {
+          "player_id": "11564",
+          "espn_id": null,
+          "name": "Drake Maye",
+          "position": "QB",
+          "team": "NE",
+          "birth_date": "2002-08-30",
+          "college": "North Carolina",
+          "height": "76",
+          "weight": "225",
+          "years_exp": 2,
+          "status": "Active",
+          "injury_status": "Out",
+          "search_rank": 11
+        },
+        {
           "player_id": "11584",
           "espn_id": null,
           "name": "Bucky Irving",
@@ -10064,6 +10079,28 @@ window.__STATIC_DATA__ = {
     }
   ],
   "transactions": [
+    {
+      "season": "2026",
+      "week": 15,
+      "created": "Dec 21, 2026 • 8:18 AM PT",
+      "transaction_id": "1440774525435285504",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "avocadoshake"
+      ],
+      "added": [
+        {
+          "name": "Drake Maye",
+          "position": "QB",
+          "team": "NE"
+        }
+      ],
+      "dropped": [],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
     {
       "season": "2026",
       "week": 15,
