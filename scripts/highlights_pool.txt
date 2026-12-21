@@ -683,6 +683,7 @@ https://www.espn.com/video/clip/_/id/50839068/tetairoa-mcmillan-snags-1-handed-t
 https://www.espn.com/video/clip/_/id/50839088/harold-fannin-jr-makes-fantastic-grab-traffic-browns
 https://www.espn.com/video/clip/_/id/50839108/carnell-tate-exits-game-1st-quarter
 https://www.espn.com/video/clip/_/id/50839165/sean-tucker-barrels-end-zone-bucs-td
+https://www.espn.com/video/clip/_/id/50839168/jordan-love-calls-own-number-get-packers-board
 https://www.espn.com/video/clip/_/id/50839263/drake-london-exits-game-concussion
 https://www.espn.com/video/clip/_/id/50839264/derrick-henry-walks-a-ravens-td
 https://www.espn.com/video/clip/_/id/50839356/chuba-hubbard-pads-panthers-lead-td-run
@@ -697,7 +698,9 @@ https://www.espn.com/video/clip/_/id/50840153/anthony-richardson-sr-jukes-way-co
 https://www.espn.com/video/clip/_/id/50840158/cj-stroud-finds-marvin-harrison-jr-27-yard-td
 https://www.espn.com/video/clip/_/id/50840160/jayden-daniels-puts-commanders-ahead-21-yard-td-pass-antonio-williams
 https://www.espn.com/video/clip/_/id/50840322/chirs-olave-65-yard-td-catch-put-saints-top
+https://www.espn.com/video/clip/_/id/50840324/josh-jacobs-does-lambeau-leap-running-td
 https://www.espn.com/video/clip/_/id/50840387/travis-etienne-jr-finds-paydirt-pad-saints-lead
+https://www.espn.com/video/clip/_/id/50840498/jordan-love-fires-td-pass-christian-watson
 https://www.espn.com/video/clip/_/id/50840558/bryce-young-connects-4th-passing-td
 https://www.espn.com/video/clip/_/id/50840578/malik-nabers-hauls-incredible-td-pad-giants-lead
 https://www.espn.com/video/clip/_/id/50841474/dak-prescott-keeps-a-cowboys-td
@@ -1150,6 +1153,7 @@ https://x.com/Keepitonthedeck/status/2095792747437339027
 https://x.com/Lions/status/2129641229604254103
 https://x.com/Lions/status/2132206431688413334
 https://x.com/Lions/status/2132207602800988443
+https://x.com/Lions/status/2134847552839188614
 https://x.com/LosTalksPats/status/2095882928266031584
 https://x.com/MattHarmon_BYB/status/2087908039374352574
 https://x.com/MiamiDolphins/status/2132206090511101961
@@ -1669,6 +1673,8 @@ https://x.com/UnderdogNFL/status/2096070534328930725
 https://x.com/UnderdogNFL/status/2097880842018111540
 https://x.com/Vikings/status/2129697579059269922
 https://x.com/Vikings/status/2129699991853662527
+https://x.com/Vikings/status/2134811450501640286
+https://x.com/Vikings/status/2134827817426723254
 https://x.com/WillApplebee/status/2096228329485476093
 https://x.com/YZR_Fantasy/status/2095987364275408930
 https://x.com/Zane_Hancock21/status/2097887566355661057
