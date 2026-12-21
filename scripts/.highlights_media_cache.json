@@ -10415,6 +10415,15 @@
   "published": "2026-11-26T19:17:37Z",
   "youtube": "VwgbIGc9SmI"
  },
+ "https://www.youtube.com/shorts/W1hcTlrYg4I": {
+  "game_id": "401873138",
+  "game_time": "Q4 2:04",
+  "play_key": "401873138:4018731383803",
+  "played_at": "2026-12-21T04:03:32Z",
+  "poster": "https://i.ytimg.com/vi/W1hcTlrYg4I/hqdefault.jpg",
+  "published": "2026-12-21T04:12:46Z",
+  "youtube": "W1hcTlrYg4I"
+ },
  "https://www.youtube.com/shorts/W6AtfrtiHuc": {
   "poster": "https://i.ytimg.com/vi/W6AtfrtiHuc/hqdefault.jpg",
   "published": "2026-12-06T19:25:36Z",
@@ -23712,6 +23721,25 @@
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2134853169146732544/img/pZVUM6RpbCRVLMiF.jpg",
   "published": "2026-12-21T03:27:48Z",
   "video": "https://video.twimg.com/amplify_video/2134853169146732544/vid/avc1/1920x1080/4Js-VwiMMNiCkIO9.mp4"
+ },
+ "https://x.com/NFL/status/2134862733187363221": {
+  "game_id": "401873138",
+  "game_time": "Q4 2:04",
+  "play_key": "401873138:4018731383803",
+  "played_at": "2026-12-21T04:03:32Z",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2134862448645857280/img/lP0FPY5o37HbGrxN.jpg",
+  "published": "2026-12-21T04:05:14Z",
+  "video": "https://video.twimg.com/amplify_video/2134862448645857280/vid/avc1/1920x1080/fjkNHAj1hXfuNUm6.mp4"
+ },
+ "https://x.com/NFL/status/2134870928064659959": {
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2134870509481533440/img/tFZ_y4XugqKs6QdS.jpg",
+  "published": "2026-12-21T04:37:47Z",
+  "video": "https://video.twimg.com/amplify_video/2134870509481533440/vid/avc1/1080x1920/SF7UMh2s2R2sziBQ.mp4"
+ },
+ "https://x.com/NFL/status/2134873250912162133": {
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2134872922603028480/img/vWQEJla2GtAAZkzX.jpg",
+  "published": "2026-12-21T04:47:01Z",
+  "video": "https://video.twimg.com/amplify_video/2134872922603028480/vid/avc1/1080x1920/vNglBlu6cRoa8dij.mp4"
  },
  "https://x.com/NFLBrasil/status/2093514185812431184": {
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2093514163834269696/img/j7GWyppCmf8GOls3.jpg?name=orig",
