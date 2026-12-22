@@ -720,6 +720,7 @@ https://www.espn.com/video/clip/_/id/50844323/jahmyr-gibbs-finds-seam-end-zone-d
 https://www.espn.com/video/clip/_/id/50845030/cousins-finds-jefferson-game-tying-td
 https://www.espn.com/video/clip/_/id/50853556/kenneth-walker-iii-runs-a-chiefs-touchdown
 https://www.espn.com/video/clip/_/id/50853739/kenneth-walker-iii-runs-again-put-chiefs-ahead
+https://www.espn.com/video/clip/_/id/50853947/pat-mahomes-connects-travis-kelce-move-chains
 https://www.youtube.com/shorts/-KBsn6SHi10
 https://www.youtube.com/shorts/-Prt969WqGo
 https://www.youtube.com/shorts/015f04PWwVg
@@ -832,7 +833,6 @@ https://www.youtube.com/shorts/W6AtfrtiHuc
 https://www.youtube.com/shorts/W8gQQSo0yps
 https://www.youtube.com/shorts/XJ145aWMPGo
 https://www.youtube.com/shorts/XOx1Eg9bI1g
-https://www.youtube.com/shorts/XTnRzy75qUU
 https://www.youtube.com/shorts/X_-9CK-u-nQ
 https://www.youtube.com/shorts/X_dbYtfbEmw
 https://www.youtube.com/shorts/XzSqqWE3OfM
@@ -1006,7 +1006,6 @@ https://x.com/BuffaloBills/status/2129650663927730530
 https://x.com/BuffaloBills/status/2129692498473660756
 https://x.com/BuffaloBills/status/2129720564310794660
 https://x.com/BuffaloBills/status/2129726791170297889
-https://x.com/BuffaloBills/status/2132310027616522749
 https://x.com/BuffaloBills/status/2132318653265666331
 https://x.com/BuffaloBills/status/2132334677239136604
 https://x.com/BuffaloBills/status/2132350429262758325
@@ -1278,8 +1277,6 @@ https://x.com/NFL/status/2130110139357397157
 https://x.com/NFL/status/2130112415769710986
 https://x.com/NFL/status/2130121844867187185
 https://x.com/NFL/status/2130129673996968226
-https://x.com/NFL/status/2132306267280744878
-https://x.com/NFL/status/2132309764176798183
 https://x.com/NFL/status/2132318063274123596
 https://x.com/NFL/status/2132325799147835670
 https://x.com/NFL/status/2132327681509544042
@@ -1378,6 +1375,9 @@ https://x.com/NFL/status/2134853313669841125
 https://x.com/NFL/status/2134862733187363221
 https://x.com/NFL/status/2134870928064659959
 https://x.com/NFL/status/2134873250912162133
+https://x.com/NFL/status/2135154373210599715
+https://x.com/NFL/status/2135188770379174279
+https://x.com/NFL/status/2135194257719972238
 https://x.com/NFLTDsVideos/status/2098243863588540602
 https://x.com/NFLTDsVideos/status/2099189736858419294
 https://x.com/NFLTDsVideos/status/2099201418368262610
@@ -1576,8 +1576,6 @@ https://x.com/nyjets/status/2134771527430136260
 https://x.com/packers/status/2129662932526960774
 https://x.com/packers/status/2129667361925976471
 https://x.com/packers/status/2129672142274933074
-https://x.com/packers/status/2132306126901243940
-https://x.com/packers/status/2132315566597685293
 https://x.com/packers/status/2132325851521749164
 https://x.com/packers/status/2134721650901868947
 https://x.com/packers/status/2134730506885292192
