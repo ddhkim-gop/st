@@ -1008,7 +1008,6 @@ https://x.com/BuffaloBills/status/2129650663927730530
 https://x.com/BuffaloBills/status/2129692498473660756
 https://x.com/BuffaloBills/status/2129720564310794660
 https://x.com/BuffaloBills/status/2129726791170297889
-https://x.com/BuffaloBills/status/2132334677239136604
 https://x.com/BuffaloBills/status/2132350429262758325
 https://x.com/BuffaloBills/status/2134489376541335962
 https://x.com/BuffaloBills/status/2134491214317576221
@@ -1088,7 +1087,6 @@ https://x.com/Jaguars/status/2129647777500041346
 https://x.com/Jaguars/status/2129651125896774113
 https://x.com/Jaguars/status/2129652474315505846
 https://x.com/Jaguars/status/2132666633323782331
-https://x.com/Jaguars/status/2132683951152005170
 https://x.com/Jaguars/status/2132695819648213201
 https://x.com/Jojo2008_lee/status/2096034892287221948
 https://x.com/Keepitonthedeck/status/2095792747437339027
@@ -1278,7 +1276,6 @@ https://x.com/NFL/status/2130110139357397157
 https://x.com/NFL/status/2130112415769710986
 https://x.com/NFL/status/2130121844867187185
 https://x.com/NFL/status/2130129673996968226
-https://x.com/NFL/status/2132339197335990622
 https://x.com/NFL/status/2132611577702690893
 https://x.com/NFL/status/2132639381123223891
 https://x.com/NFL/status/2132656292145865103
@@ -1375,6 +1372,8 @@ https://x.com/NFL/status/2134873250912162133
 https://x.com/NFL/status/2135154373210599715
 https://x.com/NFL/status/2135188770379174279
 https://x.com/NFL/status/2135194257719972238
+https://x.com/NFL/status/2135228666758246878
+https://x.com/NFL/status/2135234787577332093
 https://x.com/NFLTDsVideos/status/2098243863588540602
 https://x.com/NFLTDsVideos/status/2099189736858419294
 https://x.com/NFLTDsVideos/status/2099201418368262610
@@ -1481,6 +1480,8 @@ https://x.com/Patriots/status/2106805476864213145
 https://x.com/Patriots/status/2106821007151452454
 https://x.com/Patriots/status/2129700240282341841
 https://x.com/Patriots/status/2129700522479308970
+https://x.com/Patriots/status/2135228247604330622
+https://x.com/Patriots/status/2135228471487975764
 https://x.com/Philouimette_/status/2098217922950783404
 https://x.com/RCBTweets/status/2095858475142390244
 https://x.com/Raiders/status/2134783011866763556
