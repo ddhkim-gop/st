@@ -1,6 +1,6 @@
 {
   "team": "paddleham",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -223,67 +223,6 @@
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1218/dab5441d-505e-49b8-a545-c78147dc12ac/dab5441d-505e-49b8-a545-c78147dc12ac.mp4"
     },
     {
-      "url": "https://x.com/packers/status/2132325851521749164",
-      "player": "Matthew Golden",
-      "meta": "WR \u00b7 GB",
-      "date": "2026-12-14",
-      "author": "packers",
-      "text": "What a night for this guy\n\nRT to #ProBowlVote | Matthew Golden\n\n\ud83d\udcfa: NBC",
-      "verified": true,
-      "faves": 2015,
-      "secs": 15,
-      "game_id": "401873122",
-      "game_time": "Q4 9:59",
-      "play_key": "401873122:4018731223454",
-      "played_at": "2026-12-14T04:02:47Z",
-      "poster": "https://pbs.twimg.com/amplify_video_thumb/2132325619882971136/img/BO-_822LsSpOouwz.jpg",
-      "published": "2026-12-14T04:04:34Z",
-      "video": "https://video.twimg.com/amplify_video/2132325619882971136/vid/avc1/1920x1080/SgQ_P4qQ7cx-CF7t.mp4",
-      "author_name": "Green Bay Packers",
-      "avatar": "https://pbs.twimg.com/profile_images/2132537994246508544/NjWElK-U_normal.jpg",
-      "author_verified": true
-    },
-    {
-      "url": "https://www.espn.com/video/clip/_/id/50776901/matthew-golden-speeds-end-zone-untouched-packers-td",
-      "player": "Matthew Golden",
-      "meta": "WR \u00b7 GB",
-      "date": "2026-12-14",
-      "author": "ESPN",
-      "text": "Matthew Golden speeds into end zone untouched for a Packers TD",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873122",
-      "game_id": "401873122",
-      "game_time": "Q2 2:49",
-      "play_key": "401873122:4018731221869",
-      "played_at": "2026-12-14T02:44:44Z",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1213/5accfa6a586444a5b4bde2506b8c8b3a1316/5accfa6a586444a5b4bde2506b8c8b3a1316.jpg",
-      "published": "2026-12-14T02:54:21Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1214/5accfa6a-5864-44a5-b4bd-e2506b8c8b3a/5accfa6a-5864-44a5-b4bd-e2506b8c8b3a.mp4"
-    },
-    {
-      "url": "https://x.com/packers/status/2132297185957949458",
-      "player": "Josh Jacobs",
-      "meta": "RB \u00b7 GB",
-      "date": "2026-12-14",
-      "author": "packers",
-      "text": "TOUCHDOWN GREEN BAY\n\n#ProBowlVote | Josh Jacobs\n\n\ud83d\udcfa: NBC",
-      "verified": true,
-      "faves": 1154,
-      "secs": 6,
-      "game_id": "401873122",
-      "game_time": "Q2 14:57",
-      "play_key": "401873122:4018731221044",
-      "played_at": "2026-12-14T02:09:31Z",
-      "poster": "https://pbs.twimg.com/amplify_video_thumb/2132297018701705216/img/N9QhNENl2dSjGztP.jpg",
-      "published": "2026-12-14T02:10:39Z",
-      "video": "https://video.twimg.com/amplify_video/2132297018701705216/vid/avc1/1920x1080/k9UdCyArPTyydMsR.mp4",
-      "author_name": "Green Bay Packers",
-      "avatar": "https://pbs.twimg.com/profile_images/2132537994246508544/NjWElK-U_normal.jpg",
-      "author_verified": true
-    },
-    {
       "url": "https://www.espn.com/video/clip/_/id/50840028/malik-nabers-makes-showstopping-catch-giants",
       "player": "Malik Nabers",
       "meta": "WR \u00b7 NYG",
@@ -327,23 +266,6 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1217/ss_20261217_094711451_3794836/ss_20261217_094711451_3794836.jpg",
       "published": "2026-12-17T14:47:10Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1217/ss_20261217_094711451_3794836/ss_20261217_094711451_3794836.mp4"
-    },
-    {
-      "url": "https://x.com/NFL/status/2132325799147835670",
-      "player": "Matthew Golden",
-      "meta": "WR \u00b7 GB",
-      "date": "2026-12-14",
-      "author": "NFL",
-      "text": "Two TDs for Matthew Golden \u203c\ufe0f\n\nBUFvsGB on NBC/Peacock\nStream on @NFLPlus",
-      "verified": false,
-      "faves": 1075,
-      "secs": 12,
-      "poster": "https://pbs.twimg.com/amplify_video_thumb/2132325563306262528/img/FdBbg1_9mhm4hEd6.jpg",
-      "published": "2026-12-14T04:04:21Z",
-      "video": "https://video.twimg.com/amplify_video/2132325563306262528/vid/avc1/1920x1080/VaHnH9g5ylRsEypS.mp4",
-      "author_name": "NFL",
-      "avatar": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_normal.jpg",
-      "author_verified": true
     }
   ]
 }

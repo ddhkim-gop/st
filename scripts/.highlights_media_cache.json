@@ -6447,7 +6447,7 @@
   "game_time": "Q2 12:12",
   "play_key": "401873137:4018731371087",
   "played_at": "2026-12-20T22:05:26Z",
-  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1220/2200f743-81a6-4048-b6cf-611f5b1ab728/2200f743-81a6-4048-b6cf-611f5b1ab728.jpg",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/2200f74381a64048b6cf611f5b1ab7281226/2200f74381a64048b6cf611f5b1ab7281226.jpg",
   "published": "2026-12-20T22:17:40Z",
   "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/2200f743-81a6-4048-b6cf-611f5b1ab728/2200f743-81a6-4048-b6cf-611f5b1ab728.mp4"
  },
@@ -6520,6 +6520,42 @@
   "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1221/95eb9d54-57d0-4e3c-9ff7-60031c7bde14/95eb9d54-57d0-4e3c-9ff7-60031c7bde14.jpg",
   "published": "2026-12-21T00:11:11Z",
   "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1221/95eb9d54-57d0-4e3c-9ff7-60031c7bde14/95eb9d54-57d0-4e3c-9ff7-60031c7bde14.mp4"
+ },
+ "https://www.espn.com/video/clip/_/id/50843289/george-pickens-rises-filthy-snag-two-defenders": {
+  "espn_game": "401873136",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1221/402e6a61-5c87-43cb-9946-225c91b4af78/402e6a61-5c87-43cb-9946-225c91b4af78.jpg",
+  "published": "2026-12-21T00:29:04Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1221/402e6a61-5c87-43cb-9946-225c91b4af78/402e6a61-5c87-43cb-9946-225c91b4af78.mp4"
+ },
+ "https://www.espn.com/video/clip/_/id/50844278/kirk-cousins-finds-jordan-addison-flea-flicker-td-vikings": {
+  "espn_game": "401873138",
+  "game_id": "401873138",
+  "game_time": "Q1 3:27",
+  "play_key": "401873138:401873138599",
+  "played_at": "2026-12-21T01:41:42Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/6b8cd63ea1f44a90b8d2f1c8c775412c1271/6b8cd63ea1f44a90b8d2f1c8c775412c1271.jpg",
+  "published": "2026-12-21T02:01:11Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1221/6b8cd63e-a1f4-4a90-b8d2-f1c8c775412c/6b8cd63e-a1f4-4a90-b8d2-f1c8c775412c.mp4"
+ },
+ "https://www.espn.com/video/clip/_/id/50844323/jahmyr-gibbs-finds-seam-end-zone-detroit": {
+  "espn_game": "401873138",
+  "game_id": "401873138",
+  "game_time": "Q2 13:36",
+  "play_key": "401873138:401873138892",
+  "played_at": "2026-12-21T01:54:30Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/54e7941429de490d9073eb08ae64315f1278/54e7941429de490d9073eb08ae64315f1278.jpg",
+  "published": "2026-12-21T02:06:00Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1221/54e79414-29de-490d-9073-eb08ae64315f/54e79414-29de-490d-9073-eb08ae64315f.mp4"
+ },
+ "https://www.espn.com/video/clip/_/id/50845030/cousins-finds-jefferson-game-tying-td": {
+  "espn_game": "401873138",
+  "game_id": "401873138",
+  "game_time": "Q4 14:08",
+  "play_key": "401873138:4018731383087",
+  "played_at": "2026-12-21T03:38:26Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/b19a5227284b4a20bdbb5556e7be2ca41370/b19a5227284b4a20bdbb5556e7be2ca41370.jpg",
+  "published": "2026-12-21T03:41:52Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1221/b19a5227-284b-4a20-bdbb-5556e7be2ca4/b19a5227-284b-4a20-bdbb-5556e7be2ca4.mp4"
  },
  "https://www.youtube.com/shorts/-9mLHMkLMRw": {
   "poster": "https://i.ytimg.com/vi/-9mLHMkLMRw/hqdefault.jpg",
@@ -7780,6 +7816,11 @@
   "published": "2026-12-17T21:41:39Z",
   "youtube": "AH2V8GEs1T0"
  },
+ "https://www.youtube.com/shorts/AHJBLVRyAEI": {
+  "poster": "https://i.ytimg.com/vi/AHJBLVRyAEI/hqdefault.jpg",
+  "published": "2026-12-22T00:28:02Z",
+  "youtube": "AHJBLVRyAEI"
+ },
  "https://www.youtube.com/shorts/AHuQdwhs7x4": {
   "game_id": "401873125",
   "game_time": "Q2 11:13",
@@ -9024,6 +9065,11 @@
   "poster": "https://i.ytimg.com/vi/JjhDcN19MpQ/hqdefault.jpg",
   "published": "2026-11-15T17:36:44Z",
   "youtube": "JjhDcN19MpQ"
+ },
+ "https://www.youtube.com/shorts/Jll2lAc8AwM": {
+  "poster": "https://i.ytimg.com/vi/Jll2lAc8AwM/hqdefault.jpg",
+  "published": "2026-12-21T18:11:47Z",
+  "youtube": "Jll2lAc8AwM"
  },
  "https://www.youtube.com/shorts/JmOmB9Ro7w0": {
   "game_id": "401873105",
@@ -12143,6 +12189,11 @@
   "poster": "https://i.ytimg.com/vi/kJmscR81y9U/hqdefault.jpg",
   "published": "2026-09-27T19:49:11Z",
   "youtube": "kJmscR81y9U"
+ },
+ "https://www.youtube.com/shorts/kNz5yZe04ME": {
+  "poster": "https://i.ytimg.com/vi/kNz5yZe04ME/hqdefault.jpg",
+  "published": "2026-12-21T19:30:01Z",
+  "youtube": "kNz5yZe04ME"
  },
  "https://www.youtube.com/shorts/kOpGf9e_AIE": {
   "game_id": "401872969",

@@ -1,6 +1,6 @@
 {
   "team": "ochen07",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -28,7 +28,7 @@
       "meta": "RB \u00b7 LAR",
       "date": "2026-12-20",
       "author": "ESPN",
-      "text": "Live on CBS: Blake Corum plows into the end zone for a Rams TD. Live on CBS: Blake Corum plows into the end zone for a Rams TD ",
+      "text": "Blake Corum plows into the end zone for a Rams TD. Blake Corum plows into the end zone for a Rams TD ",
       "verified": true,
       "faves": 0,
       "secs": 0,
@@ -287,21 +287,6 @@
       "author_name": "Atlanta Falcons",
       "avatar": "",
       "author_verified": true
-    },
-    {
-      "url": "https://www.espn.com/video/clip/_/id/50775335/blake-corum-breaks-free-huge-rams-gain",
-      "player": "Blake Corum",
-      "meta": "RB \u00b7 LAR",
-      "date": "2026-12-14",
-      "author": "ESPN",
-      "text": "Blake Corum breaks free for a huge Rams gain",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873120",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1214/51f1f09c-ffa1-49b6-bc2f-2e95104411d8/51f1f09c-ffa1-49b6-bc2f-2e95104411d8.jpg",
-      "published": "2026-12-14T00:18:38Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1214/51f1f09c-ffa1-49b6-bc2f-2e95104411d8/51f1f09c-ffa1-49b6-bc2f-2e95104411d8.mp4"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "team": "justinlau3",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -63,7 +63,7 @@
       "published": "2026-12-20T20:24:52Z",
       "video": "https://video.twimg.com/amplify_video/2134746727366221824/vid/avc1/1920x1080/nCOO5K_Nc5-gpUF5.mp4",
       "author_name": "Cleveland Browns",
-      "avatar": "https://pbs.twimg.com/profile_images/2127497964771807232/1YfTTRXL_normal.jpg",
+      "avatar": "",
       "author_verified": true
     },
     {
@@ -208,7 +208,7 @@
       "published": "2026-12-20T18:06:36Z",
       "video": "https://video.twimg.com/amplify_video/2134711965645783040/vid/avc1/1920x1080/omT_fIVmnNG6q6_W.mp4",
       "author_name": "Cleveland Browns",
-      "avatar": "https://pbs.twimg.com/profile_images/2127497964771807232/1YfTTRXL_normal.jpg",
+      "avatar": "",
       "author_verified": true
     },
     {
@@ -248,6 +248,38 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1215/b2a2202a-307e-4024-9df3-79459f51074f/b2a2202a-307e-4024-9df3-79459f51074f.jpg",
       "published": "2026-12-15T04:02:17Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1215/b2a2202a-307e-4024-9df3-79459f51074f/b2a2202a-307e-4024-9df3-79459f51074f.mp4"
+    },
+    {
+      "url": "https://www.youtube.com/shorts/kNz5yZe04ME",
+      "player": "Harold Fannin Jr.",
+      "meta": "TE \u00b7 CLE",
+      "date": "2026-12-21",
+      "author": "Browns",
+      "text": "an absolute DAWG\ud83d\ude24 #ProBowlVote x Harold Fannin Jr watch more highlights on clevelandbrowns.com",
+      "verified": false,
+      "faves": 370,
+      "secs": 124,
+      "poster": "https://i.ytimg.com/vi/kNz5yZe04ME/hqdefault.jpg",
+      "published": "2026-12-21T19:30:01Z",
+      "youtube": "kNz5yZe04ME",
+      "author_name": "Cleveland Browns",
+      "avatar": "",
+      "author_verified": true
+    },
+    {
+      "url": "https://www.espn.com/video/clip/_/id/50843289/george-pickens-rises-filthy-snag-two-defenders",
+      "player": "George Pickens",
+      "meta": "WR \u00b7 DAL",
+      "date": "2026-12-21",
+      "author": "ESPN",
+      "text": "George Pickens rises for a filthy snag over two defenders. George Pickens rises for a filthy snag over two defenders ",
+      "verified": true,
+      "faves": 0,
+      "secs": 0,
+      "espn_game": "401873136",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1221/402e6a61-5c87-43cb-9946-225c91b4af78/402e6a61-5c87-43cb-9946-225c91b4af78.jpg",
+      "published": "2026-12-21T00:29:04Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1221/402e6a61-5c87-43cb-9946-225c91b4af78/402e6a61-5c87-43cb-9946-225c91b4af78.mp4"
     }
   ]
 }

@@ -1,8 +1,25 @@
 {
   "team": "avocadoshake",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
+    {
+      "url": "https://x.com/rannyxkmj/status/2097884866348216770",
+      "player": "Drake Maye",
+      "meta": "QB \u00b7 NE",
+      "date": "2026-12-22",
+      "author": "rannyxkmj",
+      "text": "Eli Raridon & Drake Maye - 2-yard TD catch in NFL debut, first TD of the 2026 season vs SEA (NE #82, ref signals TD, NE 0-0 1st & Goal, NBC, watched)",
+      "verified": true,
+      "faves": 0,
+      "secs": 0,
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2097854363138129920/img/OelPyqX03hZUtBIM.jpg?name=orig",
+      "video": "https://video.twimg.com/amplify_video/2097854363138129920/vid/avc1/1920x1080/-r33PWfiu9ui8OZ3.mp4?tag=29",
+      "played_at": "2026-12-22T01:23:53Z",
+      "game_time": "Q1 9:49",
+      "play_key": "401873139:401873139329",
+      "game_id": "401873139"
+    },
     {
       "url": "https://x.com/NFL/status/2134862733187363221",
       "player": "Kirk Cousins",
@@ -65,6 +82,25 @@
       "author_name": "Detroit Lions",
       "avatar": "https://pbs.twimg.com/profile_images/2124918223527170048/75olEatQ_normal.jpg",
       "author_verified": true
+    },
+    {
+      "url": "https://www.espn.com/video/clip/_/id/50844323/jahmyr-gibbs-finds-seam-end-zone-detroit",
+      "player": "Jahmyr Gibbs",
+      "meta": "RB \u00b7 DET",
+      "date": "2026-12-21",
+      "author": "ESPN",
+      "text": "Jahmyr Gibbs finds a seam into the end zone for Detroit. Jahmyr Gibbs finds a seam into the end zone for Detroit ",
+      "verified": true,
+      "faves": 0,
+      "secs": 0,
+      "espn_game": "401873138",
+      "game_id": "401873138",
+      "game_time": "Q2 13:36",
+      "play_key": "401873138:401873138892",
+      "played_at": "2026-12-21T01:54:30Z",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/54e7941429de490d9073eb08ae64315f1278/54e7941429de490d9073eb08ae64315f1278.jpg",
+      "published": "2026-12-21T02:06:00Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1221/54e79414-29de-490d-9073-eb08ae64315f/54e79414-29de-490d-9073-eb08ae64315f.mp4"
     },
     {
       "url": "https://x.com/Vikings/status/2134827817426723254",
@@ -131,7 +167,7 @@
       "meta": "QB \u00b7 DAL",
       "date": "2026-12-20",
       "author": "ESPN",
-      "text": "Live on CBS: Dak Prescott keeps it himself for a Cowboys TD",
+      "text": "Dak Prescott keeps it himself for a Cowboys TD",
       "verified": true,
       "faves": 0,
       "secs": 0,
