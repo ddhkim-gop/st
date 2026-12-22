@@ -6587,6 +6587,16 @@
   "published": "2026-12-22T02:43:44Z",
   "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1222/7a1912c4-6edd-40dc-978b-752459e593b5/7a1912c4-6edd-40dc-978b-752459e593b5.mp4"
  },
+ "https://www.espn.com/video/clip/_/id/50854725/tommy-devito-td-pass-hunter-henry-wins-patriots": {
+  "espn_game": "401873139",
+  "game_id": "401873139",
+  "game_time": "Q4 0:08",
+  "play_key": "401873139:4018731394374",
+  "played_at": "2026-12-22T04:17:50Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1221/ss_20261221_232135362_3802878/ss_20261221_232135362_3802878.jpg",
+  "published": "2026-12-22T04:21:34Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1221/ss_20261221_232135362_3802878/ss_20261221_232135362_3802878.mp4"
+ },
  "https://www.youtube.com/shorts/-9mLHMkLMRw": {
   "poster": "https://i.ytimg.com/vi/-9mLHMkLMRw/hqdefault.jpg",
   "published": "2026-09-21T18:33:52Z",
@@ -9707,6 +9717,15 @@
   "poster": "https://i.ytimg.com/vi/PDLu2k_NIbc/hqdefault.jpg",
   "published": "2026-12-06T21:54:31Z",
   "youtube": "PDLu2k_NIbc"
+ },
+ "https://www.youtube.com/shorts/PIi1MjaSJmw": {
+  "game_id": "401873139",
+  "game_time": "Q4 0:08",
+  "play_key": "401873139:4018731394374",
+  "played_at": "2026-12-22T04:17:50Z",
+  "poster": "https://i.ytimg.com/vi/PIi1MjaSJmw/hqdefault.jpg",
+  "published": "2026-12-22T04:21:30Z",
+  "youtube": "PIi1MjaSJmw"
  },
  "https://www.youtube.com/shorts/PJnM0VMyb78": {
   "poster": "https://i.ytimg.com/vi/PJnM0VMyb78/hqdefault.jpg",
