@@ -6973,6 +6973,21 @@ window.__STATIC_DATA__ = {
       "roster_id": 1,
       "players": [
         {
+          "player_id": "11435",
+          "espn_id": null,
+          "name": "Emanuel Wilson",
+          "position": "RB",
+          "team": "SEA",
+          "birth_date": "1999-05-08",
+          "college": "Fort Valley State",
+          "height": "70",
+          "weight": "226",
+          "years_exp": 3,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 161
+        },
+        {
           "player_id": "11576",
           "espn_id": null,
           "name": "Braelon Allen",
@@ -7016,36 +7031,6 @@ window.__STATIC_DATA__ = {
           "status": "Active",
           "injury_status": null,
           "search_rank": 132
-        },
-        {
-          "player_id": "12533",
-          "espn_id": null,
-          "name": "Jacory Croskey-Merritt",
-          "position": "RB",
-          "team": "WAS",
-          "birth_date": "2001-04-12",
-          "college": "Arizona",
-          "height": "71",
-          "weight": "208",
-          "years_exp": 1,
-          "status": "Active",
-          "injury_status": "Questionable",
-          "search_rank": 95
-        },
-        {
-          "player_id": "13281",
-          "espn_id": null,
-          "name": "Jordyn Tyson",
-          "position": "WR",
-          "team": "NO",
-          "birth_date": "2004-08-12",
-          "college": "Arizona State",
-          "height": "74",
-          "weight": "200",
-          "years_exp": 0,
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 62
         },
         {
           "player_id": "13337",
@@ -7134,7 +7119,7 @@ window.__STATIC_DATA__ = {
           "weight": "170",
           "years_exp": 5,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 33
         },
         {
@@ -7258,6 +7243,21 @@ window.__STATIC_DATA__ = {
           "search_rank": 19
         },
         {
+          "player_id": "8154",
+          "espn_id": null,
+          "name": "Brian Robinson Jr.",
+          "position": "RB",
+          "team": "ATL",
+          "birth_date": "1999-03-22",
+          "college": "Alabama",
+          "height": "73",
+          "weight": "225",
+          "years_exp": 4,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 80
+        },
+        {
           "player_id": "8155",
           "espn_id": null,
           "name": "Breece Hall",
@@ -7303,11 +7303,11 @@ window.__STATIC_DATA__ = {
           "search_rank": 155
         },
         {
-          "player_id": "CLE",
+          "player_id": "HOU",
           "espn_id": null,
-          "name": "Cleveland Browns",
+          "name": "Houston Texans",
           "position": "DEF",
-          "team": "CLE",
+          "team": "HOU",
           "birth_date": null,
           "college": null,
           "height": null,
@@ -7716,7 +7716,7 @@ window.__STATIC_DATA__ = {
           "weight": "246",
           "years_exp": 2,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": "Doubtful",
           "search_rank": 503
         },
         {
@@ -7956,7 +7956,7 @@ window.__STATIC_DATA__ = {
           "weight": "215",
           "years_exp": 4,
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": "Questionable",
           "search_rank": 19
         },
         {
@@ -8016,7 +8016,7 @@ window.__STATIC_DATA__ = {
           "weight": "220",
           "years_exp": 3,
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": "Questionable",
           "search_rank": 101
         },
         {
@@ -8082,7 +8082,7 @@ window.__STATIC_DATA__ = {
           "weight": "210",
           "years_exp": 2,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 20
         },
         {
@@ -8127,7 +8127,7 @@ window.__STATIC_DATA__ = {
           "weight": "231",
           "years_exp": 12,
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": "Questionable",
           "search_rank": 60
         },
         {
@@ -8172,7 +8172,7 @@ window.__STATIC_DATA__ = {
           "weight": "256",
           "years_exp": 8,
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": null,
           "search_rank": 94
         },
         {
@@ -8262,7 +8262,7 @@ window.__STATIC_DATA__ = {
           "weight": "202",
           "years_exp": 5,
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": "Questionable",
           "search_rank": 7
         },
         {
@@ -8352,7 +8352,7 @@ window.__STATIC_DATA__ = {
           "weight": "203",
           "years_exp": 3,
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": null,
           "search_rank": 164
         },
         {
@@ -8463,7 +8463,7 @@ window.__STATIC_DATA__ = {
           "weight": "256",
           "years_exp": 1,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 49
         },
         {
@@ -8784,7 +8784,7 @@ window.__STATIC_DATA__ = {
           "weight": "195",
           "years_exp": 2,
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": "Questionable",
           "search_rank": 32
         },
         {
@@ -8844,7 +8844,7 @@ window.__STATIC_DATA__ = {
           "weight": "225",
           "years_exp": 1,
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": "Questionable",
           "search_rank": 385
         },
         {
@@ -8874,7 +8874,7 @@ window.__STATIC_DATA__ = {
           "weight": "221",
           "years_exp": 1,
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": "Questionable",
           "search_rank": 45
         },
         {
@@ -8968,6 +8968,21 @@ window.__STATIC_DATA__ = {
           "search_rank": 697
         },
         {
+          "player_id": "5119",
+          "espn_id": 3124679,
+          "name": "Jason Sanders",
+          "position": "K",
+          "team": "NYJ",
+          "birth_date": "1995-11-16",
+          "college": "New Mexico",
+          "height": "71",
+          "weight": "186",
+          "years_exp": 8,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 582
+        },
+        {
           "player_id": "5846",
           "espn_id": 4047650,
           "name": "DK Metcalf",
@@ -9024,7 +9039,7 @@ window.__STATIC_DATA__ = {
           "weight": "195",
           "years_exp": 7,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 220
         },
         {
@@ -9255,7 +9270,7 @@ window.__STATIC_DATA__ = {
           "weight": "233",
           "years_exp": 8,
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": "Questionable",
           "search_rank": 10
         },
         {
@@ -9360,7 +9375,7 @@ window.__STATIC_DATA__ = {
           "weight": "220",
           "years_exp": 5,
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": "Questionable",
           "search_rank": 42
         },
         {
@@ -9486,7 +9501,7 @@ window.__STATIC_DATA__ = {
           "weight": "210",
           "years_exp": 3,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 679
         },
         {
@@ -9576,7 +9591,7 @@ window.__STATIC_DATA__ = {
           "weight": "241",
           "years_exp": 1,
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": "Questionable",
           "search_rank": 37
         },
         {
@@ -9636,7 +9651,7 @@ window.__STATIC_DATA__ = {
           "weight": "192",
           "years_exp": 0,
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": "Questionable",
           "search_rank": 61
         },
         {
@@ -10066,6 +10081,140 @@ window.__STATIC_DATA__ = {
   "transactions": [
     {
       "season": "2026",
+      "week": 16,
+      "created": "Dec 23, 2026 • 12:34 AM PT",
+      "transaction_id": "1441382440483450880",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "ddhk"
+      ],
+      "added": [
+        {
+          "name": "Houston Texans",
+          "position": "DEF",
+          "team": "HOU"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "New Orleans Saints",
+          "position": "DEF",
+          "team": "NO"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 16,
+      "created": "Dec 23, 2026 • 12:33 AM PT",
+      "transaction_id": "1441382324791955456",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "ddhk"
+      ],
+      "added": [
+        {
+          "name": "Brian Robinson Jr.",
+          "position": "RB",
+          "team": "ATL"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Jacory Croskey-Merritt",
+          "position": "RB",
+          "team": "WAS"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 16,
+      "created": "Dec 23, 2026 • 12:33 AM PT",
+      "transaction_id": "1441382296220360704",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "ddhk"
+      ],
+      "added": [
+        {
+          "name": "New Orleans Saints",
+          "position": "DEF",
+          "team": "NO"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Cleveland Browns",
+          "position": "DEF",
+          "team": "CLE"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 16,
+      "created": "Dec 23, 2026 • 12:33 AM PT",
+      "transaction_id": "1441382269141934080",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "ddhk"
+      ],
+      "added": [
+        {
+          "name": "Emanuel Wilson",
+          "position": "RB",
+          "team": "SEA"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Jordyn Tyson",
+          "position": "WR",
+          "team": "NO"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 15,
+      "created": "Dec 21, 2026 • 10:16 PM PT",
+      "transaction_id": "1440985389056659456",
+      "type": "waiver",
+      "status": "failed",
+      "teams": [
+        "avocadoshake"
+      ],
+      "added": [
+        {
+          "name": "Emanuel Wilson",
+          "position": "RB",
+          "team": "SEA"
+        }
+      ],
+      "dropped": [],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": "Unfortunately, your roster will have too many players after this transaction."
+    },
+    {
+      "season": "2026",
       "week": 15,
       "created": "Dec 21, 2026 • 10:14 PM PT",
       "transaction_id": "1440984956821069824",
@@ -10107,6 +10256,28 @@ window.__STATIC_DATA__ = {
       "faab": 0,
       "waiver_bid": 0,
       "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 15,
+      "created": "Dec 20, 2026 • 7:39 PM PT",
+      "transaction_id": "1440583507284860928",
+      "type": "waiver",
+      "status": "complete",
+      "teams": [
+        "avocadoshake"
+      ],
+      "added": [
+        {
+          "name": "Jason Sanders",
+          "position": "K",
+          "team": "NYJ"
+        }
+      ],
+      "dropped": [],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": "Your waiver claim was processed successfully!"
     },
     {
       "season": "2026",
