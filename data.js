@@ -8818,21 +8818,6 @@ window.__STATIC_DATA__ = {
           "search_rank": 260
         },
         {
-          "player_id": "12185",
-          "espn_id": null,
-          "name": "Spencer Shrader",
-          "position": "K",
-          "team": "IND",
-          "birth_date": "1999-05-19",
-          "college": "Notre Dame",
-          "height": "74",
-          "weight": "201",
-          "years_exp": 2,
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 355
-        },
-        {
           "player_id": "12495",
           "espn_id": null,
           "name": "Ollie Gordon II",
@@ -8861,6 +8846,21 @@ window.__STATIC_DATA__ = {
           "status": "Active",
           "injury_status": null,
           "search_rank": 185
+        },
+        {
+          "player_id": "12502",
+          "espn_id": null,
+          "name": "Gunnar Helm",
+          "position": "TE",
+          "team": "TEN",
+          "birth_date": "2002-09-06",
+          "college": "Texas",
+          "height": "77",
+          "weight": "241",
+          "years_exp": 1,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 153
         },
         {
           "player_id": "12512",
@@ -10079,6 +10079,34 @@ window.__STATIC_DATA__ = {
     }
   ],
   "transactions": [
+    {
+      "season": "2026",
+      "week": 16,
+      "created": "Dec 23, 2026 • 12:43 AM PT",
+      "transaction_id": "1441384619076251648",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "avocadoshake"
+      ],
+      "added": [
+        {
+          "name": "Gunnar Helm",
+          "position": "TE",
+          "team": "TEN"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Spencer Shrader",
+          "position": "K",
+          "team": "IND"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
     {
       "season": "2026",
       "week": 16,
