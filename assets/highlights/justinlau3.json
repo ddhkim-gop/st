@@ -1,6 +1,6 @@
 {
   "team": "justinlau3",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -231,23 +231,21 @@
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/f1f3426b-4b5f-43c2-b99a-f0ca126dac87/f1f3426b-4b5f-43c2-b99a-f0ca126dac87.mp4"
     },
     {
-      "url": "https://www.espn.com/video/clip/_/id/50785990/jakobi-meyers-scores-td-jaguars-continue-rout-steelers",
-      "player": "Trevor Lawrence",
-      "meta": "QB \u00b7 JAX",
-      "date": "2026-12-15",
-      "author": "ESPN",
-      "text": "Jakobi Meyers scores TD as Jaguars continue rout of Steelers",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873123",
-      "game_id": "401873123",
-      "game_time": "Q4 7:27",
-      "play_key": "401873123:4018731233402",
-      "played_at": "2026-12-15T03:45:51Z",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1215/b2a2202a-307e-4024-9df3-79459f51074f/b2a2202a-307e-4024-9df3-79459f51074f.jpg",
-      "published": "2026-12-15T04:02:17Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1215/b2a2202a-307e-4024-9df3-79459f51074f/b2a2202a-307e-4024-9df3-79459f51074f.mp4"
+      "url": "https://www.youtube.com/shorts/HxQbNulOFOM",
+      "player": "Justin Jefferson",
+      "meta": "WR \u00b7 MIN",
+      "date": "2026-12-22",
+      "author": "Vikings",
+      "text": "Justin Jefferson Mic'd Up for Touchdown \u2708\ufe0f",
+      "verified": false,
+      "faves": 576,
+      "secs": 77,
+      "poster": "https://i.ytimg.com/vi/HxQbNulOFOM/hqdefault.jpg",
+      "published": "2026-12-22T21:37:28Z",
+      "youtube": "HxQbNulOFOM",
+      "author_name": "Minnesota Vikings",
+      "avatar": "",
+      "author_verified": true
     },
     {
       "url": "https://www.youtube.com/shorts/kNz5yZe04ME",

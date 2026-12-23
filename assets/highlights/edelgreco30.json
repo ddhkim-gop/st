@@ -1,6 +1,6 @@
 {
   "team": "edelgreco30",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -183,25 +183,6 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1219/c2f0d77c748a4f29a74fc5bc8b8778a41410/c2f0d77c748a4f29a74fc5bc8b8778a41410.jpg",
       "published": "2026-12-20T04:09:49Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/c2f0d77c-748a-4f29-a74f-c5bc8b8778a4/c2f0d77c-748a-4f29-a74f-c5bc8b8778a4.mp4"
-    },
-    {
-      "url": "https://www.espn.com/video/clip/_/id/50785254/jk-dobbins-scores-8-yard-rushing-touchdown-jaguars",
-      "player": "J.K. Dobbins",
-      "meta": "RB \u00b7 JAX",
-      "date": "2026-12-15",
-      "author": "ESPN",
-      "text": "J.K. Dobbins scores 8-yard rushing touchdown for Jaguars",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873123",
-      "game_id": "401873123",
-      "game_time": "Q2 6:53",
-      "play_key": "401873123:4018731231539",
-      "played_at": "2026-12-15T02:14:15Z",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1214/9d652e6d679144e6a1e98b59be4dda7c1347/9d652e6d679144e6a1e98b59be4dda7c1347.jpg",
-      "published": "2026-12-15T02:24:47Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1215/9d652e6d-6791-44e6-a1e9-8b59be4dda7c/9d652e6d-6791-44e6-a1e9-8b59be4dda7c.mp4"
     },
     {
       "url": "https://www.espn.com/video/clip/_/id/50839828/chuba-hubbard-finds-hole-pads-panthers-lead",
