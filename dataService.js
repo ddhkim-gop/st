@@ -16,7 +16,13 @@ export const api = {
     async getStandings()       { return D.standings || []; },
     async getHeadToHead()      { return D.head_to_head || []; },
     async getPlayerStats(year) { return fetchJSON(`data/${year}/player_season_stats.json`); },
-    async getMatchups(year)    { return fetchJSON(`data/${year}/matchups.json`); },
+    // Sleeper lumps every team without a game (bye, eliminated) under matchup_id null; those aren't matchups.
+    async getMatchups(year) {
+        const weeks = await fetchJSON(`data/${year}/matchups.json`);
+        return Object.fromEntries(Object.entries(weeks || {})
+            .map(([w, games]) => [w, (games || []).filter(m => m.matchup_id != null)])
+            .filter(([, games]) => games.length));
+    },
     async getSeasonHistory()   { return D.season_history || {}; },
     async getTradedPicks()     { return D.traded_picks || []; },
     async getDivisions()       { return D.divisions || {}; },
