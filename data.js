@@ -7018,21 +7018,6 @@ window.__STATIC_DATA__ = {
           "search_rank": 73
         },
         {
-          "player_id": "11646",
-          "espn_id": null,
-          "name": "Jalen Coker",
-          "position": "WR",
-          "team": "CAR",
-          "birth_date": "2001-10-30",
-          "college": "Holy Cross",
-          "height": "75",
-          "weight": "215",
-          "years_exp": 2,
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 132
-        },
-        {
           "player_id": "13337",
           "espn_id": null,
           "name": "Emmett Johnson",
@@ -7061,6 +7046,21 @@ window.__STATIC_DATA__ = {
           "status": "Active",
           "injury_status": null,
           "search_rank": 118
+        },
+        {
+          "player_id": "13670",
+          "espn_id": null,
+          "name": "Harrison Wallace III",
+          "position": "WR",
+          "team": "ARI",
+          "birth_date": "2003-04-23",
+          "college": "Ole Miss",
+          "height": "72",
+          "weight": "192",
+          "years_exp": 0,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 615
         },
         {
           "player_id": "4983",
@@ -7149,7 +7149,7 @@ window.__STATIC_DATA__ = {
           "weight": "250",
           "years_exp": 5,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 67
         },
         {
@@ -7164,7 +7164,7 @@ window.__STATIC_DATA__ = {
           "weight": "227",
           "years_exp": 5,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 58
         },
         {
@@ -7635,7 +7635,7 @@ window.__STATIC_DATA__ = {
           "weight": "185",
           "years_exp": 3,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 484
         },
         {
@@ -7716,7 +7716,7 @@ window.__STATIC_DATA__ = {
           "weight": "246",
           "years_exp": 2,
           "status": "Active",
-          "injury_status": "Doubtful",
+          "injury_status": "Out",
           "search_rank": 503
         },
         {
@@ -7791,7 +7791,7 @@ window.__STATIC_DATA__ = {
           "weight": "209",
           "years_exp": 1,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 44
         },
         {
@@ -8784,7 +8784,7 @@ window.__STATIC_DATA__ = {
           "weight": "195",
           "years_exp": 2,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": "Doubtful",
           "search_rank": 32
         },
         {
@@ -9270,7 +9270,7 @@ window.__STATIC_DATA__ = {
           "weight": "233",
           "years_exp": 8,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": "IR",
           "search_rank": 10
         },
         {
@@ -9516,7 +9516,7 @@ window.__STATIC_DATA__ = {
           "weight": "224",
           "years_exp": 3,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 125
         },
         {
@@ -9591,7 +9591,7 @@ window.__STATIC_DATA__ = {
           "weight": "241",
           "years_exp": 1,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 37
         },
         {
@@ -10079,6 +10079,34 @@ window.__STATIC_DATA__ = {
     }
   ],
   "transactions": [
+    {
+      "season": "2026",
+      "week": 16,
+      "created": "Dec 23, 2026 • 8:32 AM PT",
+      "transaction_id": "1441502686200479744",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "ddhk"
+      ],
+      "added": [
+        {
+          "name": "Harrison Wallace III",
+          "position": "WR",
+          "team": "ARI"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Jalen Coker",
+          "position": "WR",
+          "team": "CAR"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
     {
       "season": "2026",
       "week": 16,
