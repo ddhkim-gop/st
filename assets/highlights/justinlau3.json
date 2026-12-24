@@ -1,6 +1,6 @@
 {
   "team": "justinlau3",
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -229,6 +229,21 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1219/f1f3426b4b5f43c2b99af0ca126dac871247/f1f3426b4b5f43c2b99af0ca126dac871247.jpg",
       "published": "2026-12-20T01:33:25Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/f1f3426b-4b5f-43c2-b99a-f0ca126dac87/f1f3426b-4b5f-43c2-b99a-f0ca126dac87.mp4"
+    },
+    {
+      "url": "https://www.espn.com/video/clip/_/id/50870056/davante-adams-ruled-showdown-seahawks",
+      "player": "Davante Adams",
+      "meta": "WR \u00b7 LAR",
+      "date": "2026-12-24",
+      "author": "ESPN",
+      "text": "Davante Adams ruled out for showdown with Seahawks. Sarah Barshop reports on Davante Adams continuing his recovery from a hamstring injury.",
+      "verified": true,
+      "faves": 0,
+      "secs": 0,
+      "espn_game": "401873143",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/dm_261223_rams_ia/dm_261223_rams_ia.jpg",
+      "published": "2026-12-24T00:42:33Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1223/dm_261223_rams_ia/dm_261223_rams_ia.mp4"
     },
     {
       "url": "https://www.youtube.com/shorts/HxQbNulOFOM",

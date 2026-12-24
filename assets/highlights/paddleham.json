@@ -1,6 +1,6 @@
 {
   "team": "paddleham",
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -44,23 +44,25 @@
       "author_verified": true
     },
     {
-      "url": "https://www.espn.com/video/clip/_/id/50840578/malik-nabers-hauls-incredible-td-pad-giants-lead",
+      "url": "https://x.com/NFL/status/2134743680946942149",
       "player": "Malik Nabers",
       "meta": "WR \u00b7 NYG",
       "date": "2026-12-20",
-      "author": "ESPN",
-      "text": "Malik Nabers hauls in incredible TD to pad Giants lead",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873130",
-      "game_id": "401873130",
+      "author": "NFL",
+      "text": "MALIK NABERS WOW\n\nCLEvsNYG on CBS/Paramount+\nStream on @NFLPlus",
+      "verified": false,
+      "faves": 1002,
+      "secs": 12,
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2134743615935246336/img/YrVnVd_OLBbwEegI.jpg",
+      "published": "2026-12-20T20:12:09Z",
+      "video": "https://video.twimg.com/amplify_video/2134743615935246336/vid/avc1/1920x1080/scO5X7B4Q7q5xabg.mp4",
+      "played_at": "2026-12-20T20:40:07Z",
       "game_time": "Q4 3:34",
       "play_key": "401873130:4018731303407",
-      "played_at": "2026-12-20T20:40:07Z",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1220/efa8301d-b87c-44e9-88e6-9c169c52ff36/efa8301d-b87c-44e9-88e6-9c169c52ff36.jpg",
-      "published": "2026-12-20T21:04:17Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/efa8301d-b87c-44e9-88e6-9c169c52ff36/efa8301d-b87c-44e9-88e6-9c169c52ff36.mp4"
+      "game_id": "401873130",
+      "author_name": "NFL",
+      "avatar": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_normal.jpg",
+      "author_verified": true
     },
     {
       "url": "https://www.espn.com/video/clip/_/id/50840158/cj-stroud-finds-marvin-harrison-jr-27-yard-td",
@@ -255,21 +257,6 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1220/e0c5bdb2-24f7-4ad7-9d28-6ace08b18ede/e0c5bdb2-24f7-4ad7-9d28-6ace08b18ede.jpg",
       "published": "2026-12-20T20:31:45Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/e0c5bdb2-24f7-4ad7-9d28-6ace08b18ede/e0c5bdb2-24f7-4ad7-9d28-6ace08b18ede.mp4"
-    },
-    {
-      "url": "https://www.espn.com/video/clip/_/id/50818284/dan-orlovsky-calls-malik-nabers-step-vs-denzel-ward",
-      "player": "Malik Nabers",
-      "meta": "WR \u00b7 NYG",
-      "date": "2026-12-18",
-      "author": "ESPN",
-      "text": "Dan Orlovsky calls for Malik Nabers to step up vs. Denzel Ward",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873130",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1218/ss_20261218_094209866_3796020/ss_20261218_094209866_3796020.jpg",
-      "published": "2026-12-18T14:42:08Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1218/ss_20261218_094209866_3796020/ss_20261218_094209866_3796020.mp4"
     },
     {
       "url": "https://www.espn.com/video/clip/_/id/50809249/why-taylor-lewan-adam-schefter-counting-patrick-mahomes",
