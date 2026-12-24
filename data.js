@@ -7455,7 +7455,7 @@ window.__STATIC_DATA__ = {
           "weight": "190",
           "years_exp": 0,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 111
         },
         {
@@ -7545,7 +7545,7 @@ window.__STATIC_DATA__ = {
           "weight": "248",
           "years_exp": 7,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 128
         },
         {
@@ -7715,8 +7715,8 @@ window.__STATIC_DATA__ = {
           "height": "77",
           "weight": "246",
           "years_exp": 2,
-          "status": "Active",
-          "injury_status": "Out",
+          "status": "Inactive",
+          "injury_status": "IR",
           "search_rank": 503
         },
         {
@@ -7941,7 +7941,7 @@ window.__STATIC_DATA__ = {
           "weight": "258",
           "years_exp": 5,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 230
         },
         {
@@ -8799,7 +8799,7 @@ window.__STATIC_DATA__ = {
           "weight": "235",
           "years_exp": 2,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 19
         },
         {
@@ -9043,21 +9043,6 @@ window.__STATIC_DATA__ = {
           "search_rank": 220
         },
         {
-          "player_id": "6803",
-          "espn_id": 4360438,
-          "name": "Brandon Aiyuk",
-          "position": "WR",
-          "team": "WAS",
-          "birth_date": "1998-03-17",
-          "college": "Arizona State",
-          "height": "72",
-          "weight": "200",
-          "years_exp": 6,
-          "status": "Active",
-          "injury_status": "Questionable",
-          "search_rank": 177
-        },
-        {
           "player_id": "9221",
           "espn_id": null,
           "name": "Jahmyr Gibbs",
@@ -9071,6 +9056,21 @@ window.__STATIC_DATA__ = {
           "status": "Active",
           "injury_status": null,
           "search_rank": 1
+        },
+        {
+          "player_id": "9225",
+          "espn_id": null,
+          "name": "Tank Bigsby",
+          "position": "RB",
+          "team": "PHI",
+          "birth_date": "2002-08-30",
+          "college": "Auburn",
+          "height": "71",
+          "weight": "215",
+          "years_exp": 3,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 147
         },
         {
           "player_id": "9487",
@@ -9269,7 +9269,7 @@ window.__STATIC_DATA__ = {
           "height": "72",
           "weight": "233",
           "years_exp": 8,
-          "status": "Active",
+          "status": "Inactive",
           "injury_status": "IR",
           "search_rank": 10
         },
@@ -10079,6 +10079,34 @@ window.__STATIC_DATA__ = {
     }
   ],
   "transactions": [
+    {
+      "season": "2026",
+      "week": 16,
+      "created": "Dec 23, 2026 • 2:55 PM PT",
+      "transaction_id": "1441599067992891392",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "avocadoshake"
+      ],
+      "added": [
+        {
+          "name": "Tank Bigsby",
+          "position": "RB",
+          "team": "PHI"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Brandon Aiyuk",
+          "position": "WR",
+          "team": "WAS"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
     {
       "season": "2026",
       "week": 16,
