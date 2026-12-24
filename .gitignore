@@ -10,3 +10,6 @@ scripts/players_cache.json
 graft/
 .highlights_video_cache.json
 .games_cache.csv
+
+# local agent scratch
+.agent-activity.jsonl
