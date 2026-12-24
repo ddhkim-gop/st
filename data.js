@@ -7765,6 +7765,21 @@ window.__STATIC_DATA__ = {
           "search_rank": 65
         },
         {
+          "player_id": "11655",
+          "espn_id": null,
+          "name": "Tyrone Tracy Jr.",
+          "position": "RB",
+          "team": "NYG",
+          "birth_date": "1999-11-23",
+          "college": "Purdue",
+          "height": "71",
+          "weight": "210",
+          "years_exp": 2,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 110
+        },
+        {
           "player_id": "11792",
           "espn_id": null,
           "name": "Will Reichard",
@@ -7913,21 +7928,6 @@ window.__STATIC_DATA__ = {
           "status": "Inactive",
           "injury_status": "IR",
           "search_rank": 27
-        },
-        {
-          "player_id": "7567",
-          "espn_id": null,
-          "name": "Kenny Gainwell",
-          "position": "RB",
-          "team": "TB",
-          "birth_date": "1999-03-14",
-          "college": "Memphis",
-          "height": "69",
-          "weight": "200",
-          "years_exp": 5,
-          "status": "Inactive",
-          "injury_status": "IR",
-          "search_rank": 86
         },
         {
           "player_id": "7600",
@@ -10079,6 +10079,34 @@ window.__STATIC_DATA__ = {
     }
   ],
   "transactions": [
+    {
+      "season": "2026",
+      "week": 16,
+      "created": "Dec 24, 2026 • 1:53 PM PT",
+      "transaction_id": "1441946012414402560",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "ochen07"
+      ],
+      "added": [
+        {
+          "name": "Tyrone Tracy Jr.",
+          "position": "RB",
+          "team": "NYG"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Kenny Gainwell",
+          "position": "RB",
+          "team": "TB"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
     {
       "season": "2026",
       "week": 16,
@@ -34963,7 +34991,8 @@ window.__STATIC_DATA__ = {
     "Bryce Young": "9228",
     "Xavier Hutchinson": "10218",
     "Chris Rodriguez Jr.": "10219",
-    "Konata Mumpfield": "12718"
+    "Konata Mumpfield": "12718",
+    "Tyrone Tracy Jr.": "11655"
   },
   "player_values": {},
   "finished_week": 15
