@@ -1,5 +1,5 @@
-import { api } from "./dataService.js?v=202612240018";
-import { renderNav } from "./components/nav.js?v=202612240018";
+import { api, CURRENT } from "./dataService.js?v=202612240122";
+import { renderNav } from "./components/nav.js?v=202612240122";
 
 const YEARS_DESC = ((window.__STATIC_DATA__ && window.__STATIC_DATA__.years) || []).slice().sort().reverse();
 const YEARS = ((window.__STATIC_DATA__ && window.__STATIC_DATA__.years) || []).slice().sort();
@@ -88,7 +88,7 @@ async function init() {
     container.innerHTML = `<div style="color:#8b9099;padding:20px;">Loading...</div>`;
 
     const [rosters, tradedPicks, leagueUsers, txData, playerValues] = await Promise.all([
-        api.getRosters("2026"),
+        api.getRosters(CURRENT),
         api.getTradedPicks(),
         api.getLeagueUsers(),
         api.getTransactions(),
@@ -629,7 +629,7 @@ async function openPopover(element, player) {
             const gtdPct = pv.total_value ? Math.round((pv.guaranteed / pv.total_value) * 100) : null;
             const yrs = pv.years || '?';
             const span = pv.year_signed ? `${yrs} yr (${pv.year_signed}–${pv.year_end})` : `${yrs} yr`;
-            const curYear = 2026;
+            const curYear = +CURRENT;
             const remYrs = pv.year_end ? Math.max(0, pv.year_end - curYear + 1) : null;
             const remMoney = (remYrs !== null && pv.apy) ? pv.apy * remYrs : null;
             const remStr = remMoney !== null ? `${fmt(remMoney)}<span style="font-size:10px;color:#5a6070;font-weight:400;margin-left:4px;">(${remYrs} yr${remYrs !== 1 ? 's' : ''})</span>` : '—';

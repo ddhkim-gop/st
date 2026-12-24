@@ -32,48 +32,11 @@ jobs:
           restore-keys: |
             sleeper-players-
 
-      - name: Refresh transactions and push if data changed
+      # The Mac Studio does this every 10 minutes; here it covers for the Studio being off.
+      - name: Refresh league data and push if it changed
         id: commit
-        run: |
-          git config user.name  "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git fetch --no-tags origin refs/heads/main
-          base=$(git rev-parse FETCH_HEAD)
+        run: bash scripts/refresh_push.sh
 
-          for attempt in 1 2 3; do
-            # This is a disposable checkout. Regenerate on the current tip instead
-            # of replaying files produced from an out-of-date copy of main.
-            git reset --hard "$base"
-            refresh_status=0
-            python3 scripts/refresh_transactions.py || refresh_status=$?
-            case "$refresh_status" in
-              0) ;;
-              3) echo "changed=false" >> "$GITHUB_OUTPUT"; exit 0 ;;
-              *) exit "$refresh_status" ;;
-            esac
-
-            git add data.js *.html data
-            if git diff --cached --quiet; then
-              echo "changed=false" >> "$GITHUB_OUTPUT"
-              exit 0
-            fi
-            git commit -m "Auto-refresh: update transactions and rosters"
-            if git push origin HEAD:refs/heads/main; then
-              echo "changed=true" >> "$GITHUB_OUTPUT"
-              exit 0
-            fi
-
-            git fetch --no-tags origin refs/heads/main
-            next_base=$(git rev-parse FETCH_HEAD)
-            if [ "$next_base" = "$base" ]; then
-              echo "::error::Auto-refresh push failed without a change to main"
-              exit 1
-            fi
-            base=$next_base
-            echo "main advanced during auto-refresh (attempt $attempt of 3)"
-          done
-          echo "::error::main kept advancing during all three auto-refresh attempts"
-          exit 1
 
   # Deploy in-run: a push made with GITHUB_TOKEN can't trigger deploy.yml, so
   # without this the refreshed data waited for the next push from the Mac.

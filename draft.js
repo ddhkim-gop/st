@@ -1,11 +1,6 @@
-import { api } from "./dataService.js?v=202612240018";
-import { renderNav } from "./components/nav.js?v=202612240018";
+import { api, SEASONS_DESC, yearOptions } from "./dataService.js?v=202612240122";
+import { renderNav } from "./components/nav.js?v=202612240122";
 
-const YEARS_DESC = ((window.__STATIC_DATA__ && window.__STATIC_DATA__.years) || []).slice().sort().reverse();
-(function fillYearSelect() {
-    const el = document.getElementById("yearSelect");
-    if (el && !el.options.length) el.innerHTML = YEARS_DESC.map(y => `<option value="${y}">${y}</option>`).join("");
-})();
 const PLAYER_PROFILES = {
   // 2026
   "Jeremiyah Love": { college:"Notre Dame", profile:"A powerful, compact back at 6'0\" with a low pad level, relentless contact balance, and surprising receiving ability (27 catches in his final season). The 1.01 of the 2026 class — drafted 3rd overall by Arizona to be their feature back immediately. A true cornerstone dynasty piece." },
@@ -713,6 +708,8 @@ document.addEventListener("DOMContentLoaded", async () => {
     try { leagueUsers     = await api.getLeagueUsers()  || []; } catch { leagueUsers = []; }
 
     const select = document.getElementById("yearSelect");
+    const drafted = await Promise.all(SEASONS_DESC.map(y => api.getDraft(y)));   // a season shows up once its draft is held
+    select.innerHTML = yearOptions(SEASONS_DESC.filter((_, i) => drafted[i].length));
     const validYears = new Set(Array.from(select.options).map(o => o.value));
     const hashYear = location.hash.replace("#", "");
     if (validYears.has(hashYear)) select.value = hashYear;

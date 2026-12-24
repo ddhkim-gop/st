@@ -1,5 +1,6 @@
-import { api } from "./dataService.js?v=202612240018";
-import { renderNav } from "./components/nav.js?v=202612240018";
+import { api, SEASONS, CURRENT } from "./dataService.js?v=202612240122";
+import { formatItems, lineup } from "./rules.js?v=202612240122";
+import { renderNav } from "./components/nav.js?v=202612240122";
 
 const YEARS_DESC = ((window.__STATIC_DATA__ && window.__STATIC_DATA__.years) || []).slice().sort().reverse();
 const YEARS = ((window.__STATIC_DATA__ && window.__STATIC_DATA__.years) || []).slice().sort();
@@ -474,22 +475,14 @@ function buildFeesTable() {
         </div>`;
 }
 
-const FORMAT_ITEMS = [
-    ["League Type", "Redraft"],
-    ["Teams", "8"],
-    ["Scoring", "PPR"],
-    ["Seasons", "Since 2024"],
-    ["Playoffs", "6 teams · Weeks 15–17"],
-];
-const STARTERS = ["QB", "QB", "RB", "RB", "RB", "WR", "WR", "WR", "WR", "TE", "TE", "FLEX", "FLEX", "FLEX", "FLEX", "FLEX", "K", "DEF"];
-
-function renderRules() {
+function renderRules(rules) {
+    const { starters, bench } = lineup(rules);
     return `
     <div style="margin-bottom:32px;">
         <div style="background:#1e2027;border:1px solid #2d3139;border-radius:10px;padding:16px;margin-bottom:16px;">
             <div style="font-size:10px;text-transform:uppercase;letter-spacing:.08em;color:#5a6070;font-weight:700;margin-bottom:14px;padding-bottom:8px;border-bottom:1px solid #2d3139;">League Format</div>
             <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px 24px;">
-                ${FORMAT_ITEMS.map(([label, val]) => `
+                ${formatItems(rules).map(([label, val]) => `
                     <div>
                         <div style="font-size:10px;text-transform:uppercase;letter-spacing:.06em;color:#5a6070;font-weight:700;margin-bottom:4px;">${label}</div>
                         <div style="font-size:14px;font-weight:600;color:#f0f1f3;">${val}</div>
@@ -498,8 +491,8 @@ function renderRules() {
             <div style="margin-top:16px;padding-top:14px;border-top:1px solid #2d3139;">
                 <div style="font-size:10px;text-transform:uppercase;letter-spacing:.06em;color:#5a6070;font-weight:700;margin-bottom:8px;">Starting Lineup</div>
                 <div style="display:flex;flex-wrap:wrap;gap:5px;">
-                    ${STARTERS.map(p => `<span style="background:#252830;color:#c9cdd4;border-radius:5px;padding:3px 8px;font-size:11px;font-weight:600;">${p}</span>`).join("")}
-                    <span style="background:#252830;color:#5a6070;border-radius:5px;padding:3px 8px;font-size:11px;font-weight:600;">13× BN</span>
+                    ${starters.map(p => `<span style="background:#252830;color:#c9cdd4;border-radius:5px;padding:3px 8px;font-size:11px;font-weight:600;">${p}</span>`).join("")}
+                    <span style="background:#252830;color:#5a6070;border-radius:5px;padding:3px 8px;font-size:11px;font-weight:600;">${bench}× BN</span>
                 </div>
             </div>
         </div>
@@ -566,7 +559,7 @@ async function init() {
             updateStandings();
         });
 
-        document.getElementById("home-rules").innerHTML = renderRules();
+        document.getElementById("home-rules").innerHTML = renderRules(await api.getRules(CURRENT));
         document.getElementById("home-fees-table").innerHTML = buildFeesTable();
         updateStandings();
 

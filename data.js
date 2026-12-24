@@ -19,8 +19,8 @@ window.__STATIC_DATA__ = {
         "player": "Josh Allen",
         "position": "QB",
         "team": "BUF",
-        "picked_by": "Unknown",
-        "original_owner": "Unknown",
+        "picked_by": "dbole",
+        "original_owner": "dbole",
         "traded": false,
         "is_keeper": false,
         "birth_date": "1996-05-21"
@@ -31,8 +31,8 @@ window.__STATIC_DATA__ = {
         "player": "Breece Hall",
         "position": "RB",
         "team": "NYJ",
-        "picked_by": "Unknown",
-        "original_owner": "Unknown",
+        "picked_by": "Slaydem",
+        "original_owner": "Slaydem",
         "traded": false,
         "is_keeper": false,
         "birth_date": "2001-05-31"
@@ -259,8 +259,8 @@ window.__STATIC_DATA__ = {
         "player": "Dak Prescott",
         "position": "QB",
         "team": "DAL",
-        "picked_by": "Unknown",
-        "original_owner": "Unknown",
+        "picked_by": "Slaydem",
+        "original_owner": "Slaydem",
         "traded": false,
         "is_keeper": false,
         "birth_date": "1993-07-29"
@@ -271,8 +271,8 @@ window.__STATIC_DATA__ = {
         "player": "Garrett Wilson",
         "position": "WR",
         "team": "NYJ",
-        "picked_by": "Unknown",
-        "original_owner": "Unknown",
+        "picked_by": "dbole",
+        "original_owner": "dbole",
         "traded": false,
         "is_keeper": false,
         "birth_date": "2000-07-22"
@@ -307,8 +307,8 @@ window.__STATIC_DATA__ = {
         "player": "Jonathan Taylor",
         "position": "RB",
         "team": "IND",
-        "picked_by": "Unknown",
-        "original_owner": "Unknown",
+        "picked_by": "dbole",
+        "original_owner": "dbole",
         "traded": false,
         "is_keeper": false,
         "birth_date": "1999-01-19"
@@ -319,8 +319,8 @@ window.__STATIC_DATA__ = {
         "player": "Drake London",
         "position": "WR",
         "team": "ATL",
-        "picked_by": "Unknown",
-        "original_owner": "Unknown",
+        "picked_by": "Slaydem",
+        "original_owner": "Slaydem",
         "traded": false,
         "is_keeper": false,
         "birth_date": "2001-07-24"
@@ -547,8 +547,8 @@ window.__STATIC_DATA__ = {
         "player": "Josh Jacobs",
         "position": "RB",
         "team": "GB",
-        "picked_by": "Unknown",
-        "original_owner": "Unknown",
+        "picked_by": "Slaydem",
+        "original_owner": "Slaydem",
         "traded": false,
         "is_keeper": false,
         "birth_date": "1998-02-11"
@@ -559,8 +559,8 @@ window.__STATIC_DATA__ = {
         "player": "Tua Tagovailoa",
         "position": "QB",
         "team": "MIA",
-        "picked_by": "Unknown",
-        "original_owner": "Unknown",
+        "picked_by": "dbole",
+        "original_owner": "dbole",
         "traded": false,
         "is_keeper": false,
         "birth_date": "1998-03-02"
@@ -595,8 +595,8 @@ window.__STATIC_DATA__ = {
         "player": "James Cook",
         "position": "RB",
         "team": "BUF",
-        "picked_by": "Unknown",
-        "original_owner": "Unknown",
+        "picked_by": "dbole",
+        "original_owner": "dbole",
         "traded": false,
         "is_keeper": false,
         "birth_date": "1999-09-25"
@@ -607,8 +607,8 @@ window.__STATIC_DATA__ = {
         "player": "Nico Collins",
         "position": "WR",
         "team": "HOU",
-        "picked_by": "Unknown",
-        "original_owner": "Unknown",
+        "picked_by": "Slaydem",
+        "original_owner": "Slaydem",
         "traded": false,
         "is_keeper": false,
         "birth_date": "1999-03-19"
@@ -835,8 +835,8 @@ window.__STATIC_DATA__ = {
         "player": "Evan Engram",
         "position": "TE",
         "team": "JAX",
-        "picked_by": "Unknown",
-        "original_owner": "Unknown",
+        "picked_by": "Slaydem",
+        "original_owner": "Slaydem",
         "traded": false,
         "is_keeper": false,
         "birth_date": "1994-09-02"
@@ -847,8 +847,8 @@ window.__STATIC_DATA__ = {
         "player": "DeVonta Smith",
         "position": "WR",
         "team": "PHI",
-        "picked_by": "Unknown",
-        "original_owner": "Unknown",
+        "picked_by": "dbole",
+        "original_owner": "dbole",
         "traded": false,
         "is_keeper": false,
         "birth_date": "1998-11-14"
@@ -883,8 +883,8 @@ window.__STATIC_DATA__ = {
         "player": "Amari Cooper",
         "position": "WR",
         "team": "CLE",
-        "picked_by": "Unknown",
-        "original_owner": "Unknown",
+        "picked_by": "dbole",
+        "original_owner": "dbole",
         "traded": false,
         "is_keeper": false,
         "birth_date": "1994-06-17"
@@ -895,8 +895,8 @@ window.__STATIC_DATA__ = {
         "player": "George Pickens",
         "position": "WR",
         "team": "PIT",
-        "picked_by": "Unknown",
-        "original_owner": "Unknown",
+        "picked_by": "Slaydem",
+        "original_owner": "Slaydem",
         "traded": false,
         "is_keeper": false,
         "birth_date": "2001-03-04"
@@ -1123,8 +1123,8 @@ window.__STATIC_DATA__ = {
         "player": "Will Levis",
         "position": "QB",
         "team": "TEN",
-        "picked_by": "Unknown",
-        "original_owner": "Unknown",
+        "picked_by": "Slaydem",
+        "original_owner": "Slaydem",
         "traded": false,
         "is_keeper": false,
         "birth_date": "1999-06-27"
@@ -1135,8 +1135,8 @@ window.__STATIC_DATA__ = {
         "player": "Zamir White",
         "position": "RB",
         "team": "LV",
-        "picked_by": "Unknown",
-        "original_owner": "Unknown",
+        "picked_by": "dbole",
+        "original_owner": "dbole",
         "traded": false,
         "is_keeper": false,
         "birth_date": "1999-09-18"
@@ -1171,8 +1171,8 @@ window.__STATIC_DATA__ = {
         "player": "Brock Bowers",
         "position": "TE",
         "team": "LV",
-        "picked_by": "Unknown",
-        "original_owner": "Unknown",
+        "picked_by": "dbole",
+        "original_owner": "dbole",
         "traded": false,
         "is_keeper": false,
         "birth_date": "2002-12-13"
@@ -1183,8 +1183,8 @@ window.__STATIC_DATA__ = {
         "player": "Tony Pollard",
         "position": "RB",
         "team": "TEN",
-        "picked_by": "Unknown",
-        "original_owner": "Unknown",
+        "picked_by": "Slaydem",
+        "original_owner": "Slaydem",
         "traded": false,
         "is_keeper": false,
         "birth_date": "1997-04-30"
@@ -1411,8 +1411,8 @@ window.__STATIC_DATA__ = {
         "player": "Jonathon Brooks",
         "position": "RB",
         "team": "CAR",
-        "picked_by": "Unknown",
-        "original_owner": "Unknown",
+        "picked_by": "Slaydem",
+        "original_owner": "Slaydem",
         "traded": false,
         "is_keeper": false,
         "birth_date": "2003-07-21"
@@ -1423,8 +1423,8 @@ window.__STATIC_DATA__ = {
         "player": "Hollywood Brown",
         "position": "WR",
         "team": "KC",
-        "picked_by": "Unknown",
-        "original_owner": "Unknown",
+        "picked_by": "dbole",
+        "original_owner": "dbole",
         "traded": false,
         "is_keeper": false,
         "birth_date": "1997-06-04"
@@ -1459,8 +1459,8 @@ window.__STATIC_DATA__ = {
         "player": "Tyjae Spears",
         "position": "RB",
         "team": "TEN",
-        "picked_by": "Unknown",
-        "original_owner": "Unknown",
+        "picked_by": "dbole",
+        "original_owner": "dbole",
         "traded": false,
         "is_keeper": false,
         "birth_date": "2001-06-15"
@@ -1471,8 +1471,8 @@ window.__STATIC_DATA__ = {
         "player": "Brian Thomas",
         "position": "WR",
         "team": "JAX",
-        "picked_by": "Unknown",
-        "original_owner": "Unknown",
+        "picked_by": "Slaydem",
+        "original_owner": "Slaydem",
         "traded": false,
         "is_keeper": false,
         "birth_date": "2002-10-08"
@@ -1699,8 +1699,8 @@ window.__STATIC_DATA__ = {
         "player": "Justin Tucker",
         "position": "K",
         "team": "BAL",
-        "picked_by": "Unknown",
-        "original_owner": "Unknown",
+        "picked_by": "Slaydem",
+        "original_owner": "Slaydem",
         "traded": false,
         "is_keeper": false,
         "birth_date": "1989-11-21"
@@ -1711,8 +1711,8 @@ window.__STATIC_DATA__ = {
         "player": "Cole Kmet",
         "position": "TE",
         "team": "CHI",
-        "picked_by": "Unknown",
-        "original_owner": "Unknown",
+        "picked_by": "dbole",
+        "original_owner": "dbole",
         "traded": false,
         "is_keeper": false,
         "birth_date": "1999-03-10"
@@ -1747,8 +1747,8 @@ window.__STATIC_DATA__ = {
         "player": "Tyler Lockett",
         "position": "WR",
         "team": "SEA",
-        "picked_by": "Unknown",
-        "original_owner": "Unknown",
+        "picked_by": "dbole",
+        "original_owner": "dbole",
         "traded": false,
         "is_keeper": false,
         "birth_date": "1992-09-28"
@@ -1759,8 +1759,8 @@ window.__STATIC_DATA__ = {
         "player": "New York Jets",
         "position": "DEF",
         "team": "NYJ",
-        "picked_by": "Unknown",
-        "original_owner": "Unknown",
+        "picked_by": "Slaydem",
+        "original_owner": "Slaydem",
         "traded": false,
         "is_keeper": false,
         "birth_date": null
@@ -1987,8 +1987,8 @@ window.__STATIC_DATA__ = {
         "player": "Rashid Shaheed",
         "position": "WR",
         "team": "NO",
-        "picked_by": "Unknown",
-        "original_owner": "Unknown",
+        "picked_by": "Slaydem",
+        "original_owner": "Slaydem",
         "traded": false,
         "is_keeper": false,
         "birth_date": "1998-08-31"
@@ -1999,8 +1999,8 @@ window.__STATIC_DATA__ = {
         "player": "Jerry Jeudy",
         "position": "WR",
         "team": "CLE",
-        "picked_by": "Unknown",
-        "original_owner": "Unknown",
+        "picked_by": "dbole",
+        "original_owner": "dbole",
         "traded": false,
         "is_keeper": false,
         "birth_date": "1999-04-24"
@@ -2035,8 +2035,8 @@ window.__STATIC_DATA__ = {
         "player": "Kendre Miller",
         "position": "RB",
         "team": "NO",
-        "picked_by": "Unknown",
-        "original_owner": "Unknown",
+        "picked_by": "dbole",
+        "original_owner": "dbole",
         "traded": false,
         "is_keeper": false,
         "birth_date": "2002-06-11"
@@ -2047,8 +2047,8 @@ window.__STATIC_DATA__ = {
         "player": "Luke Musgrave",
         "position": "TE",
         "team": "GB",
-        "picked_by": "Unknown",
-        "original_owner": "Unknown",
+        "picked_by": "Slaydem",
+        "original_owner": "Slaydem",
         "traded": false,
         "is_keeper": false,
         "birth_date": "2000-09-02"
@@ -2275,8 +2275,8 @@ window.__STATIC_DATA__ = {
         "player": "Ja'Lynn Polk",
         "position": "WR",
         "team": "NE",
-        "picked_by": "Unknown",
-        "original_owner": "Unknown",
+        "picked_by": "Slaydem",
+        "original_owner": "Slaydem",
         "traded": false,
         "is_keeper": false,
         "birth_date": "2002-04-11"
@@ -2287,8 +2287,8 @@ window.__STATIC_DATA__ = {
         "player": "Ty Chandler",
         "position": "RB",
         "team": "MIN",
-        "picked_by": "Unknown",
-        "original_owner": "Unknown",
+        "picked_by": "dbole",
+        "original_owner": "dbole",
         "traded": false,
         "is_keeper": false,
         "birth_date": "1998-05-12"
@@ -2323,8 +2323,8 @@ window.__STATIC_DATA__ = {
         "player": "Philadelphia Eagles",
         "position": "DEF",
         "team": "PHI",
-        "picked_by": "Unknown",
-        "original_owner": "Unknown",
+        "picked_by": "dbole",
+        "original_owner": "dbole",
         "traded": false,
         "is_keeper": false,
         "birth_date": null
@@ -2335,8 +2335,8 @@ window.__STATIC_DATA__ = {
         "player": "Ray Davis",
         "position": "RB",
         "team": "BUF",
-        "picked_by": "Unknown",
-        "original_owner": "Unknown",
+        "picked_by": "Slaydem",
+        "original_owner": "Slaydem",
         "traded": false,
         "is_keeper": false,
         "birth_date": "1999-11-11"
@@ -2563,8 +2563,8 @@ window.__STATIC_DATA__ = {
         "player": "Dameon Pierce",
         "position": "RB",
         "team": "HOU",
-        "picked_by": "Unknown",
-        "original_owner": "Unknown",
+        "picked_by": "Slaydem",
+        "original_owner": "Slaydem",
         "traded": false,
         "is_keeper": false,
         "birth_date": "2000-02-19"
@@ -2575,8 +2575,8 @@ window.__STATIC_DATA__ = {
         "player": "Cameron Dicker",
         "position": "K",
         "team": "LAC",
-        "picked_by": "Unknown",
-        "original_owner": "Unknown",
+        "picked_by": "dbole",
+        "original_owner": "dbole",
         "traded": false,
         "is_keeper": false,
         "birth_date": "2000-05-06"
@@ -10014,7 +10014,7 @@ window.__STATIC_DATA__ = {
     {
       "user_id": "1125176827334586368",
       "username": "ochen07",
-      "avatar_url": "https://sleepercdn.com/avatars/thumbs/c721fc4abd879642570f33a464bb3aca",
+      "avatar_url": "https://sleepercdn.com/avatars/thumbs/aca46eef6727db5cb4fed7c577fb59fc",
       "is_active": true
     },
     {
@@ -32551,412 +32551,412 @@ window.__STATIC_DATA__ = {
         }
       },
       "2026": {
-        "ddhk": {
-          "justinlau3": {
-            "wins": 1,
-            "losses": 0,
-            "ties": 1,
-            "pf": 270.02,
-            "pa": 215.18
-          },
-          "paddleham": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "avocadoshake": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "ochen07": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "churlz98": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "rat444": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "edelgreco30": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
-          }
-        },
-        "justinlau3": {
-          "ddhk": {
-            "wins": 0,
-            "losses": 1,
-            "ties": 1,
-            "pf": 215.18,
-            "pa": 270.02
-          },
-          "avocadoshake": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "ochen07": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "churlz98": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "rat444": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "edelgreco30": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "paddleham": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
-          }
-        },
         "paddleham": {
           "churlz98": {
-            "wins": 1,
+            "wins": 2,
             "losses": 0,
-            "ties": 1,
-            "pf": 258.52,
-            "pa": 232.6
+            "ties": 0,
+            "pf": 497.16,
+            "pa": 384.08
           },
           "ddhk": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
+            "wins": 1,
+            "losses": 1,
+            "ties": 0,
+            "pf": 426.16,
+            "pa": 439.48
           },
           "rat444": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
+            "wins": 1,
+            "losses": 1,
+            "ties": 0,
+            "pf": 411.8,
+            "pa": 410.88
           },
           "avocadoshake": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
+            "wins": 1,
+            "losses": 1,
+            "ties": 0,
+            "pf": 356.8,
+            "pa": 378.3
           },
           "edelgreco30": {
             "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
+            "losses": 2,
+            "ties": 0,
+            "pf": 447.38,
+            "pa": 520.82
           },
           "ochen07": {
-            "wins": 0,
+            "wins": 2,
             "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
+            "ties": 0,
+            "pf": 434.66,
+            "pa": 409.26
           },
           "justinlau3": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
+            "wins": 1,
+            "losses": 1,
+            "ties": 0,
+            "pf": 487.78,
+            "pa": 475.76
           }
         },
         "churlz98": {
           "paddleham": {
             "wins": 0,
-            "losses": 1,
-            "ties": 1,
-            "pf": 232.6,
-            "pa": 258.52
+            "losses": 2,
+            "ties": 0,
+            "pf": 384.08,
+            "pa": 497.16
           },
           "rat444": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
+            "wins": 1,
+            "losses": 1,
+            "ties": 0,
+            "pf": 396.14,
+            "pa": 419.86
           },
           "edelgreco30": {
-            "wins": 0,
+            "wins": 2,
             "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
+            "ties": 0,
+            "pf": 451.78,
+            "pa": 362.84
           },
           "justinlau3": {
-            "wins": 0,
+            "wins": 2,
             "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
+            "ties": 0,
+            "pf": 486.88,
+            "pa": 369.28
           },
           "ddhk": {
             "wins": 0,
+            "losses": 2,
+            "ties": 0,
+            "pf": 393.72,
+            "pa": 518.32
+          },
+          "avocadoshake": {
+            "wins": 1,
+            "losses": 1,
+            "ties": 0,
+            "pf": 361.08,
+            "pa": 352.34
+          },
+          "ochen07": {
+            "wins": 2,
             "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
+            "ties": 0,
+            "pf": 479.94,
+            "pa": 422.8
+          }
+        },
+        "ddhk": {
+          "justinlau3": {
+            "wins": 1,
+            "losses": 1,
+            "ties": 0,
+            "pf": 448.44,
+            "pa": 469.0
+          },
+          "paddleham": {
+            "wins": 1,
+            "losses": 1,
+            "ties": 0,
+            "pf": 439.48,
+            "pa": 426.16
           },
           "avocadoshake": {
             "wins": 0,
+            "losses": 2,
+            "ties": 0,
+            "pf": 426.22,
+            "pa": 515.92
+          },
+          "ochen07": {
+            "wins": 1,
+            "losses": 1,
+            "ties": 0,
+            "pf": 422.56,
+            "pa": 435.36
+          },
+          "churlz98": {
+            "wins": 2,
             "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
+            "ties": 0,
+            "pf": 518.32,
+            "pa": 393.72
+          },
+          "rat444": {
+            "wins": 2,
+            "losses": 0,
+            "ties": 0,
+            "pf": 474.62,
+            "pa": 363.72
+          },
+          "edelgreco30": {
+            "wins": 1,
+            "losses": 1,
+            "ties": 0,
+            "pf": 405.02,
+            "pa": 413.42
+          }
+        },
+        "justinlau3": {
+          "ddhk": {
+            "wins": 1,
+            "losses": 1,
+            "ties": 0,
+            "pf": 469.0,
+            "pa": 448.44
+          },
+          "avocadoshake": {
+            "wins": 0,
+            "losses": 2,
+            "ties": 0,
+            "pf": 353.32,
+            "pa": 460.48
           },
           "ochen07": {
             "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
+            "losses": 2,
+            "ties": 0,
+            "pf": 455.7,
+            "pa": 505.26
+          },
+          "churlz98": {
+            "wins": 0,
+            "losses": 2,
+            "ties": 0,
+            "pf": 369.28,
+            "pa": 486.88
+          },
+          "rat444": {
+            "wins": 1,
+            "losses": 1,
+            "ties": 0,
+            "pf": 393.66,
+            "pa": 387.7
+          },
+          "edelgreco30": {
+            "wins": 1,
+            "losses": 1,
+            "ties": 0,
+            "pf": 364.9,
+            "pa": 338.82
+          },
+          "paddleham": {
+            "wins": 1,
+            "losses": 1,
+            "ties": 0,
+            "pf": 475.76,
+            "pa": 487.78
           }
         },
         "ochen07": {
           "rat444": {
-            "wins": 1,
+            "wins": 2,
             "losses": 0,
-            "ties": 1,
-            "pf": 184.78,
-            "pa": 158.06
+            "ties": 0,
+            "pf": 435.18,
+            "pa": 378.4
           },
           "edelgreco30": {
-            "wins": 0,
+            "wins": 2,
             "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
+            "ties": 0,
+            "pf": 473.06,
+            "pa": 427.58
           },
           "justinlau3": {
-            "wins": 0,
+            "wins": 2,
             "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
+            "ties": 0,
+            "pf": 505.26,
+            "pa": 455.7
           },
           "ddhk": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
+            "wins": 1,
+            "losses": 1,
+            "ties": 0,
+            "pf": 435.36,
+            "pa": 422.56
           },
           "avocadoshake": {
             "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
+            "losses": 2,
+            "ties": 0,
+            "pf": 449.34,
+            "pa": 499.14
           },
           "paddleham": {
             "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
+            "losses": 2,
+            "ties": 0,
+            "pf": 409.26,
+            "pa": 434.66
           },
           "churlz98": {
             "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
+            "losses": 2,
+            "ties": 0,
+            "pf": 422.8,
+            "pa": 479.94
           }
         },
         "rat444": {
           "ochen07": {
             "wins": 0,
-            "losses": 1,
-            "ties": 1,
-            "pf": 158.06,
-            "pa": 184.78
+            "losses": 2,
+            "ties": 0,
+            "pf": 378.4,
+            "pa": 435.18
           },
           "churlz98": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
+            "wins": 1,
+            "losses": 1,
+            "ties": 0,
+            "pf": 419.86,
+            "pa": 396.14
           },
           "paddleham": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
+            "wins": 1,
+            "losses": 1,
+            "ties": 0,
+            "pf": 410.88,
+            "pa": 411.8
           },
           "edelgreco30": {
-            "wins": 0,
+            "wins": 2,
             "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
+            "ties": 0,
+            "pf": 473.64,
+            "pa": 408.8
           },
           "justinlau3": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
+            "wins": 1,
+            "losses": 1,
+            "ties": 0,
+            "pf": 387.7,
+            "pa": 393.66
           },
           "ddhk": {
             "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
+            "losses": 2,
+            "ties": 0,
+            "pf": 363.72,
+            "pa": 474.62
           },
           "avocadoshake": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
+            "wins": 1,
+            "losses": 1,
+            "ties": 0,
+            "pf": 406.38,
+            "pa": 402.96
           }
         },
         "edelgreco30": {
           "avocadoshake": {
             "wins": 1,
-            "losses": 0,
-            "ties": 1,
-            "pf": 311.6,
-            "pa": 187.84
+            "losses": 1,
+            "ties": 0,
+            "pf": 498.42,
+            "pa": 408.22
           },
           "ochen07": {
             "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
+            "losses": 2,
+            "ties": 0,
+            "pf": 427.58,
+            "pa": 473.06
           },
           "churlz98": {
             "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
+            "losses": 2,
+            "ties": 0,
+            "pf": 362.84,
+            "pa": 451.78
           },
           "rat444": {
             "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
+            "losses": 2,
+            "ties": 0,
+            "pf": 408.8,
+            "pa": 473.64
           },
           "paddleham": {
-            "wins": 0,
+            "wins": 2,
             "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
+            "ties": 0,
+            "pf": 520.82,
+            "pa": 447.38
           },
           "justinlau3": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
+            "wins": 1,
+            "losses": 1,
+            "ties": 0,
+            "pf": 338.82,
+            "pa": 364.9
           },
           "ddhk": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
+            "wins": 1,
+            "losses": 1,
+            "ties": 0,
+            "pf": 413.42,
+            "pa": 405.02
           }
         },
         "avocadoshake": {
           "edelgreco30": {
-            "wins": 0,
+            "wins": 1,
             "losses": 1,
-            "ties": 1,
-            "pf": 187.84,
-            "pa": 311.6
+            "ties": 0,
+            "pf": 408.22,
+            "pa": 498.42
           },
           "justinlau3": {
-            "wins": 0,
+            "wins": 2,
             "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
+            "ties": 0,
+            "pf": 460.48,
+            "pa": 353.32
           },
           "ddhk": {
-            "wins": 0,
+            "wins": 2,
             "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
+            "ties": 0,
+            "pf": 515.92,
+            "pa": 426.22
           },
           "paddleham": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
+            "wins": 1,
+            "losses": 1,
+            "ties": 0,
+            "pf": 378.3,
+            "pa": 356.8
           },
           "ochen07": {
-            "wins": 0,
+            "wins": 2,
             "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
+            "ties": 0,
+            "pf": 499.14,
+            "pa": 449.34
           },
           "churlz98": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
+            "wins": 1,
+            "losses": 1,
+            "ties": 0,
+            "pf": 352.34,
+            "pa": 361.08
           },
           "rat444": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
+            "wins": 1,
+            "losses": 1,
+            "ties": 0,
+            "pf": 402.96,
+            "pa": 406.38
           }
         }
       }
@@ -33137,31 +33137,31 @@ window.__STATIC_DATA__ = {
       "paddleham": {
         "edelgreco30": {
           "wins": 1,
-          "losses": 2,
-          "ties": 2,
-          "pf": 474.98,
-          "pa": 452.42
+          "losses": 4,
+          "ties": 0,
+          "pf": 922.36,
+          "pa": 973.24
         },
         "justinlau3": {
-          "wins": 0,
-          "losses": 3,
-          "ties": 2,
-          "pf": 491.6,
-          "pa": 547.2
+          "wins": 1,
+          "losses": 4,
+          "ties": 0,
+          "pf": 979.38,
+          "pa": 1022.96
         },
         "rat444": {
-          "wins": 2,
-          "losses": 1,
-          "ties": 2,
-          "pf": 416.18,
-          "pa": 467.36
+          "wins": 3,
+          "losses": 2,
+          "ties": 0,
+          "pf": 827.98,
+          "pa": 878.24
         },
         "ddhk": {
-          "wins": 2,
-          "losses": 1,
-          "ties": 2,
-          "pf": 557.36,
-          "pa": 421.98
+          "wins": 3,
+          "losses": 2,
+          "ties": 0,
+          "pf": 983.52,
+          "pa": 861.46
         },
         "bigjuanski": {
           "wins": 1,
@@ -33171,11 +33171,11 @@ window.__STATIC_DATA__ = {
           "pa": 122.48
         },
         "ochen07": {
-          "wins": 1,
+          "wins": 3,
           "losses": 1,
-          "ties": 2,
-          "pf": 289.86,
-          "pa": 280.4
+          "ties": 0,
+          "pf": 724.52,
+          "pa": 689.66
         },
         "davefirz": {
           "wins": 1,
@@ -33206,18 +33206,18 @@ window.__STATIC_DATA__ = {
           "pa": 71.4
         },
         "churlz98": {
-          "wins": 4,
+          "wins": 5,
           "losses": 0,
-          "ties": 1,
-          "pf": 729.16,
-          "pa": 602.84
+          "ties": 0,
+          "pf": 967.8,
+          "pa": 754.32
         },
         "avocadoshake": {
-          "wins": 1,
-          "losses": 1,
-          "ties": 2,
-          "pf": 276.34,
-          "pa": 352.86
+          "wins": 2,
+          "losses": 2,
+          "ties": 0,
+          "pf": 633.14,
+          "pa": 731.16
         },
         "yoderrick": {
           "wins": 2,
@@ -33229,25 +33229,25 @@ window.__STATIC_DATA__ = {
       },
       "edelgreco30": {
         "paddleham": {
-          "wins": 2,
+          "wins": 4,
           "losses": 1,
-          "ties": 2,
-          "pf": 452.42,
-          "pa": 474.98
+          "ties": 0,
+          "pf": 973.24,
+          "pa": 922.36
         },
         "rat444": {
           "wins": 2,
-          "losses": 2,
-          "ties": 2,
-          "pf": 635.88,
-          "pa": 585.84
+          "losses": 4,
+          "ties": 0,
+          "pf": 1044.68,
+          "pa": 1059.48
         },
         "justinlau3": {
-          "wins": 2,
-          "losses": 1,
-          "ties": 2,
-          "pf": 547.62,
-          "pa": 508.84
+          "wins": 3,
+          "losses": 2,
+          "ties": 0,
+          "pf": 886.44,
+          "pa": 873.74
         },
         "bigjuanski": {
           "wins": 1,
@@ -33257,11 +33257,11 @@ window.__STATIC_DATA__ = {
           "pa": 122.34
         },
         "ddhk": {
-          "wins": 2,
-          "losses": 0,
-          "ties": 2,
-          "pf": 396.4,
-          "pa": 296.0
+          "wins": 3,
+          "losses": 1,
+          "ties": 0,
+          "pf": 809.82,
+          "pa": 701.02
         },
         "davefirz": {
           "wins": 0,
@@ -33272,10 +33272,10 @@ window.__STATIC_DATA__ = {
         },
         "ochen07": {
           "wins": 2,
-          "losses": 0,
-          "ties": 2,
-          "pf": 372.3,
-          "pa": 197.66
+          "losses": 2,
+          "ties": 0,
+          "pf": 799.88,
+          "pa": 670.72
         },
         "surbs16": {
           "wins": 1,
@@ -33293,10 +33293,10 @@ window.__STATIC_DATA__ = {
         },
         "churlz98": {
           "wins": 2,
-          "losses": 1,
-          "ties": 2,
-          "pf": 514.14,
-          "pa": 495.06
+          "losses": 3,
+          "ties": 0,
+          "pf": 876.98,
+          "pa": 946.84
         },
         "Slaydem": {
           "wins": 0,
@@ -33314,10 +33314,10 @@ window.__STATIC_DATA__ = {
         },
         "avocadoshake": {
           "wins": 2,
-          "losses": 1,
-          "ties": 1,
-          "pf": 672.68,
-          "pa": 507.6
+          "losses": 2,
+          "ties": 0,
+          "pf": 859.5,
+          "pa": 727.98
         }
       },
       "ochen07": {
@@ -33329,11 +33329,11 @@ window.__STATIC_DATA__ = {
           "pa": 329.46
         },
         "ddhk": {
-          "wins": 1,
-          "losses": 3,
-          "ties": 2,
-          "pf": 565.22,
-          "pa": 661.6
+          "wins": 2,
+          "losses": 4,
+          "ties": 0,
+          "pf": 1000.58,
+          "pa": 1084.16
         },
         "bigjuanski": {
           "wins": 2,
@@ -33358,17 +33358,17 @@ window.__STATIC_DATA__ = {
         },
         "paddleham": {
           "wins": 1,
-          "losses": 1,
-          "ties": 2,
-          "pf": 280.4,
-          "pa": 289.86
+          "losses": 3,
+          "ties": 0,
+          "pf": 689.66,
+          "pa": 724.52
         },
         "edelgreco30": {
-          "wins": 0,
+          "wins": 2,
           "losses": 2,
-          "ties": 2,
-          "pf": 197.66,
-          "pa": 372.3
+          "ties": 0,
+          "pf": 670.72,
+          "pa": 799.88
         },
         "Slaydem": {
           "wins": 1,
@@ -33379,31 +33379,31 @@ window.__STATIC_DATA__ = {
         },
         "churlz98": {
           "wins": 1,
-          "losses": 2,
-          "ties": 2,
-          "pf": 366.0,
-          "pa": 431.62
+          "losses": 4,
+          "ties": 0,
+          "pf": 788.8,
+          "pa": 911.56
         },
         "justinlau3": {
-          "wins": 1,
+          "wins": 3,
           "losses": 2,
-          "ties": 2,
-          "pf": 439.32,
-          "pa": 530.84
+          "ties": 0,
+          "pf": 944.58,
+          "pa": 986.54
         },
         "rat444": {
-          "wins": 2,
+          "wins": 3,
           "losses": 2,
-          "ties": 1,
-          "pf": 641.64,
-          "pa": 580.76
+          "ties": 0,
+          "pf": 892.04,
+          "pa": 801.1
         },
         "avocadoshake": {
           "wins": 0,
-          "losses": 2,
-          "ties": 2,
-          "pf": 289.24,
-          "pa": 334.5
+          "losses": 4,
+          "ties": 0,
+          "pf": 738.58,
+          "pa": 833.64
         },
         "yoderrick": {
           "wins": 1,
@@ -33494,32 +33494,32 @@ window.__STATIC_DATA__ = {
       },
       "rat444": {
         "justinlau3": {
-          "wins": 2,
-          "losses": 2,
-          "ties": 2,
-          "pf": 621.76,
-          "pa": 693.7
+          "wins": 3,
+          "losses": 3,
+          "ties": 0,
+          "pf": 1009.46,
+          "pa": 1087.36
         },
         "edelgreco30": {
-          "wins": 2,
+          "wins": 4,
           "losses": 2,
-          "ties": 2,
-          "pf": 585.84,
-          "pa": 635.88
+          "ties": 0,
+          "pf": 1059.48,
+          "pa": 1044.68
         },
         "paddleham": {
-          "wins": 1,
-          "losses": 2,
-          "ties": 2,
-          "pf": 467.36,
-          "pa": 416.18
+          "wins": 2,
+          "losses": 3,
+          "ties": 0,
+          "pf": 878.24,
+          "pa": 827.98
         },
         "churlz98": {
-          "wins": 1,
-          "losses": 1,
-          "ties": 2,
-          "pf": 314.06,
-          "pa": 304.6
+          "wins": 2,
+          "losses": 2,
+          "ties": 0,
+          "pf": 733.92,
+          "pa": 700.74
         },
         "Slaydem": {
           "wins": 1,
@@ -33551,10 +33551,10 @@ window.__STATIC_DATA__ = {
         },
         "ddhk": {
           "wins": 2,
-          "losses": 0,
-          "ties": 2,
-          "pf": 362.32,
-          "pa": 250.38
+          "losses": 2,
+          "ties": 0,
+          "pf": 726.04,
+          "pa": 725.0
         },
         "davefirz": {
           "wins": 1,
@@ -33565,10 +33565,10 @@ window.__STATIC_DATA__ = {
         },
         "ochen07": {
           "wins": 2,
-          "losses": 2,
-          "ties": 1,
-          "pf": 580.76,
-          "pa": 641.64
+          "losses": 3,
+          "ties": 0,
+          "pf": 801.1,
+          "pa": 892.04
         },
         "yoderrick": {
           "wins": 2,
@@ -33578,34 +33578,34 @@ window.__STATIC_DATA__ = {
           "pa": 247.2
         },
         "avocadoshake": {
-          "wins": 0,
-          "losses": 1,
-          "ties": 2,
-          "pf": 185.88,
-          "pa": 204.8
+          "wins": 1,
+          "losses": 2,
+          "ties": 0,
+          "pf": 592.26,
+          "pa": 607.76
         }
       },
       "justinlau3": {
         "rat444": {
-          "wins": 2,
-          "losses": 2,
-          "ties": 2,
-          "pf": 693.7,
-          "pa": 621.76
+          "wins": 3,
+          "losses": 3,
+          "ties": 0,
+          "pf": 1087.36,
+          "pa": 1009.46
         },
         "paddleham": {
-          "wins": 3,
-          "losses": 0,
-          "ties": 2,
-          "pf": 547.2,
-          "pa": 491.6
+          "wins": 4,
+          "losses": 1,
+          "ties": 0,
+          "pf": 1022.96,
+          "pa": 979.38
         },
         "edelgreco30": {
-          "wins": 1,
-          "losses": 2,
-          "ties": 2,
-          "pf": 508.84,
-          "pa": 547.62
+          "wins": 2,
+          "losses": 3,
+          "ties": 0,
+          "pf": 873.74,
+          "pa": 886.44
         },
         "Slaydem": {
           "wins": 1,
@@ -33616,10 +33616,10 @@ window.__STATIC_DATA__ = {
         },
         "churlz98": {
           "wins": 1,
-          "losses": 2,
-          "ties": 2,
-          "pf": 456.48,
-          "pa": 466.3
+          "losses": 4,
+          "ties": 0,
+          "pf": 825.76,
+          "pa": 953.18
         },
         "dbole": {
           "wins": 1,
@@ -33636,11 +33636,11 @@ window.__STATIC_DATA__ = {
           "pa": 53.78
         },
         "ddhk": {
-          "wins": 1,
+          "wins": 2,
           "losses": 3,
-          "ties": 1,
-          "pf": 674.98,
-          "pa": 783.04
+          "ties": 0,
+          "pf": 928.8,
+          "pa": 961.46
         },
         "bigjuanski": {
           "wins": 1,
@@ -33651,10 +33651,10 @@ window.__STATIC_DATA__ = {
         },
         "ochen07": {
           "wins": 2,
-          "losses": 1,
-          "ties": 2,
-          "pf": 530.84,
-          "pa": 439.32
+          "losses": 3,
+          "ties": 0,
+          "pf": 986.54,
+          "pa": 944.58
         },
         "davefirz": {
           "wins": 0,
@@ -33665,10 +33665,10 @@ window.__STATIC_DATA__ = {
         },
         "avocadoshake": {
           "wins": 1,
-          "losses": 1,
-          "ties": 2,
-          "pf": 313.4,
-          "pa": 302.62
+          "losses": 3,
+          "ties": 0,
+          "pf": 666.72,
+          "pa": 763.1
         },
         "yoderrick": {
           "wins": 1,
@@ -33701,18 +33701,18 @@ window.__STATIC_DATA__ = {
           "pa": 479.42
         },
         "rat444": {
-          "wins": 1,
-          "losses": 1,
-          "ties": 2,
-          "pf": 304.6,
-          "pa": 314.06
+          "wins": 2,
+          "losses": 2,
+          "ties": 0,
+          "pf": 700.74,
+          "pa": 733.92
         },
         "justinlau3": {
-          "wins": 2,
+          "wins": 4,
           "losses": 1,
-          "ties": 2,
-          "pf": 466.3,
-          "pa": 456.48
+          "ties": 0,
+          "pf": 953.18,
+          "pa": 825.76
         },
         "bigjuanski": {
           "wins": 1,
@@ -33723,10 +33723,10 @@ window.__STATIC_DATA__ = {
         },
         "ddhk": {
           "wins": 0,
-          "losses": 2,
-          "ties": 2,
-          "pf": 311.04,
-          "pa": 411.9
+          "losses": 4,
+          "ties": 0,
+          "pf": 704.76,
+          "pa": 930.22
         },
         "davefirz": {
           "wins": 0,
@@ -33736,32 +33736,32 @@ window.__STATIC_DATA__ = {
           "pa": 183.06
         },
         "ochen07": {
-          "wins": 2,
+          "wins": 4,
           "losses": 1,
-          "ties": 2,
-          "pf": 431.62,
-          "pa": 366.0
+          "ties": 0,
+          "pf": 911.56,
+          "pa": 788.8
         },
         "edelgreco30": {
-          "wins": 1,
+          "wins": 3,
           "losses": 2,
-          "ties": 2,
-          "pf": 495.06,
-          "pa": 514.14
+          "ties": 0,
+          "pf": 946.84,
+          "pa": 876.98
         },
         "paddleham": {
           "wins": 0,
-          "losses": 4,
-          "ties": 1,
-          "pf": 602.84,
-          "pa": 729.16
+          "losses": 5,
+          "ties": 0,
+          "pf": 754.32,
+          "pa": 967.8
         },
         "avocadoshake": {
-          "wins": 0,
-          "losses": 2,
-          "ties": 2,
-          "pf": 253.7,
-          "pa": 342.82
+          "wins": 1,
+          "losses": 3,
+          "ties": 0,
+          "pf": 614.78,
+          "pa": 695.16
         },
         "yoderrick": {
           "wins": 1,
@@ -33859,11 +33859,11 @@ window.__STATIC_DATA__ = {
           "pa": 242.34
         },
         "ochen07": {
-          "wins": 3,
-          "losses": 1,
-          "ties": 2,
-          "pf": 661.6,
-          "pa": 565.22
+          "wins": 4,
+          "losses": 2,
+          "ties": 0,
+          "pf": 1084.16,
+          "pa": 1000.58
         },
         "davefirz": {
           "wins": 1,
@@ -33873,18 +33873,18 @@ window.__STATIC_DATA__ = {
           "pa": 266.06
         },
         "paddleham": {
-          "wins": 1,
-          "losses": 2,
-          "ties": 2,
-          "pf": 421.98,
-          "pa": 557.36
+          "wins": 2,
+          "losses": 3,
+          "ties": 0,
+          "pf": 861.46,
+          "pa": 983.52
         },
         "edelgreco30": {
-          "wins": 0,
-          "losses": 2,
-          "ties": 2,
-          "pf": 296.0,
-          "pa": 396.4
+          "wins": 1,
+          "losses": 3,
+          "ties": 0,
+          "pf": 701.02,
+          "pa": 809.82
         },
         "Slaydem": {
           "wins": 1,
@@ -33894,25 +33894,25 @@ window.__STATIC_DATA__ = {
           "pa": 154.5
         },
         "churlz98": {
-          "wins": 2,
+          "wins": 4,
           "losses": 0,
-          "ties": 2,
-          "pf": 411.9,
-          "pa": 311.04
+          "ties": 0,
+          "pf": 930.22,
+          "pa": 704.76
         },
         "justinlau3": {
           "wins": 3,
-          "losses": 1,
-          "ties": 1,
-          "pf": 783.04,
-          "pa": 674.98
+          "losses": 2,
+          "ties": 0,
+          "pf": 961.46,
+          "pa": 928.8
         },
         "rat444": {
-          "wins": 0,
+          "wins": 2,
           "losses": 2,
-          "ties": 2,
-          "pf": 250.38,
-          "pa": 362.32
+          "ties": 0,
+          "pf": 725.0,
+          "pa": 726.04
         },
         "dbole": {
           "wins": 3,
@@ -33937,10 +33937,10 @@ window.__STATIC_DATA__ = {
         },
         "avocadoshake": {
           "wins": 1,
-          "losses": 0,
-          "ties": 2,
-          "pf": 204.08,
-          "pa": 136.96
+          "losses": 2,
+          "ties": 0,
+          "pf": 630.3,
+          "pa": 652.88
         }
       },
       "bigjuanski": {
@@ -34089,53 +34089,53 @@ window.__STATIC_DATA__ = {
       },
       "avocadoshake": {
         "churlz98": {
-          "wins": 2,
-          "losses": 0,
-          "ties": 2,
-          "pf": 342.82,
-          "pa": 253.7
+          "wins": 3,
+          "losses": 1,
+          "ties": 0,
+          "pf": 695.16,
+          "pa": 614.78
         },
         "justinlau3": {
-          "wins": 1,
+          "wins": 3,
           "losses": 1,
-          "ties": 2,
-          "pf": 302.62,
-          "pa": 313.4
+          "ties": 0,
+          "pf": 763.1,
+          "pa": 666.72
         },
         "paddleham": {
-          "wins": 1,
-          "losses": 1,
-          "ties": 2,
-          "pf": 352.86,
-          "pa": 276.34
+          "wins": 2,
+          "losses": 2,
+          "ties": 0,
+          "pf": 731.16,
+          "pa": 633.14
         },
         "edelgreco30": {
-          "wins": 1,
+          "wins": 2,
           "losses": 2,
-          "ties": 1,
-          "pf": 507.6,
-          "pa": 672.68
+          "ties": 0,
+          "pf": 727.98,
+          "pa": 859.5
         },
         "ochen07": {
-          "wins": 2,
+          "wins": 4,
           "losses": 0,
-          "ties": 2,
-          "pf": 334.5,
-          "pa": 289.24
+          "ties": 0,
+          "pf": 833.64,
+          "pa": 738.58
         },
         "ddhk": {
-          "wins": 0,
+          "wins": 2,
           "losses": 1,
-          "ties": 2,
-          "pf": 136.96,
-          "pa": 204.08
+          "ties": 0,
+          "pf": 652.88,
+          "pa": 630.3
         },
         "rat444": {
-          "wins": 1,
-          "losses": 0,
-          "ties": 2,
-          "pf": 204.8,
-          "pa": 185.88
+          "wins": 2,
+          "losses": 1,
+          "ties": 0,
+          "pf": 607.76,
+          "pa": 592.26
         },
         "yoderrick": {
           "wins": 1,
@@ -34922,7 +34922,49 @@ window.__STATIC_DATA__ = {
     "Kayshon Boutte": "9504",
     "Pat Bryant": "12492",
     "Michael Mayer": "9482",
-    "Roschon Johnson": "10235"
+    "Roschon Johnson": "10235",
+    "Emanuel Wilson": "11435",
+    "Marvin Harrison Jr.": "11628",
+    "Harrison Wallace III": "13670",
+    "Travis Etienne Jr.": "7543",
+    "Kyle Pitts Sr.": "7553",
+    "Tommy Tremble": "7694",
+    "James Cook III": "8138",
+    "Kenneth Walker III": "8151",
+    "Brian Robinson Jr.": "8154",
+    "Anthony Richardson Sr.": "9229",
+    "Sean Tucker": "9506",
+    "KC Concepcion Jr.": "13298",
+    "Samaje Perine": "4147",
+    "Zonovan Knight": "8122",
+    "Joe Milton": "11557",
+    "Will Reichard": "11792",
+    "Chimere Dike": "12540",
+    "Mike Gesicki": "4993",
+    "Tre Tucker": "10213",
+    "Germie Bernard": "13274",
+    "Antonio Williams": "13301",
+    "Josh Cameron": "13394",
+    "Chris Godwin Jr.": "4037",
+    "Aaron Jones Sr.": "4199",
+    "Cade Otton": "8111",
+    "Treylon Burks": "8135",
+    "Ollie Gordon II": "12495",
+    "Gunnar Helm": "12502",
+    "Luther Burden III": "12519",
+    "Mack Hollins": "4177",
+    "Deebo Samuel Sr.": "5872",
+    "Justice Hill": "5995",
+    "Ryan Flournoy": "11783",
+    "Devaughn Vele": "11834",
+    "Harold Fannin Jr.": "12506",
+    "Tyler Higbee": "3271",
+    "Matt Gay": "6083",
+    "Bryce Young": "9228",
+    "Xavier Hutchinson": "10218",
+    "Chris Rodriguez Jr.": "10219",
+    "Konata Mumpfield": "12718"
   },
-  "player_values": {}
+  "player_values": {},
+  "finished_week": 15
 };

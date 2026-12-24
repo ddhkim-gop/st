@@ -1,5 +1,5 @@
-import { api } from "./dataService.js?v=202612240018";
-import { renderNav } from "./components/nav.js?v=202612240018";
+import { api, CURRENT } from "./dataService.js?v=202612240122";
+import { renderNav } from "./components/nav.js?v=202612240122";
 
 renderNav();
 
@@ -12,7 +12,7 @@ async function init() {
 
     try {
         const [rosters, tradedPicks, leagueUsers, playerValues] = await Promise.all([
-            api.getRosters("2026"),
+            api.getRosters(CURRENT),
             api.getTradedPicks(),
             api.getLeagueUsers(),
             api.getPlayerValues(),
