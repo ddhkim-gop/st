@@ -10661,6 +10661,11 @@
   "published": "2026-12-06T19:25:26Z",
   "youtube": "WsECdGwcMUk"
  },
+ "https://www.youtube.com/shorts/X-y21V7StTk": {
+  "poster": "https://i.ytimg.com/vi/X-y21V7StTk/hqdefault.jpg",
+  "published": "2026-12-22T22:00:16Z",
+  "youtube": "X-y21V7StTk"
+ },
  "https://www.youtube.com/shorts/X0pR1DAX4Oc": {
   "poster": "https://i.ytimg.com/vi/X0pR1DAX4Oc/hqdefault.jpg",
   "published": "2026-09-29T17:00:29Z",
@@ -23807,6 +23812,15 @@
   "published": "2026-12-20T20:13:19Z",
   "video": "https://video.twimg.com/amplify_video/2134743912518762496/vid/avc1/1920x1080/dn0l6VmRHTQ_J3V7.mp4"
  },
+ "https://x.com/NFL/status/2134745421268627773": {
+  "game_id": "401873130",
+  "game_time": "Q4 12:48",
+  "play_key": "401873130:4018731302980",
+  "played_at": "2026-12-20T20:18:19Z",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2134745353744515072/img/v6y3rRdWXe_nTFee.jpg",
+  "published": "2026-12-20T20:19:04Z",
+  "video": "https://video.twimg.com/amplify_video/2134745353744515072/vid/avc1/1920x1080/RaUlLKJdVlTuXgoM.mp4"
+ },
  "https://x.com/NFL/status/2134745423059595770": {
   "game_id": "401873134",
   "game_time": "Q3 1:13",
@@ -24008,6 +24022,16 @@
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2135234374765510656/img/cAHQX-1bO7DOiq3t.jpg",
   "published": "2026-12-22T04:43:38Z",
   "video": "https://video.twimg.com/amplify_video/2135234374765510656/vid/avc1/1080x1920/08j9VB6DRGfhevAf.mp4"
+ },
+ "https://x.com/NFL/status/2136250424428757025": {
+  "poster": "https://pbs.twimg.com/media/HaV8WktboAAj2jZ.jpg",
+  "published": "2026-12-24T23:59:25Z",
+  "video": "https://video.twimg.com/amplify_video/2136249095417430016/vid/avc1/1080x1920/NDc8N8oeG4d3y2nX.mp4"
+ },
+ "https://x.com/NFL/status/2136263636851265797": {
+  "poster": "https://pbs.twimg.com/media/HaWIa_ubgAA1f10.jpg",
+  "published": "2026-12-25T00:51:55Z",
+  "video": "https://video.twimg.com/amplify_video/2136263311859855360/vid/avc1/1080x1920/x1K8poMuDmeTl_Sl.mp4"
  },
  "https://x.com/NFLBrasil/status/2093514185812431184": {
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2093514163834269696/img/j7GWyppCmf8GOls3.jpg?name=orig",

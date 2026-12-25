@@ -1,6 +1,6 @@
 {
   "team": "paddleham",
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -257,21 +257,6 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1220/e0c5bdb2-24f7-4ad7-9d28-6ace08b18ede/e0c5bdb2-24f7-4ad7-9d28-6ace08b18ede.jpg",
       "published": "2026-12-20T20:31:45Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/e0c5bdb2-24f7-4ad7-9d28-6ace08b18ede/e0c5bdb2-24f7-4ad7-9d28-6ace08b18ede.mp4"
-    },
-    {
-      "url": "https://www.espn.com/video/clip/_/id/50809249/why-taylor-lewan-adam-schefter-counting-patrick-mahomes",
-      "player": "Patrick Mahomes",
-      "meta": "QB \u00b7 KC",
-      "date": "2026-12-17",
-      "author": "ESPN",
-      "text": "Why Taylor Lewan, Adam Schefter aren't counting out Patrick Mahomes",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873139",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1217/ss_20261217_094711451_3794836/ss_20261217_094711451_3794836.jpg",
-      "published": "2026-12-17T14:47:10Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1217/ss_20261217_094711451_3794836/ss_20261217_094711451_3794836.mp4"
     }
   ]
 }
