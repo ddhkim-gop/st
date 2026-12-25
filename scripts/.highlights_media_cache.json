@@ -10612,6 +10612,11 @@
   "published": "2026-12-20T17:39:05Z",
   "youtube": "V_HM8SC3jrY"
  },
+ "https://www.youtube.com/shorts/Vfc4wBFVGlA": {
+  "poster": "https://i.ytimg.com/vi/Vfc4wBFVGlA/hqdefault.jpg",
+  "published": "2026-12-25T19:21:40Z",
+  "youtube": "Vfc4wBFVGlA"
+ },
  "https://www.youtube.com/shorts/VkfGIOsVcsI": {
   "poster": "https://i.ytimg.com/vi/VkfGIOsVcsI/hqdefault.jpg",
   "published": "2026-10-18T21:02:39Z",
@@ -24166,6 +24171,20 @@
   "published": "2026-12-25T04:01:13Z",
   "video": "https://video.twimg.com/amplify_video/2136311179035435008/vid/avc1/1920x1080/EofYyfYAZrRZKCPA.mp4"
  },
+ "https://x.com/NFL/status/2136532328797163824": {
+  "game_id": "401873141",
+  "game_time": "Q1 0:34",
+  "play_key": "401873141:4018731411024",
+  "played_at": "2026-12-25T18:39:19Z",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2136532220521111553/img/WvF9jj09-uAY9HQU.jpg",
+  "published": "2026-12-25T18:39:36Z",
+  "video": "https://video.twimg.com/amplify_video/2136532220521111553/vid/avc1/1920x1080/zrKjDidCGbyrmlAO.mp4"
+ },
+ "https://x.com/NFL/status/2136534573479542868": {
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2136534473973850112/img/7oc5q7-zcHCgayJK.jpg",
+  "published": "2026-12-25T18:48:31Z",
+  "video": "https://video.twimg.com/amplify_video/2136534473973850112/vid/avc1/1920x1080/4ZmVtDNQALkev1cP.mp4"
+ },
  "https://x.com/NFLBrasil/status/2093514185812431184": {
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2093514163834269696/img/j7GWyppCmf8GOls3.jpg?name=orig",
   "video": "https://video.twimg.com/amplify_video/2093514163834269696/vid/avc1/1280x720/y5dLJwg1_3YNaVlG.mp4?tag=16"
@@ -27493,6 +27512,15 @@
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2136516264411398144/img/sfbkjS4Z5LhheIUu.jpg",
   "published": "2026-12-25T17:36:43Z",
   "video": "https://video.twimg.com/amplify_video/2136516264411398144/vid/avc1/1080x1350/AV-THz8CMGTLfrmr.mp4"
+ },
+ "https://x.com/packers/status/2136532421927473323": {
+  "game_id": "401873141",
+  "game_time": "Q1 0:34",
+  "play_key": "401873141:4018731411024",
+  "played_at": "2026-12-25T18:39:19Z",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2136532306219171840/img/85w2xq8lJ2d74xPi.jpg",
+  "published": "2026-12-25T18:39:58Z",
+  "video": "https://video.twimg.com/amplify_video/2136532306219171840/vid/avc1/1920x1080/HRShiVDB_jwr_P9i.mp4"
  },
  "https://x.com/profeta_sammy/status/2088328182009143311": {
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2023534387246084096/img/K61GHOZrQMq8mbi5.jpg?name=orig",
