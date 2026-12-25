@@ -21,7 +21,7 @@
       "published": "2026-12-25T20:29:21Z",
       "video": "https://video.twimg.com/amplify_video/2136559738213048320/vid/avc1/1920x1080/bMzKkS4gVDazNCS_.mp4",
       "author_name": "Chicago Bears",
-      "avatar": "https://pbs.twimg.com/profile_images/2135374516079431680/ed1Kk-nE_normal.png",
+      "avatar": "",
       "author_verified": true
     },
     {
@@ -42,7 +42,7 @@
       "published": "2026-12-25T20:02:21Z",
       "video": "https://video.twimg.com/amplify_video/2136552982212648960/vid/avc1/1920x1080/HW52i_D1gWVA_pML.mp4",
       "author_name": "Chicago Bears",
-      "avatar": "https://pbs.twimg.com/profile_images/2135374516079431680/ed1Kk-nE_normal.png",
+      "avatar": "",
       "author_verified": true
     },
     {
@@ -227,25 +227,6 @@
       "author_name": "NFL",
       "avatar": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_normal.jpg",
       "author_verified": true
-    },
-    {
-      "url": "https://www.espn.com/video/clip/_/id/50834592/dandre-swift-scoots-bears-td",
-      "player": "D'Andre Swift",
-      "meta": "RB \u00b7 CHI",
-      "date": "2026-12-20",
-      "author": "ESPN",
-      "text": "D'Andre Swift scoots in for a Bears TD",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873126",
-      "game_id": "401873126",
-      "game_time": "Q4 7:58",
-      "play_key": "401873126:4018731263591",
-      "played_at": "2026-12-20T03:59:54Z",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1219/c2f0d77c748a4f29a74fc5bc8b8778a41410/c2f0d77c748a4f29a74fc5bc8b8778a41410.jpg",
-      "published": "2026-12-20T04:09:49Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/c2f0d77c-748a-4f29-a74f-c5bc8b8778a4/c2f0d77c-748a-4f29-a74f-c5bc8b8778a4.mp4"
     },
     {
       "url": "https://www.espn.com/video/clip/_/id/50839828/chuba-hubbard-finds-hole-pads-panthers-lead",
