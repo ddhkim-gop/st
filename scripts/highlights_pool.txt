@@ -725,6 +725,8 @@ https://www.espn.com/video/clip/_/id/50854725/tommy-devito-td-pass-hunter-henry-
 https://www.espn.com/video/clip/_/id/50870056/davante-adams-ruled-showdown-seahawks
 https://www.espn.com/video/clip/_/id/50876194/cj-stroud-hits-foster-moreau-impressive-texans-td
 https://www.espn.com/video/clip/_/id/50876332/tank-bigsby-marches-eagles-rushing-td
+https://www.espn.com/video/clip/_/id/50876950/texans-take-late-lead-cj-stroud-clutch-td-marvin-harrison-jr
+https://www.espn.com/video/clip/_/id/50879212/caleb-williams-finds-rome-odunze-td-bears-strike-first
 https://www.youtube.com/shorts/-KBsn6SHi10
 https://www.youtube.com/shorts/-Prt969WqGo
 https://www.youtube.com/shorts/015f04PWwVg
@@ -737,7 +739,6 @@ https://www.youtube.com/shorts/1rCPVmBkz0w
 https://www.youtube.com/shorts/2QvtJzOosng
 https://www.youtube.com/shorts/2XMBDo61dm4
 https://www.youtube.com/shorts/2bg0NwRbZgA
-https://www.youtube.com/shorts/2dodN8n_imc
 https://www.youtube.com/shorts/2eKuhjS3KIs
 https://www.youtube.com/shorts/2yWk5Or6g8A
 https://www.youtube.com/shorts/5Avo-ttbPq0
@@ -752,6 +753,7 @@ https://www.youtube.com/shorts/84m3CIwn0pM
 https://www.youtube.com/shorts/8JI86NiZqIw
 https://www.youtube.com/shorts/8Lnto4Jogjw
 https://www.youtube.com/shorts/8rovOyYLgDk
+https://www.youtube.com/shorts/9Goup2vFAY0
 https://www.youtube.com/shorts/9U1iCC1pEuA
 https://www.youtube.com/shorts/9yKIEEH83wg
 https://www.youtube.com/shorts/A6mQgI6VPdk
@@ -815,13 +817,13 @@ https://www.youtube.com/shorts/QmNox26uyls
 https://www.youtube.com/shorts/R-mf1jEg9Ss
 https://www.youtube.com/shorts/RTcYqGzorCY
 https://www.youtube.com/shorts/RWWz3K6MydA
+https://www.youtube.com/shorts/RW_sKgPS_aY
 https://www.youtube.com/shorts/ReXEAbv9vnM
 https://www.youtube.com/shorts/RfW1LX2XwNs
 https://www.youtube.com/shorts/RzOzOoaQuSM
 https://www.youtube.com/shorts/SmSlrlZmRDc
 https://www.youtube.com/shorts/T6L-F0ugTqQ
 https://www.youtube.com/shorts/T8mBv_5zW5w
-https://www.youtube.com/shorts/TJw4B7PFNp8
 https://www.youtube.com/shorts/TR9nXMLXQ3U
 https://www.youtube.com/shorts/TVZej39Kgdw
 https://www.youtube.com/shorts/TW8iJy4GbWI
@@ -879,7 +881,6 @@ https://www.youtube.com/shorts/eo8dAERJs2o
 https://www.youtube.com/shorts/es2ONNQ820o
 https://www.youtube.com/shorts/ev2ygWMgY1Q
 https://www.youtube.com/shorts/fHW7kZYY40Y
-https://www.youtube.com/shorts/fMnfBA8yjFg
 https://www.youtube.com/shorts/fWV7VOTJXyQ
 https://www.youtube.com/shorts/fWgfJ3FUUQI
 https://www.youtube.com/shorts/fXlIOnvWkjg
@@ -939,7 +940,6 @@ https://www.youtube.com/shorts/vKUz8xxpuPM
 https://www.youtube.com/shorts/vPcdUpOJKV8
 https://www.youtube.com/shorts/vTw7G-7XOvw
 https://www.youtube.com/shorts/vf_3iCtMP9c
-https://www.youtube.com/shorts/vpdIX5lB1dQ
 https://www.youtube.com/shorts/vr6StJkI36s
 https://www.youtube.com/shorts/wEV_1K9HjP4
 https://www.youtube.com/shorts/wwkyyvtoDqY
@@ -1584,6 +1584,7 @@ https://x.com/packers/status/2134721650901868947
 https://x.com/packers/status/2134730506885292192
 https://x.com/packers/status/2134745611832320234
 https://x.com/packers/status/2134749518105104384
+https://x.com/packers/status/2136516501259911357
 https://x.com/rannyxkmj/status/2097884866348216770
 https://x.com/steelers/status/2129768593956937937
 https://x.com/steelers/status/2129769811811172775
