@@ -6643,6 +6643,12 @@
   "published": "2026-12-25T18:41:15Z",
   "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1225/91c7806f-7012-47f9-bfe7-50e933270309/91c7806f-7012-47f9-bfe7-50e933270309.mp4"
  },
+ "https://www.espn.com/video/clip/_/id/50879925/kyle-monangai-injures-knee-late-leg-pull-zaire-franklin": {
+  "espn_game": "401873141",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1225/35009e242131480193205babb0fda3f91009/35009e242131480193205babb0fda3f91009.jpg",
+  "published": "2026-12-25T21:45:40Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1225/35009e24-2131-4801-9320-5babb0fda3f9/35009e24-2131-4801-9320-5babb0fda3f9.mp4"
+ },
  "https://www.espn.com/video/clip/_/id/50880289/josh-allen-lasers-td-pass-dalton-kincaid-buffalo": {
   "espn_game": "401873142",
   "game_id": "401873142",
@@ -26189,6 +26195,15 @@
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2136633657645568000/img/n2g5XtuWAvM92vzT.jpg",
   "published": "2026-12-26T01:23:31Z",
   "video": "https://video.twimg.com/amplify_video/2136633657645568000/vid/avc1/1920x1080/RgCMPVhRqXLGD9jX.mp4"
+ },
+ "https://x.com/RamsNFL/status/2136652080089858140": {
+  "game_id": "401873143",
+  "game_time": "Q2 0:33",
+  "play_key": "401873143:4018731431835",
+  "played_at": "2026-12-26T02:33:00Z",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2136651435924402176/img/5QxO9xmiZU1fYMbd.jpg",
+  "published": "2026-12-26T02:35:27Z",
+  "video": "https://video.twimg.com/amplify_video/2136651435924402176/vid/avc1/1920x1080/Dfa-66OKK8wR0GX1.mp4"
  },
  "https://x.com/Ravens/status/2106793972064465325": {
   "game_id": "401872973",
