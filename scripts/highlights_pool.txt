@@ -727,6 +727,9 @@ https://www.espn.com/video/clip/_/id/50876194/cj-stroud-hits-foster-moreau-impre
 https://www.espn.com/video/clip/_/id/50876332/tank-bigsby-marches-eagles-rushing-td
 https://www.espn.com/video/clip/_/id/50876950/texans-take-late-lead-cj-stroud-clutch-td-marvin-harrison-jr
 https://www.espn.com/video/clip/_/id/50879212/caleb-williams-finds-rome-odunze-td-bears-strike-first
+https://www.espn.com/video/clip/_/id/50880289/josh-allen-lasers-td-pass-dalton-kincaid-buffalo
+https://www.espn.com/video/clip/_/id/50880702/bo-nix-delivers-go-ahead-td-pat-bryant
+https://www.espn.com/video/clip/_/id/50880800/josh-allen-spots-khalil-shakir-game-tying-td
 https://www.youtube.com/shorts/-Prt969WqGo
 https://www.youtube.com/shorts/015f04PWwVg
 https://www.youtube.com/shorts/0Kc6nRU_KTk
@@ -873,6 +876,8 @@ https://www.youtube.com/shorts/ckz1XjbvBYk
 https://www.youtube.com/shorts/czmmx9T0LGg
 https://www.youtube.com/shorts/d0rOUCKJLa0
 https://www.youtube.com/shorts/d5pJV4RQp9I
+https://www.youtube.com/shorts/dMiOXxseF0k
+https://www.youtube.com/shorts/dmfTnfHs5A4
 https://www.youtube.com/shorts/elHjI0TnNjQ
 https://www.youtube.com/shorts/eo8dAERJs2o
 https://www.youtube.com/shorts/es2ONNQ820o
@@ -953,13 +958,11 @@ https://www.youtube.com/shorts/y_bh1vsvOqM
 https://www.youtube.com/shorts/yiXn93gwXTc
 https://www.youtube.com/shorts/yyb-MJt_kCs
 https://www.youtube.com/shorts/z-MTbpSL_pA
-https://www.youtube.com/shorts/zvC0xid4ONs
 https://www.youtube.com/shorts/zwORWFkvqJM
 https://x.com/49ers/status/2129642650747970000
 https://x.com/49ers/status/2129650973513519123
 https://x.com/49ers/status/2129651906947719484
 https://x.com/49ers/status/2129659641051205794
-https://x.com/49ers/status/2133729703488053425
 https://x.com/49ers/status/2133736849659363596
 https://x.com/49ers/status/2133741771649937552
 https://x.com/AFantasyFormula/status/2090575974840561965
@@ -989,6 +992,9 @@ https://x.com/Broncos/status/2134770384893628551
 https://x.com/Broncos/status/2134779493760008593
 https://x.com/Broncos/status/2134790120184349140
 https://x.com/Broncos/status/2134806644811055276
+https://x.com/Broncos/status/2136613501535912209
+https://x.com/Broncos/status/2136613705576276001
+https://x.com/Broncos/status/2136613931036627436
 https://x.com/Browns/status/2129642504861405246
 https://x.com/Browns/status/2134712085497909301
 https://x.com/Browns/status/2134746878096928996
@@ -1287,7 +1293,6 @@ https://x.com/NFL/status/2130110139357397157
 https://x.com/NFL/status/2130112415769710986
 https://x.com/NFL/status/2130121844867187185
 https://x.com/NFL/status/2130129673996968226
-https://x.com/NFL/status/2133732680143650859
 https://x.com/NFL/status/2133735630677184651
 https://x.com/NFL/status/2133736270107148463
 https://x.com/NFL/status/2133740658427150519
@@ -1390,6 +1395,12 @@ https://x.com/NFL/status/2136534573479542868
 https://x.com/NFL/status/2136552979062739245
 https://x.com/NFL/status/2136559809017078087
 https://x.com/NFL/status/2136567188009943436
+https://x.com/NFL/status/2136613360393195966
+https://x.com/NFL/status/2136616390773678492
+https://x.com/NFL/status/2136617275071324641
+https://x.com/NFL/status/2136617602478641627
+https://x.com/NFL/status/2136624127179964700
+https://x.com/NFL/status/2136624613199167536
 https://x.com/NFLTDsVideos/status/2098243863588540602
 https://x.com/NFLTDsVideos/status/2099189736858419294
 https://x.com/NFLTDsVideos/status/2099201418368262610
@@ -1480,6 +1491,7 @@ https://x.com/NFLonFOX/status/2134777069980815647
 https://x.com/NFLonFOX/status/2134778048121860196
 https://x.com/NFLonFOX/status/2134791076766490914
 https://x.com/NFLonFOX/status/2136586948815028401
+https://x.com/NFLonFOX/status/2136614100214186015
 https://x.com/Nate_Tice/status/2095691914121265331
 https://x.com/NotJustFootball/status/2095953794605645913
 https://x.com/OwenGregorian/status/2096200858102813005
