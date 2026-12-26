@@ -4,6 +4,25 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://www.espn.com/video/clip/_/id/50886714/jonathan-taylor-punches-way-colts-8-yard-td",
+      "player": "Jonathan Taylor",
+      "meta": "RB \u00b7 IND",
+      "date": "2026-12-26",
+      "author": "ESPN",
+      "text": "Jonathan Taylor punches his way in for a Colts 8-yard TD",
+      "verified": true,
+      "faves": 0,
+      "secs": 0,
+      "espn_game": "401873145",
+      "game_id": "401873145",
+      "game_time": "Q1 4:09",
+      "play_key": "401873145:401873145575",
+      "played_at": "2026-12-26T21:50:41Z",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1226/725b8d86-a7d3-44c1-b83b-62b797acb9e8/725b8d86-a7d3-44c1-b83b-62b797acb9e8.jpg",
+      "published": "2026-12-26T22:11:09Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1226/725b8d86-a7d3-44c1-b83b-62b797acb9e8/725b8d86-a7d3-44c1-b83b-62b797acb9e8.mp4"
+    },
+    {
       "url": "https://x.com/ChicagoBears/status/2136559946858696950",
       "player": "D'Andre Swift",
       "meta": "RB \u00b7 CHI",

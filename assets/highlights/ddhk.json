@@ -4,6 +4,25 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://www.espn.com/video/clip/_/id/50886847/anthony-richardson-sr-calls-own-number-colts-td",
+      "player": "Anthony Richardson Sr.",
+      "meta": "QB \u00b7 IND",
+      "date": "2026-12-26",
+      "author": "ESPN",
+      "text": "Anthony Richardson Sr. calls his own number for a Colts TD",
+      "verified": true,
+      "faves": 0,
+      "secs": 0,
+      "espn_game": "401873145",
+      "game_id": "401873145",
+      "game_time": "Q2 5:44",
+      "play_key": "401873145:4018731451301",
+      "played_at": "2026-12-26T22:21:59Z",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1226/1b6697f1-95f5-41ba-bfa2-5feddbc4425c/1b6697f1-95f5-41ba-bfa2-5feddbc4425c.jpg",
+      "published": "2026-12-26T22:31:45Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1226/1b6697f1-95f5-41ba-bfa2-5feddbc4425c/1b6697f1-95f5-41ba-bfa2-5feddbc4425c.mp4"
+    },
+    {
       "url": "https://www.espn.com/video/clip/_/id/50881015/josh-allen-launches-spectacular-46-yard-game-winning-td-dj-moore",
       "player": "DJ Moore & Josh Allen",
       "meta": "WR \u00b7 BUF",

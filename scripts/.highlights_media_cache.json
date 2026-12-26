@@ -6709,6 +6709,32 @@
   "published": "2026-12-26T03:48:07Z",
   "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1226/755d137d-397d-464d-9a55-a2a8fd639ee7/755d137d-397d-464d-9a55-a2a8fd639ee7.mp4"
  },
+ "https://www.espn.com/video/clip/_/id/50886612/samaje-perine-breakaway-run-leads-bengals-td": {
+  "espn_game": "401873145",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1226/d0ec7454-ebf9-42aa-b780-a327c8a7e5df/d0ec7454-ebf9-42aa-b780-a327c8a7e5df.jpg",
+  "published": "2026-12-26T21:51:17Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1226/d0ec7454-ebf9-42aa-b780-a327c8a7e5df/d0ec7454-ebf9-42aa-b780-a327c8a7e5df.mp4"
+ },
+ "https://www.espn.com/video/clip/_/id/50886714/jonathan-taylor-punches-way-colts-8-yard-td": {
+  "espn_game": "401873145",
+  "game_id": "401873145",
+  "game_time": "Q1 4:09",
+  "play_key": "401873145:401873145575",
+  "played_at": "2026-12-26T21:50:41Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1226/725b8d86-a7d3-44c1-b83b-62b797acb9e8/725b8d86-a7d3-44c1-b83b-62b797acb9e8.jpg",
+  "published": "2026-12-26T22:11:09Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1226/725b8d86-a7d3-44c1-b83b-62b797acb9e8/725b8d86-a7d3-44c1-b83b-62b797acb9e8.mp4"
+ },
+ "https://www.espn.com/video/clip/_/id/50886847/anthony-richardson-sr-calls-own-number-colts-td": {
+  "espn_game": "401873145",
+  "game_id": "401873145",
+  "game_time": "Q2 5:44",
+  "play_key": "401873145:4018731451301",
+  "played_at": "2026-12-26T22:21:59Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1226/1b6697f1-95f5-41ba-bfa2-5feddbc4425c/1b6697f1-95f5-41ba-bfa2-5feddbc4425c.jpg",
+  "published": "2026-12-26T22:31:45Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1226/1b6697f1-95f5-41ba-bfa2-5feddbc4425c/1b6697f1-95f5-41ba-bfa2-5feddbc4425c.mp4"
+ },
  "https://www.youtube.com/shorts/-9mLHMkLMRw": {
   "poster": "https://i.ytimg.com/vi/-9mLHMkLMRw/hqdefault.jpg",
   "published": "2026-09-21T18:33:52Z",
@@ -14971,6 +14997,15 @@
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2129640821347762176/img/2Q-GW1Iwy1gUdplf.jpg",
   "published": "2026-12-06T18:15:52Z",
   "video": "https://video.twimg.com/amplify_video/2129640821347762176/vid/avc1/1920x1080/Afypb3Tx6BzZ-RSG.mp4"
+ },
+ "https://x.com/Bengals/status/2136939786728362049": {
+  "game_id": "401873145",
+  "game_time": "Q1 11:40",
+  "play_key": "401873145:401873145181",
+  "played_at": "2026-12-26T21:37:07Z",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2136939581467471874/img/dDHT6i0Zs0P_gyhK.jpg",
+  "published": "2026-12-26T21:38:42Z",
+  "video": "https://video.twimg.com/amplify_video/2136939581467471874/vid/avc1/1920x1080/_LUDvrPkAHplhPdZ.mp4"
  },
  "https://x.com/BennyGIFs/status/2088049072712163512": {
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2088048887533645824/img/kIarrtW1KyhQ-rHZ.jpg?name=orig",
@@ -24507,6 +24542,34 @@
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2136927285207076864/img/93RJ9G605Z1SptOb.jpg",
   "published": "2026-12-26T20:51:07Z",
   "video": "https://video.twimg.com/amplify_video/2136927285207076864/vid/avc1/1080x1920/IlchmtRGsH9VLI_B.mp4"
+ },
+ "https://x.com/NFL/status/2136939241838104814": {
+  "game_id": "401873145",
+  "game_time": "Q1 14:17",
+  "play_key": "401873145:40187314578",
+  "played_at": "2026-12-26T21:34:20Z",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2136938993979990017/img/N0VfKSNNgtAWfEJJ.jpg",
+  "published": "2026-12-26T21:36:32Z",
+  "video": "https://video.twimg.com/amplify_video/2136938993979990017/vid/avc1/1920x1080/a-ZNlZ4RwpKfAMq3.mp4"
+ },
+ "https://x.com/NFL/status/2136940016094081384": {
+  "game_id": "401873145",
+  "game_time": "Q1 11:40",
+  "play_key": "401873145:401873145181",
+  "played_at": "2026-12-26T21:37:07Z",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2136939604947456000/img/f9s82jfVqRj7fKFk.jpg",
+  "published": "2026-12-26T21:39:36Z",
+  "video": "https://video.twimg.com/amplify_video/2136939604947456000/vid/avc1/1920x1080/1XPflWL2ZAJETA8a.mp4"
+ },
+ "https://x.com/NFL/status/2136940249297359343": {
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2136939685381632000/img/QkK05pF7Z9nuLtrT.jpg",
+  "published": "2026-12-26T21:40:32Z",
+  "video": "https://video.twimg.com/amplify_video/2136939685381632000/vid/avc1/1920x1080/uQ2wUoZTyLJ3ZlPj.mp4"
+ },
+ "https://x.com/NFL/status/2136944492611809473": {
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2136944027056713728/img/y1dilJrnuBg8-2JY.jpg",
+  "published": "2026-12-26T21:57:24Z",
+  "video": "https://video.twimg.com/amplify_video/2136944027056713728/vid/avc1/1920x1080/fccVh8aklqeOoeYk.mp4"
  },
  "https://x.com/NFLBrasil/status/2093514185812431184": {
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2093514163834269696/img/j7GWyppCmf8GOls3.jpg?name=orig",
