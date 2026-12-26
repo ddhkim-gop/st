@@ -7705,21 +7705,6 @@ window.__STATIC_DATA__ = {
           "search_rank": 58
         },
         {
-          "player_id": "11557",
-          "espn_id": null,
-          "name": "Joe Milton",
-          "position": "QB",
-          "team": "PHI",
-          "birth_date": "2000-03-06",
-          "college": "Tennessee",
-          "height": "77",
-          "weight": "246",
-          "years_exp": 2,
-          "status": "Inactive",
-          "injury_status": "IR",
-          "search_rank": 503
-        },
-        {
           "player_id": "11565",
           "espn_id": null,
           "name": "J.J. McCarthy",
@@ -7763,6 +7748,21 @@ window.__STATIC_DATA__ = {
           "status": "Active",
           "injury_status": null,
           "search_rank": 65
+        },
+        {
+          "player_id": "11646",
+          "espn_id": null,
+          "name": "Jalen Coker",
+          "position": "WR",
+          "team": "CAR",
+          "birth_date": "2001-10-30",
+          "college": "Holy Cross",
+          "height": "75",
+          "weight": "215",
+          "years_exp": 2,
+          "status": "Active",
+          "injury_status": "Questionable",
+          "search_rank": 132
         },
         {
           "player_id": "11655",
@@ -7810,21 +7810,6 @@ window.__STATIC_DATA__ = {
           "search_rank": 44
         },
         {
-          "player_id": "12540",
-          "espn_id": null,
-          "name": "Chimere Dike",
-          "position": "WR",
-          "team": "TEN",
-          "birth_date": "2001-12-14",
-          "college": "Florida",
-          "height": "73",
-          "weight": "196",
-          "years_exp": 1,
-          "status": "Inactive",
-          "injury_status": "IR",
-          "search_rank": 175
-        },
-        {
           "player_id": "1466",
           "espn_id": 15847,
           "name": "Travis Kelce",
@@ -7838,6 +7823,21 @@ window.__STATIC_DATA__ = {
           "status": "Active",
           "injury_status": null,
           "search_rank": 89
+        },
+        {
+          "player_id": "4033",
+          "espn_id": 3123076,
+          "name": "David Njoku",
+          "position": "TE",
+          "team": "LAC",
+          "birth_date": "1996-07-10",
+          "college": "Miami (FL)",
+          "height": "76",
+          "weight": "246",
+          "years_exp": 9,
+          "status": "Active",
+          "injury_status": "Questionable",
+          "search_rank": 131
         },
         {
           "player_id": "4034",
@@ -10079,6 +10079,62 @@ window.__STATIC_DATA__ = {
     }
   ],
   "transactions": [
+    {
+      "season": "2026",
+      "week": 16,
+      "created": "Dec 26, 2026 • 10:02 AM PT",
+      "transaction_id": "1442612474263109632",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "ochen07"
+      ],
+      "added": [
+        {
+          "name": "David Njoku",
+          "position": "TE",
+          "team": "LAC"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Joe Milton",
+          "position": "QB",
+          "team": "PHI"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 16,
+      "created": "Dec 26, 2026 • 10:01 AM PT",
+      "transaction_id": "1442612392436445184",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "ochen07"
+      ],
+      "added": [
+        {
+          "name": "Jalen Coker",
+          "position": "WR",
+          "team": "CAR"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Chimere Dike",
+          "position": "WR",
+          "team": "TEN"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
     {
       "season": "2026",
       "week": 16,
