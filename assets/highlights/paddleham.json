@@ -1,8 +1,29 @@
 {
   "team": "paddleham",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
+    {
+      "url": "https://x.com/BuffaloBills/status/2136594093996232902",
+      "player": "Dalton Kincaid",
+      "meta": "TE \u00b7 BUF",
+      "date": "2026-12-25",
+      "author": "BuffaloBills",
+      "text": "A dot from @joshallenqb\n\n\ud83d\udcfa: Netflix",
+      "verified": true,
+      "faves": 1575,
+      "secs": 13,
+      "game_id": "401873142",
+      "game_time": "Q2 3:19",
+      "play_key": "401873142:4018731421652",
+      "played_at": "2026-12-25T22:41:53Z",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2136593472576524288/img/4-2gsi-bE7ytt9uA.jpg",
+      "published": "2026-12-25T22:45:02Z",
+      "video": "https://video.twimg.com/amplify_video/2136593472576524288/vid/avc1/1920x1080/joEAykx14t0pB7Zh.mp4",
+      "author_name": "Buffalo Bills",
+      "avatar": "https://pbs.twimg.com/profile_images/2132898869037932545/_-d9MtYv_normal.jpg",
+      "author_verified": true
+    },
     {
       "url": "https://x.com/packers/status/2136540003215855893",
       "player": "Matthew Golden",
@@ -244,25 +265,6 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1219/4a688fb1be57457b95d01319d06cdbc81202/4a688fb1be57457b95d01319d06cdbc81202.jpg",
       "published": "2026-12-20T00:14:59Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/4a688fb1-be57-457b-95d0-1319d06cdbc8/4a688fb1-be57-457b-95d0-1319d06cdbc8.mp4"
-    },
-    {
-      "url": "https://www.espn.com/video/clip/_/id/50814480/purdy-throws-dart-kittle-extend-49ers-lead",
-      "player": "George Kittle",
-      "meta": "TE \u00b7 SF",
-      "date": "2026-12-18",
-      "author": "ESPN",
-      "text": "Purdy throws dart to Kittle to extend 49ers' lead",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873124",
-      "game_id": "401873124",
-      "game_time": "Q2 9:57",
-      "play_key": "401873124:4018731241249",
-      "played_at": "2026-12-18T02:02:50Z",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1217/dab5441d505e49b8a545c78147dc12ac1418/dab5441d505e49b8a545c78147dc12ac1418.jpg",
-      "published": "2026-12-18T02:15:08Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1218/dab5441d-505e-49b8-a545-c78147dc12ac/dab5441d-505e-49b8-a545-c78147dc12ac.mp4"
     },
     {
       "url": "https://www.espn.com/video/clip/_/id/50840028/malik-nabers-makes-showstopping-catch-giants",

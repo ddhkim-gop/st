@@ -1,8 +1,29 @@
 {
   "team": "rat444",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
+    {
+      "url": "https://x.com/BuffaloBills/status/2136618066439987302",
+      "player": "Khalil Shakir",
+      "meta": "WR \u00b7 BUF",
+      "date": "2026-12-26",
+      "author": "BuffaloBills",
+      "text": "THE JOSH KHALIL CONNECTION\u203c\ufe0f\n\n\ud83d\udcfa: Netflix",
+      "verified": true,
+      "faves": 382,
+      "secs": 10,
+      "game_id": "401873142",
+      "game_time": "Q4 3:35",
+      "play_key": "401873142:4018731423821",
+      "played_at": "2026-12-26T00:16:13Z",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2136617760020897792/img/IeUsqhKmObGXro35.jpg",
+      "published": "2026-12-26T00:20:18Z",
+      "video": "https://video.twimg.com/amplify_video/2136617760020897792/vid/avc1/1920x1080/9bDSYvBOEsJZ5hLr.mp4",
+      "author_name": "Buffalo Bills",
+      "avatar": "https://pbs.twimg.com/profile_images/2132898869037932545/_-d9MtYv_normal.jpg",
+      "author_verified": true
+    },
     {
       "url": "https://www.espn.com/video/clip/_/id/50842994/matthew-stafford-finds-konata-mumpfield-2nd-passing-td",
       "player": "Matthew Stafford",
@@ -242,25 +263,6 @@
       "author_name": "NFL",
       "avatar": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_normal.jpg",
       "author_verified": true
-    },
-    {
-      "url": "https://www.espn.com/video/clip/_/id/50814318/kaelon-black-speeds-49ers-td",
-      "player": "Kaelon Black",
-      "meta": "RB \u00b7 SF",
-      "date": "2026-12-18",
-      "author": "ESPN",
-      "text": "Kaelon Black speeds in for a 49ers TD",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873124",
-      "game_id": "401873124",
-      "game_time": "Q1 1:40",
-      "play_key": "401873124:401873124864",
-      "played_at": "2026-12-18T01:47:03Z",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1217/ad5e1bcd958646ed83e8713e77c22ef41270/ad5e1bcd958646ed83e8713e77c22ef41270.jpg",
-      "published": "2026-12-18T01:56:50Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1218/ad5e1bcd-9586-46ed-83e8-713e77c22ef4/ad5e1bcd-9586-46ed-83e8-713e77c22ef4.mp4"
     }
   ]
 }
