@@ -1,6 +1,6 @@
 {
   "team": "churlz98",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -158,27 +158,6 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1219/db02777f344847a3a9c92215b3b4d0f71195/db02777f344847a3a9c92215b3b4d0f71195.jpg",
       "published": "2026-12-20T00:31:01Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/db02777f-3448-47a3-a9c9-2215b3b4d0f7/db02777f-3448-47a3-a9c9-2215b3b4d0f7.mp4"
-    },
-    {
-      "url": "https://www.youtube.com/shorts/hPdWFeXsiDs",
-      "player": "Sam Darnold",
-      "meta": "QB \u00b7 SEA",
-      "date": "2026-12-20",
-      "author": "Seahawks",
-      "text": "JSN TOUCHDOWWWWWN \ud83d\udcfa: @NFLonFOX",
-      "verified": true,
-      "faves": 1736,
-      "secs": 38,
-      "game_id": "401873125",
-      "game_time": "Q3 1:29",
-      "play_key": "401873125:4018731252576",
-      "played_at": "2026-12-19T23:55:57Z",
-      "poster": "https://i.ytimg.com/vi/hPdWFeXsiDs/hqdefault.jpg",
-      "published": "2026-12-20T00:11:22Z",
-      "youtube": "hPdWFeXsiDs",
-      "author_name": "Seattle Seahawks",
-      "avatar": "",
-      "author_verified": true
     },
     {
       "url": "https://x.com/NFL/status/2136651437501534279",

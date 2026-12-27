@@ -1,8 +1,46 @@
 {
   "team": "rat444",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
+    {
+      "url": "https://www.espn.com/video/clip/_/id/50887665/anthony-richardson-sr-finds-tyler-warren-back-end-zone",
+      "player": "Tyler Warren",
+      "meta": "TE \u00b7 IND",
+      "date": "2026-12-27",
+      "author": "ESPN",
+      "text": "Anthony Richardson Sr. finds Tyler Warren in the back of the end zone",
+      "verified": true,
+      "faves": 0,
+      "secs": 0,
+      "espn_game": "401873145",
+      "game_id": "401873145",
+      "game_time": "Q4 3:37",
+      "play_key": "401873145:4018731454172",
+      "played_at": "2026-12-27T00:26:46Z",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/35587e89-49a2-424d-b231-a42a8fb8054c/35587e89-49a2-424d-b231-a42a8fb8054c.jpg",
+      "published": "2026-12-27T00:35:02Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/35587e89-49a2-424d-b231-a42a8fb8054c/35587e89-49a2-424d-b231-a42a8fb8054c.mp4"
+    },
+    {
+      "url": "https://www.espn.com/video/clip/_/id/50887544/joe-burrow-hits-tee-higgins-stride-another-bengals-td",
+      "player": "Tee Higgins",
+      "meta": "WR \u00b7 CIN",
+      "date": "2026-12-27",
+      "author": "ESPN",
+      "text": "Joe Burrow hits Tee Higgins in stride for another Bengals TD",
+      "verified": true,
+      "faves": 0,
+      "secs": 0,
+      "espn_game": "401873145",
+      "game_id": "401873145",
+      "game_time": "Q3 1:35",
+      "play_key": "401873145:4018731453223",
+      "played_at": "2026-12-26T23:49:46Z",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/559194a8-4638-488c-84dc-bed379f06e05/559194a8-4638-488c-84dc-bed379f06e05.jpg",
+      "published": "2026-12-27T00:08:15Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/559194a8-4638-488c-84dc-bed379f06e05/559194a8-4638-488c-84dc-bed379f06e05.mp4"
+    },
     {
       "url": "https://www.espn.com/video/clip/_/id/50887309/jamarr-chase-hits-6-7-celly-scoring-six-yard-td",
       "player": "Ja'Marr Chase",
@@ -160,7 +198,7 @@
       "published": "2026-12-20T20:52:45Z",
       "video": "https://video.twimg.com/amplify_video/2134753809024823296/vid/avc1/1920x1080/-nM7RqcD0e_d0pH3.mp4",
       "author_name": "Indianapolis Colts",
-      "avatar": "",
+      "avatar": "https://pbs.twimg.com/profile_images/2135392258631278592/LBltGh0m_normal.jpg",
       "author_verified": true
     },
     {
