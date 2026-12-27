@@ -7979,6 +7979,11 @@
   "published": "2026-10-18T16:40:54Z",
   "youtube": "9-k2aXYRa8U"
  },
+ "https://www.youtube.com/shorts/94WRxf_Br30": {
+  "poster": "https://i.ytimg.com/vi/94WRxf_Br30/hqdefault.jpg",
+  "published": "2026-12-27T18:05:00Z",
+  "youtube": "94WRxf_Br30"
+ },
  "https://www.youtube.com/shorts/950a9RO4VfQ": {
   "poster": "https://i.ytimg.com/vi/950a9RO4VfQ/hqdefault.jpg",
   "published": "2026-09-27T22:15:54Z",
@@ -8832,6 +8837,15 @@
   "published": "2026-10-25T14:38:39Z",
   "youtube": "FZFTMJjcKds"
  },
+ "https://www.youtube.com/shorts/F_9NeWgKYEs": {
+  "game_id": "401873150",
+  "game_time": "Q2 10:27",
+  "play_key": "401873150:4018731501258",
+  "played_at": "2026-12-27T18:49:26Z",
+  "poster": "https://i.ytimg.com/vi/F_9NeWgKYEs/hqdefault.jpg",
+  "published": "2026-12-27T19:06:32Z",
+  "youtube": "F_9NeWgKYEs"
+ },
  "https://www.youtube.com/shorts/F_wKr9M4Lps": {
   "poster": "https://i.ytimg.com/vi/F_wKr9M4Lps/hqdefault.jpg",
   "published": "2026-12-26T23:25:24Z",
@@ -9042,6 +9056,15 @@
   "poster": "https://i.ytimg.com/vi/H1GCsGuYqf4/hqdefault.jpg",
   "published": "2026-11-17T21:00:33Z",
   "youtube": "H1GCsGuYqf4"
+ },
+ "https://www.youtube.com/shorts/H4G4OmHRJzA": {
+  "game_id": "401873146",
+  "game_time": "Q1 7:18",
+  "play_key": "401873146:401873146343",
+  "played_at": "2026-12-27T18:12:24Z",
+  "poster": "https://i.ytimg.com/vi/H4G4OmHRJzA/hqdefault.jpg",
+  "published": "2026-12-27T18:24:35Z",
+  "youtube": "H4G4OmHRJzA"
  },
  "https://www.youtube.com/shorts/H5Cr98aSjzQ": {
   "game_id": "401873049",
@@ -9486,6 +9509,11 @@
   "poster": "https://i.ytimg.com/vi/JtNw6mUcZ9o/hqdefault.jpg",
   "published": "2026-10-25T19:18:54Z",
   "youtube": "JtNw6mUcZ9o"
+ },
+ "https://www.youtube.com/shorts/JwzkwfSeWUk": {
+  "poster": "https://i.ytimg.com/vi/JwzkwfSeWUk/hqdefault.jpg",
+  "published": "2026-12-27T19:05:04Z",
+  "youtube": "JwzkwfSeWUk"
  },
  "https://www.youtube.com/shorts/Jz319a4-1Zc": {
   "game_id": "401873024",
@@ -14113,6 +14141,15 @@
   "poster": "https://i.ytimg.com/vi/vNi4ilnsTi0/hqdefault.jpg",
   "published": "2026-11-03T23:00:22Z",
   "youtube": "vNi4ilnsTi0"
+ },
+ "https://www.youtube.com/shorts/vOIouQQri9Y": {
+  "game_id": "401873146",
+  "game_time": "Q2 1:03",
+  "play_key": "401873146:4018731461713",
+  "played_at": "2026-12-27T19:12:42Z",
+  "poster": "https://i.ytimg.com/vi/vOIouQQri9Y/hqdefault.jpg",
+  "published": "2026-12-27T19:24:30Z",
+  "youtube": "vOIouQQri9Y"
  },
  "https://www.youtube.com/shorts/vO_JtOBob3s": {
   "poster": "https://i.ytimg.com/vi/vO_JtOBob3s/hqdefault.jpg",
@@ -26143,6 +26180,15 @@
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2129729912768503808/img/lRXi6wCp6Mq-lxii.jpg",
   "published": "2026-12-07T00:11:09Z",
   "video": "https://video.twimg.com/amplify_video/2129729912768503808/vid/avc1/1920x1080/z5mHXCusNtrj2UbO.mp4"
+ },
+ "https://x.com/Panthers/status/2137262216785096731": {
+  "game_id": "401873144",
+  "game_time": "Q2 8:01",
+  "play_key": "401873144:4018731441425",
+  "played_at": "2026-12-27T18:58:02Z",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2137262027672281091/img/RHj3XR8vXC8JjC8-.jpg",
+  "published": "2026-12-27T18:59:55Z",
+  "video": "https://video.twimg.com/amplify_video/2137262027672281091/vid/avc1/1920x1080/aV4BqEou8j-LsshU.mp4"
  },
  "https://x.com/Patriots/status/2106795030249873650": {
   "game_id": "401872971",

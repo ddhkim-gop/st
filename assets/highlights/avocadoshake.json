@@ -4,6 +4,27 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://www.youtube.com/shorts/F_9NeWgKYEs",
+      "player": "Ollie Gordon II",
+      "meta": "RB \u00b7 MIA",
+      "date": "2026-12-27",
+      "author": "MiamiDolphins",
+      "text": "Ollie for 6\ufe0f\u20e3 | \ud83d\udcfa: @NFLonFOX",
+      "verified": true,
+      "faves": 12,
+      "secs": 29,
+      "game_id": "401873150",
+      "game_time": "Q2 10:27",
+      "play_key": "401873150:4018731501258",
+      "played_at": "2026-12-27T18:49:26Z",
+      "poster": "https://i.ytimg.com/vi/F_9NeWgKYEs/hqdefault.jpg",
+      "published": "2026-12-27T19:06:32Z",
+      "youtube": "F_9NeWgKYEs",
+      "author_name": "Miami Dolphins",
+      "avatar": "",
+      "author_verified": true
+    },
+    {
       "url": "https://www.espn.com/video/clip/_/id/50887980/kirk-cousins-plows-minnesota-td",
       "player": "Kirk Cousins",
       "meta": "QB \u00b7 MIN",
