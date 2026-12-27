@@ -6795,6 +6795,26 @@
   "published": "2026-12-27T00:35:02Z",
   "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/35587e89-49a2-424d-b231-a42a8fb8054c/35587e89-49a2-424d-b231-a42a8fb8054c.mp4"
  },
+ "https://www.espn.com/video/clip/_/id/50887980/kirk-cousins-plows-minnesota-td": {
+  "espn_game": "401873147",
+  "game_id": "401873147",
+  "game_time": "Q1 7:33",
+  "play_key": "401873147:401873147362",
+  "played_at": "2026-12-27T01:19:30Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1226/5b05edceba984fe683a50929fdcc08451236/5b05edceba984fe683a50929fdcc08451236.jpg",
+  "published": "2026-12-27T01:30:11Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/5b05edce-ba98-4fe6-83a5-0929fdcc0845/5b05edce-ba98-4fe6-83a5-0929fdcc0845.mp4"
+ },
+ "https://www.espn.com/video/clip/_/id/50888192/justin-jefferson-reaches-1000-yards-seventh-straight-season": {
+  "espn_game": "401873147",
+  "game_id": "401873147",
+  "game_time": "Q2 3:31",
+  "play_key": "401873147:4018731471548",
+  "played_at": "2026-12-27T02:07:17Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/b73b8564-0481-4d4b-b76c-1997c341d4d5/b73b8564-0481-4d4b-b76c-1997c341d4d5.jpg",
+  "published": "2026-12-27T02:06:17Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/b73b8564-0481-4d4b-b76c-1997c341d4d5/b73b8564-0481-4d4b-b76c-1997c341d4d5.mp4"
+ },
  "https://www.youtube.com/shorts/-9mLHMkLMRw": {
   "poster": "https://i.ytimg.com/vi/-9mLHMkLMRw/hqdefault.jpg",
   "published": "2026-09-21T18:33:52Z",
@@ -9905,6 +9925,11 @@
   "published": "2026-12-06T23:23:41Z",
   "youtube": "OXTUQa1KEhE"
  },
+ "https://www.youtube.com/shorts/OYloAu7TTjA": {
+  "poster": "https://i.ytimg.com/vi/OYloAu7TTjA/hqdefault.jpg",
+  "published": "2026-12-27T00:50:53Z",
+  "youtube": "OYloAu7TTjA"
+ },
  "https://www.youtube.com/shorts/O_j_Lz5pbGQ": {
   "game_id": "401873115",
   "game_time": "Q3 11:48",
@@ -11252,6 +11277,11 @@
   "poster": "https://i.ytimg.com/vi/Zn6xoZ13nUc/hqdefault.jpg",
   "published": "2026-11-22T17:42:02Z",
   "youtube": "Zn6xoZ13nUc"
+ },
+ "https://www.youtube.com/shorts/ZnwafNQ9BWU": {
+  "poster": "https://i.ytimg.com/vi/ZnwafNQ9BWU/hqdefault.jpg",
+  "published": "2026-12-27T00:37:48Z",
+  "youtube": "ZnwafNQ9BWU"
  },
  "https://www.youtube.com/shorts/ZoPNFrO5iRk": {
   "poster": "https://i.ytimg.com/vi/ZoPNFrO5iRk/hqdefault.jpg",
@@ -13744,6 +13774,15 @@
   "poster": "https://i.ytimg.com/vi/t2ka7TnVIlk/hqdefault.jpg",
   "published": "2026-12-16T21:36:17Z",
   "youtube": "t2ka7TnVIlk"
+ },
+ "https://www.youtube.com/shorts/tBNhe74-HEQ": {
+  "game_id": "401873147",
+  "game_time": "Q1 7:33",
+  "play_key": "401873147:401873147362",
+  "played_at": "2026-12-27T01:19:30Z",
+  "poster": "https://i.ytimg.com/vi/tBNhe74-HEQ/hqdefault.jpg",
+  "published": "2026-12-27T01:27:27Z",
+  "youtube": "tBNhe74-HEQ"
  },
  "https://www.youtube.com/shorts/tG2vvAoUo04": {
   "game_id": "401873115",
@@ -24795,6 +24834,15 @@
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2136995498813014016/img/g-nVlDZTBPr1y3Fx.jpg",
   "published": "2026-12-27T01:21:43Z",
   "video": "https://video.twimg.com/amplify_video/2136995498813014016/vid/avc1/1920x1080/MpAToq8iWJcHvW4a.mp4"
+ },
+ "https://x.com/NFL/status/2137004663434334298": {
+  "game_id": "401873147",
+  "game_time": "Q2 8:10",
+  "play_key": "401873147:4018731471265",
+  "played_at": "2026-12-27T01:54:47Z",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2137004431023681537/img/Oxy6ig0mYb7dbGMN.jpg",
+  "published": "2026-12-27T01:56:30Z",
+  "video": "https://video.twimg.com/amplify_video/2137004431023681537/vid/avc1/1920x1080/c9pi-88nkdf7Mq-b.mp4"
  },
  "https://x.com/NFLBrasil/status/2093514185812431184": {
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2093514163834269696/img/j7GWyppCmf8GOls3.jpg?name=orig",
