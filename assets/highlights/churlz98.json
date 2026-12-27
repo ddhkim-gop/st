@@ -4,6 +4,27 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://x.com/Chiefs/status/2137322306212950476",
+      "player": "Josh Downs",
+      "meta": "WR \u00b7 KC",
+      "date": "2026-12-27",
+      "author": "Chiefs",
+      "text": "FIRST DOWNS!! @JoshDowns",
+      "verified": true,
+      "faves": 671,
+      "secs": 28,
+      "game_id": "401873153",
+      "game_time": "Q3 11:55",
+      "play_key": "401873153:4018731532060",
+      "played_at": "2026-12-27T22:57:08Z",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2137322128147976192/img/Rki4xqsWiwnN88bY.jpg",
+      "published": "2026-12-27T22:58:41Z",
+      "video": "https://video.twimg.com/amplify_video/2137322128147976192/vid/avc1/1920x1080/gKoDFFpoj9BQSmUh.mp4",
+      "author_name": "Kansas City Chiefs",
+      "avatar": "https://pbs.twimg.com/profile_images/2007106813859184640/FWg8XWsT_normal.jpg",
+      "author_verified": true
+    },
+    {
       "url": "https://x.com/NFL/status/2137310717162447190",
       "player": "Brock Purdy",
       "meta": "QB \u00b7 SF",

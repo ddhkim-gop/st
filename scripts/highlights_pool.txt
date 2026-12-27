@@ -1109,6 +1109,8 @@ https://x.com/Chiefs/status/2128695222096072992
 https://x.com/Chiefs/status/2128696529322139856
 https://x.com/Chiefs/status/2135188990663794750
 https://x.com/Chiefs/status/2135194801582612617
+https://x.com/Chiefs/status/2137322306212950476
+https://x.com/Chiefs/status/2137323334442299540
 https://x.com/Colts/status/2106756950566355249
 https://x.com/Colts/status/2106766647734292611
 https://x.com/Colts/status/2134733783345631607
@@ -1680,6 +1682,7 @@ https://x.com/Titans/status/2129259511353352486
 https://x.com/Titans/status/2129638695552634959
 https://x.com/Titans/status/2129653256603287660
 https://x.com/Titans/status/2129677552394317988
+https://x.com/Titans/status/2137306289743257909
 https://x.com/TristanThomasTV/status/2095748772588314625
 https://x.com/UnderdogNFL/status/2094869543046795763
 https://x.com/UnderdogNFL/status/2095628236919021595
