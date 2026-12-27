@@ -6953,6 +6953,16 @@
   "published": "2026-12-27T20:23:10Z",
   "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/8d238a29-69b1-42ad-9d0f-df554376b777/8d238a29-69b1-42ad-9d0f-df554376b777.mp4"
  },
+ "https://www.espn.com/video/clip/_/id/50894143/shedeur-sanders-hits-denzel-boston-5-yard-td-pass": {
+  "espn_game": "401873149",
+  "game_id": "401873149",
+  "game_time": "Q4 2:12",
+  "play_key": "401873149:4018731493861",
+  "played_at": "2026-12-27T20:46:22Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/f7ac8e38-83d0-4b15-8ca8-af9ef6182d31/f7ac8e38-83d0-4b15-8ca8-af9ef6182d31.jpg",
+  "published": "2026-12-27T21:03:11Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/f7ac8e38-83d0-4b15-8ca8-af9ef6182d31/f7ac8e38-83d0-4b15-8ca8-af9ef6182d31.mp4"
+ },
  "https://www.espn.com/video/clip/_/id/50894242/bryce-young-finds-jalen-coker-4th-td-extend-carolina-lead": {
   "espn_game": "401873144",
   "game_id": "401873144",
@@ -11838,6 +11848,11 @@
   "published": "2026-10-18T19:10:41Z",
   "youtube": "bZt3N2gG61k"
  },
+ "https://www.youtube.com/shorts/b_-kSRU9Lao": {
+  "poster": "https://i.ytimg.com/vi/b_-kSRU9Lao/hqdefault.jpg",
+  "published": "2026-12-27T22:02:06Z",
+  "youtube": "b_-kSRU9Lao"
+ },
  "https://www.youtube.com/shorts/bqoMNyqGRY8": {
   "game_id": "401873046",
   "game_time": "Q2 4:28",
@@ -13260,6 +13275,15 @@
   "poster": "https://i.ytimg.com/vi/mniUk9UCYhQ/hqdefault.jpg",
   "published": "2026-11-18T18:00:19Z",
   "youtube": "mniUk9UCYhQ"
+ },
+ "https://www.youtube.com/shorts/my89-A-0Eqw": {
+  "game_id": "401873152",
+  "game_time": "Q2 11:36",
+  "play_key": "401873152:4018731521089",
+  "played_at": "2026-12-27T21:48:03Z",
+  "poster": "https://i.ytimg.com/vi/my89-A-0Eqw/hqdefault.jpg",
+  "published": "2026-12-27T22:00:05Z",
+  "youtube": "my89-A-0Eqw"
  },
  "https://www.youtube.com/shorts/mzPit1U9boM": {
   "poster": "https://i.ytimg.com/vi/mzPit1U9boM/hqdefault.jpg",
@@ -25336,6 +25360,33 @@
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2137292357167120384/img/twCqpThO7KiMIU19.jpg",
   "published": "2026-12-27T21:00:04Z",
   "video": "https://video.twimg.com/amplify_video/2137292357167120384/vid/avc1/1920x1080/M6MUC7W_mxiSc16T.mp4"
+ },
+ "https://x.com/NFL/status/2137304240729293255": {
+  "game_id": "401873152",
+  "game_time": "Q2 11:36",
+  "play_key": "401873152:4018731521089",
+  "played_at": "2026-12-27T21:48:03Z",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2137304037427171328/img/nC9kzUdLOJp0axcd.jpg",
+  "published": "2026-12-27T21:46:54Z",
+  "video": "https://video.twimg.com/amplify_video/2137304037427171328/vid/avc1/1920x1080/AV3DlsZu0W2EqlcS.mp4"
+ },
+ "https://x.com/NFL/status/2137304789293961325": {
+  "game_id": "401873152",
+  "game_time": "Q2 11:36",
+  "play_key": "401873152:4018731521089",
+  "played_at": "2026-12-27T21:48:03Z",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2137304627897040896/img/z84nxvwIiEwrs6jO.jpg",
+  "published": "2026-12-27T21:49:05Z",
+  "video": "https://video.twimg.com/amplify_video/2137304627897040896/vid/avc1/1920x1080/GlMTNh5rhsi2XIyM.mp4"
+ },
+ "https://x.com/NFL/status/2137310717162447190": {
+  "game_id": "401873153",
+  "game_time": "Q2 8:58",
+  "play_key": "401873153:4018731531292",
+  "played_at": "2026-12-27T22:13:48Z",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2137310623495315457/img/rwzH40y6p4sf9ChV.jpg",
+  "published": "2026-12-27T22:12:38Z",
+  "video": "https://video.twimg.com/amplify_video/2137310623495315457/vid/avc1/1920x1080/iqvuUSW0oDJbQsEm.mp4"
  },
  "https://x.com/NFLBrasil/status/2093514185812431184": {
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2093514163834269696/img/j7GWyppCmf8GOls3.jpg?name=orig",
