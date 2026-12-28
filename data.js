@@ -15559,7 +15559,7 @@ window.__STATIC_DATA__ = {
         {
           "name": "Jauan Jennings",
           "position": "WR",
-          "team": null
+          "team": "WAS"
         }
       ],
       "faab": 0,
@@ -15970,7 +15970,7 @@ window.__STATIC_DATA__ = {
         {
           "name": "Jauan Jennings",
           "position": "WR",
-          "team": null
+          "team": "WAS"
         }
       ],
       "dropped": [
