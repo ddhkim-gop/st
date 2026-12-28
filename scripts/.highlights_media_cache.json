@@ -8104,6 +8104,11 @@
   "published": "2026-11-14T18:04:55Z",
   "youtube": "8h5nj4uqzfI"
  },
+ "https://www.youtube.com/shorts/8kK_wkOCLsg": {
+  "poster": "https://i.ytimg.com/vi/8kK_wkOCLsg/hqdefault.jpg",
+  "published": "2026-12-28T02:12:03Z",
+  "youtube": "8kK_wkOCLsg"
+ },
  "https://www.youtube.com/shorts/8kgz3_b1bCM": {
   "poster": "https://i.ytimg.com/vi/8kgz3_b1bCM/hqdefault.jpg",
   "published": "2026-11-23T02:07:46Z",
@@ -11314,6 +11319,15 @@
   "published": "2026-11-29T18:00:30Z",
   "youtube": "XmmQmPoU2UE"
  },
+ "https://www.youtube.com/shorts/XoUbZRAEe0M": {
+  "game_id": "401873154",
+  "game_time": "Q2 0:23",
+  "play_key": "401873154:4018731542222",
+  "played_at": "2026-12-28T02:50:58Z",
+  "poster": "https://i.ytimg.com/vi/XoUbZRAEe0M/hqdefault.jpg",
+  "published": "2026-12-28T02:57:57Z",
+  "youtube": "XoUbZRAEe0M"
+ },
  "https://www.youtube.com/shorts/Xr4mmMQN7y0": {
   "game_id": "401873077",
   "game_time": "Q1 1:13",
@@ -11742,6 +11756,15 @@
   "poster": "https://i.ytimg.com/vi/aGJgO5iqZPM/hqdefault.jpg",
   "published": "2026-11-01T23:11:14Z",
   "youtube": "aGJgO5iqZPM"
+ },
+ "https://www.youtube.com/shorts/aJMpO5VsmQc": {
+  "game_id": "401873154",
+  "game_time": "Q2 6:50",
+  "play_key": "401873154:4018731541632",
+  "played_at": "2026-12-28T02:27:48Z",
+  "poster": "https://i.ytimg.com/vi/aJMpO5VsmQc/hqdefault.jpg",
+  "published": "2026-12-28T02:34:18Z",
+  "youtube": "aJMpO5VsmQc"
  },
  "https://www.youtube.com/shorts/aM3pnyrSDNU": {
   "poster": "https://i.ytimg.com/vi/aM3pnyrSDNU/hqdefault.jpg",
@@ -14118,6 +14141,15 @@
   "poster": "https://i.ytimg.com/vi/tQGa4zq4o54/hqdefault.jpg",
   "published": "2026-11-18T18:03:11Z",
   "youtube": "tQGa4zq4o54"
+ },
+ "https://www.youtube.com/shorts/tYTryFM79vA": {
+  "game_id": "401873152",
+  "game_time": "Q4 4:38",
+  "play_key": "401873152:4018731523896",
+  "played_at": "2026-12-27T23:44:59Z",
+  "poster": "https://i.ytimg.com/vi/tYTryFM79vA/hqdefault.jpg",
+  "published": "2026-12-27T23:57:13Z",
+  "youtube": "tYTryFM79vA"
  },
  "https://www.youtube.com/shorts/tauaYAVbtOI": {
   "game_id": "401873129",
