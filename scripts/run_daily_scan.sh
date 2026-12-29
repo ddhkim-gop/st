@@ -12,7 +12,6 @@ REPO="$(cd "$(dirname "$0")/.." && pwd)"
 LOG="$HOME/Library/Logs/fantasy-football/st-scan.log"
 mkdir -p "$(dirname "$LOG")"
 cd "$REPO" || exit 1
-echo "--- $(date '+%Y-%m-%d %H:%M:%S') st scan ---" >> "$LOG"
 
 # One run at a time across all four leagues and the game-day refresher
 # (gameday.py holds the lock itself and sets FF_LOCK_HELD for its runners).
@@ -28,6 +27,9 @@ if [ -z "${FF_LOCK_HELD:-}" ]; then
   done
   trap 'rmdir "$LOCK" 2>/dev/null' EXIT
 fi
+# After the lock: health.py reads from the last header, so a run still waiting
+# for its turn must not look like one that did nothing.
+echo "--- $(date '+%Y-%m-%d %H:%M:%S') st scan ---" >> "$LOG"
 
 # A pull --rebase that dies midway (files changed underneath it, or the run was
 # killed) leaves a detached HEAD, and the check below then blocked every run -
