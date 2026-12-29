@@ -1,6 +1,6 @@
 {
   "team": "justinlau3",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -303,27 +303,6 @@
       "author_verified": true
     },
     {
-      "url": "https://www.youtube.com/shorts/Hx1KpWA8byM",
-      "player": "Justin Jefferson",
-      "meta": "WR \u00b7 MIN",
-      "date": "2026-12-21",
-      "author": "Vikings",
-      "text": "JUSTIN JEFFERSON PRIMETIME TOUCHDOWN \u203c\ufe0f | \ud83d\udcfa: SNF on NBC",
-      "verified": true,
-      "faves": 81,
-      "secs": 13,
-      "game_id": "401873138",
-      "game_time": "Q4 14:08",
-      "play_key": "401873138:4018731383087",
-      "played_at": "2026-12-21T03:38:26Z",
-      "poster": "https://i.ytimg.com/vi/Hx1KpWA8byM/hqdefault.jpg",
-      "published": "2026-12-21T03:37:14Z",
-      "youtube": "Hx1KpWA8byM",
-      "author_name": "Minnesota Vikings",
-      "avatar": "https://pbs.twimg.com/profile_images/2135511697766969344/M_5VjxT5_normal.jpg",
-      "author_verified": true
-    },
-    {
       "url": "https://www.espn.com/video/clip/_/id/50879925/kyle-monangai-injures-knee-late-leg-grab-zaire-franklin",
       "player": "Kyle Monangai",
       "meta": "RB \u00b7 CHI",
@@ -368,23 +347,6 @@
       "youtube": "HxQbNulOFOM",
       "author_name": "Minnesota Vikings",
       "avatar": "https://pbs.twimg.com/profile_images/2135511697766969344/M_5VjxT5_normal.jpg",
-      "author_verified": true
-    },
-    {
-      "url": "https://www.youtube.com/shorts/kNz5yZe04ME",
-      "player": "Harold Fannin Jr.",
-      "meta": "TE \u00b7 CLE",
-      "date": "2026-12-21",
-      "author": "Browns",
-      "text": "an absolute DAWG\ud83d\ude24 #ProBowlVote x Harold Fannin Jr watch more highlights on clevelandbrowns.com",
-      "verified": false,
-      "faves": 370,
-      "secs": 124,
-      "poster": "https://i.ytimg.com/vi/kNz5yZe04ME/hqdefault.jpg",
-      "published": "2026-12-21T19:30:01Z",
-      "youtube": "kNz5yZe04ME",
-      "author_name": "Cleveland Browns",
-      "avatar": "",
       "author_verified": true
     }
   ]

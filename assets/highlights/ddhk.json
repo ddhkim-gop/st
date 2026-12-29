@@ -1,6 +1,6 @@
 {
   "team": "ddhk",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -28,7 +28,7 @@
       "meta": "RB \u00b7 NYJ",
       "date": "2026-12-27",
       "author": "ESPN",
-      "text": "Live on CBS: Braelon Allen punches it in the end zone",
+      "text": "Braelon Allen punches it in the end zone",
       "verified": true,
       "faves": 0,
       "secs": 0,
