@@ -35058,5 +35058,5 @@ window.__STATIC_DATA__ = {
     "Tyrone Tracy Jr.": "11655"
   },
   "player_values": {},
-  "finished_week": 15
+  "finished_week": 16
 };
