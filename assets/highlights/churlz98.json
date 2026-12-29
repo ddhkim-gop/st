@@ -4,6 +4,25 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://www.espn.com/video/clip/_/id/50905703/jameson-williams-big-catch-sets-jahmyr-gibbs-td",
+      "player": "Jameson Williams",
+      "meta": "WR \u00b7 DET",
+      "date": "2026-12-29",
+      "author": "ESPN",
+      "text": "Jameson Williams' big-time catch sets up a Jahmyr Gibbs TD",
+      "verified": true,
+      "faves": 0,
+      "secs": 0,
+      "espn_game": "401873155",
+      "game_id": "401873155",
+      "game_time": "Q2 11:19",
+      "play_key": "401873155:4018731551181",
+      "played_at": "2026-12-29T02:01:40Z",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1228/ss_20261228_210745484_38089231275/ss_20261228_210745484_38089231275.jpg",
+      "published": "2026-12-29T02:07:44Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1228/ss_20261228_210745484_3808923/ss_20261228_210745484_3808923.mp4"
+    },
+    {
       "url": "https://x.com/NFL/status/2137331508990095790",
       "player": "Brock Purdy",
       "meta": "QB \u00b7 SF",
