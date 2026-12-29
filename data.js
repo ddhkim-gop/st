@@ -7500,7 +7500,7 @@ window.__STATIC_DATA__ = {
           "weight": "240",
           "years_exp": 9,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 456
         },
         {
@@ -7716,7 +7716,7 @@ window.__STATIC_DATA__ = {
           "weight": "219",
           "years_exp": 2,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 224
         },
         {
@@ -8262,7 +8262,7 @@ window.__STATIC_DATA__ = {
           "weight": "202",
           "years_exp": 5,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 7
         },
         {
@@ -9039,7 +9039,7 @@ window.__STATIC_DATA__ = {
           "weight": "202",
           "years_exp": 3,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 1
         },
         {
@@ -15559,7 +15559,7 @@ window.__STATIC_DATA__ = {
         {
           "name": "Jauan Jennings",
           "position": "WR",
-          "team": null
+          "team": "WAS"
         }
       ],
       "faab": 0,
@@ -15970,7 +15970,7 @@ window.__STATIC_DATA__ = {
         {
           "name": "Jauan Jennings",
           "position": "WR",
-          "team": null
+          "team": "WAS"
         }
       ],
       "dropped": [
