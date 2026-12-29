@@ -7121,11 +7121,17 @@
   "game_time": "Q2 0:20",
   "play_key": "401873155:4018731551985",
   "played_at": "2026-12-29T02:36:33Z",
-  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1228/ss_20261228_214403655_3808979/ss_20261228_214403655_3808979.jpg",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1228/ss_20261228_214403655_38089791333/ss_20261228_214403655_38089791333.jpg",
   "published": "2026-12-29T02:44:02Z",
   "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1228/ss_20261228_214403655_3808979/ss_20261228_214403655_3808979.mp4"
  },
  "https://www.espn.com/video/clip/_/id/50905913/jj-mccarthy-takes-huge-hit-going-fourth-down": {
+  "espn_game": "401873155",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1228/ss_20261228_214651100_38089921320/ss_20261228_214651100_38089921320.jpg",
+  "published": "2026-12-29T02:46:50Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1228/ss_20261228_214651100_3808992/ss_20261228_214651100_3808992.mp4"
+ },
+ "https://www.espn.com/video/clip/_/id/50905913/jj-mccarthy-takes-huge-hit-trying-take-goal-line": {
   "espn_game": "401873155",
   "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1228/ss_20261228_214651100_38089921320/ss_20261228_214651100_38089921320.jpg",
   "published": "2026-12-29T02:46:50Z",
@@ -17714,6 +17720,15 @@
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2132232673305231360/img/MkTU7GdCHl0sP56-.jpg",
   "published": "2026-12-13T21:56:39Z",
   "video": "https://video.twimg.com/amplify_video/2132232673305231360/vid/avc1/1920x1080/A6t1vHwFvq2B89QG.mp4"
+ },
+ "https://x.com/Giants/status/2137755233899942146": {
+  "game_id": "401873155",
+  "game_time": "Q4 14:53",
+  "play_key": "401873155:4018731553086",
+  "played_at": "2026-12-29T03:35:34Z",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2137754667232694272/img/PBP58CAR-TDpwcb6.jpg",
+  "published": "2026-12-29T03:38:59Z",
+  "video": "https://video.twimg.com/amplify_video/2137754667232694272/vid/avc1/1920x1080/b2mtMIQugJaQ43wd.mp4"
  },
  "https://x.com/GlennMariniWANE/status/2095690941180907962": {
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2095690121387622401/img/a_sulFXxwsJLlZRi.jpg?name=orig",
