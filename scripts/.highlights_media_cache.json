@@ -7137,6 +7137,16 @@
   "published": "2026-12-29T02:46:50Z",
   "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1228/ss_20261228_214651100_3808992/ss_20261228_214651100_3808992.mp4"
  },
+ "https://www.espn.com/video/clip/_/id/50906327/jj-mccarthy-finds-isaiah-likely-wide-open-giants-td": {
+  "espn_game": "401873155",
+  "game_id": "401873155",
+  "game_time": "Q4 14:53",
+  "play_key": "401873155:4018731553086",
+  "played_at": "2026-12-29T03:35:34Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1228/ss_20261228_224214114_38091001372/ss_20261228_224214114_38091001372.jpg",
+  "published": "2026-12-29T03:42:13Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1228/ss_20261228_224214114_3809100/ss_20261228_224214114_3809100.mp4"
+ },
  "https://www.youtube.com/shorts/-9mLHMkLMRw": {
   "poster": "https://i.ytimg.com/vi/-9mLHMkLMRw/hqdefault.jpg",
   "published": "2026-09-21T18:33:52Z",
@@ -7387,6 +7397,15 @@
   "poster": "https://i.ytimg.com/vi/12MQhEkhI3M/hqdefault.jpg",
   "published": "2026-09-28T20:07:42Z",
   "youtube": "12MQhEkhI3M"
+ },
+ "https://www.youtube.com/shorts/19yjfoJpd1A": {
+  "game_id": "401873155",
+  "game_time": "Q4 14:53",
+  "play_key": "401873155:4018731553086",
+  "played_at": "2026-12-29T03:35:34Z",
+  "poster": "https://i.ytimg.com/vi/19yjfoJpd1A/hqdefault.jpg",
+  "published": "2026-12-29T03:49:09Z",
+  "youtube": "19yjfoJpd1A"
  },
  "https://www.youtube.com/shorts/1IhMhommchI": {
   "game_id": "401873068",
@@ -26950,6 +26969,29 @@
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2137659614800105472/img/kQO722P1H9UIa9yM.jpg",
   "published": "2026-12-28T21:20:14Z",
   "video": "https://video.twimg.com/amplify_video/2137659614800105472/vid/avc1/1080x1920/xjehrw0bkKl4PBJk.mp4"
+ },
+ "https://x.com/NFLonFOX/status/2137732069170225239": {
+  "game_id": "401873155",
+  "game_time": "Q2 11:19",
+  "play_key": "401873155:4018731551181",
+  "played_at": "2026-12-29T02:01:40Z",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2137730870073282560/img/Hh7mYHVtSoyFMeUM.jpg",
+  "published": "2026-12-29T02:06:57Z",
+  "video": "https://video.twimg.com/amplify_video/2137730870073282560/vid/avc1/1920x1080/JmlM5UPwjmNndAQd.mp4"
+ },
+ "https://x.com/NFLonFOX/status/2137738499440963919": {
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2137738163959541760/img/L-g5B3TPYyDhK8g8.jpg",
+  "published": "2026-12-29T02:32:30Z",
+  "video": "https://video.twimg.com/amplify_video/2137738163959541760/vid/avc1/1920x1080/r7CxqCUBXcNNjuOQ.mp4"
+ },
+ "https://x.com/NFLonFOX/status/2137755381455880609": {
+  "game_id": "401873155",
+  "game_time": "Q4 14:53",
+  "play_key": "401873155:4018731553086",
+  "played_at": "2026-12-29T03:35:34Z",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2137754516653330432/img/mCSGIVbSzSjrI0s9.jpg",
+  "published": "2026-12-29T03:39:35Z",
+  "video": "https://video.twimg.com/amplify_video/2137754516653330432/vid/avc1/1920x1080/QX2r9HL1E54LyDY6.mp4"
  },
  "https://x.com/NFLonPrime/status/2090544447800946897": {
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2090544419824947200/img/IAqeOOBA6vJxNq06.jpg?name=orig",
