@@ -1,6 +1,6 @@
 {
   "team": "churlz98",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -162,25 +162,6 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1225/3f36778871994e48aa700acb4000484a1161/3f36778871994e48aa700acb4000484a1161.jpg",
       "published": "2026-12-26T00:11:26Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1226/3f367788-7199-4e48-aa70-0acb4000484a/3f367788-7199-4e48-aa70-0acb4000484a.mp4"
-    },
-    {
-      "url": "https://www.espn.com/video/clip/_/id/50854725/tommy-devito-td-pass-hunter-henry-wins-patriots",
-      "player": "Hunter Henry",
-      "meta": "TE \u00b7 NE",
-      "date": "2026-12-22",
-      "author": "ESPN",
-      "text": "Tommy DeVito's TD pass to Hunter Henry wins it for Patriots",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873139",
-      "game_id": "401873139",
-      "game_time": "Q4 0:08",
-      "play_key": "401873139:4018731394374",
-      "played_at": "2026-12-22T04:17:50Z",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1221/ss_20261221_232135362_38028781414/ss_20261221_232135362_38028781414.jpg",
-      "published": "2026-12-22T04:21:34Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1221/ss_20261221_232135362_3802878/ss_20261221_232135362_3802878.mp4"
     },
     {
       "url": "https://x.com/NFL/status/2137289875544302006",

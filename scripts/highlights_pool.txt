@@ -787,6 +787,7 @@ https://www.youtube.com/shorts/0Kc6nRU_KTk
 https://www.youtube.com/shorts/0PJGvJzlsoY
 https://www.youtube.com/shorts/0jfMRO7UtC8
 https://www.youtube.com/shorts/19yjfoJpd1A
+https://www.youtube.com/shorts/1NxQMiBmvPM
 https://www.youtube.com/shorts/1gWhMbfqwaY
 https://www.youtube.com/shorts/1qmVS9R-qVQ
 https://www.youtube.com/shorts/1rCPVmBkz0w
@@ -813,7 +814,6 @@ https://www.youtube.com/shorts/9Goup2vFAY0
 https://www.youtube.com/shorts/9U1iCC1pEuA
 https://www.youtube.com/shorts/9yKIEEH83wg
 https://www.youtube.com/shorts/A6mQgI6VPdk
-https://www.youtube.com/shorts/AHJBLVRyAEI
 https://www.youtube.com/shorts/ANOb5knikpA
 https://www.youtube.com/shorts/A_-hr6hsZeQ
 https://www.youtube.com/shorts/BWMvCJzsSVg
@@ -842,7 +842,6 @@ https://www.youtube.com/shorts/IAPwxuAc8xM
 https://www.youtube.com/shorts/IG-d47I-4WQ
 https://www.youtube.com/shorts/IRjtKBXCBl0
 https://www.youtube.com/shorts/J35lpjRH-bM
-https://www.youtube.com/shorts/Jll2lAc8AwM
 https://www.youtube.com/shorts/JwzkwfSeWUk
 https://www.youtube.com/shorts/L0Jhl6a_7kg
 https://www.youtube.com/shorts/LUqPURj65pw
@@ -858,7 +857,7 @@ https://www.youtube.com/shorts/OYloAu7TTjA
 https://www.youtube.com/shorts/OqaZo6Sxzuk
 https://www.youtube.com/shorts/Ou-jctPkKv8
 https://www.youtube.com/shorts/P-nzNoVNp9s
-https://www.youtube.com/shorts/PIi1MjaSJmw
+https://www.youtube.com/shorts/PyprejlG3PQ
 https://www.youtube.com/shorts/QDmtab_DQoE
 https://www.youtube.com/shorts/QSyZ7n5HQ50
 https://www.youtube.com/shorts/QW32umpZe6Y
@@ -947,7 +946,6 @@ https://www.youtube.com/shorts/heBfEmBqVJw
 https://www.youtube.com/shorts/iBnRzh9xADc
 https://www.youtube.com/shorts/jabPWFLgyEQ
 https://www.youtube.com/shorts/jpKIkCmlEQc
-https://www.youtube.com/shorts/kNz5yZe04ME
 https://www.youtube.com/shorts/kOpGf9e_AIE
 https://www.youtube.com/shorts/kmdzDL0KqnA
 https://www.youtube.com/shorts/lZTGkib6kBc
@@ -964,7 +962,6 @@ https://www.youtube.com/shorts/n0DIqVMU1ZE
 https://www.youtube.com/shorts/n2cW1PUeIrg
 https://www.youtube.com/shorts/n3dVnAz0oB8
 https://www.youtube.com/shorts/n9Dz1qPuB6Y
-https://www.youtube.com/shorts/nIXTuK5PKQA
 https://www.youtube.com/shorts/oM7Dodw0GBs
 https://www.youtube.com/shorts/oQLTul-gyXA
 https://www.youtube.com/shorts/oWLJRu40mM8
@@ -980,6 +977,7 @@ https://www.youtube.com/shorts/qgGnjcosRYM
 https://www.youtube.com/shorts/rZK2zYip9GY
 https://www.youtube.com/shorts/sg6k2QHYsOU
 https://www.youtube.com/shorts/tBNhe74-HEQ
+https://www.youtube.com/shorts/tE3q0WdSjZo
 https://www.youtube.com/shorts/tI0d1QAMh94
 https://www.youtube.com/shorts/tPiO8SqRcnY
 https://www.youtube.com/shorts/tYTryFM79vA
@@ -1335,11 +1333,6 @@ https://x.com/NFL/status/2130110139357397157
 https://x.com/NFL/status/2130112415769710986
 https://x.com/NFL/status/2130121844867187185
 https://x.com/NFL/status/2130129673996968226
-https://x.com/NFL/status/2135154373210599715
-https://x.com/NFL/status/2135188770379174279
-https://x.com/NFL/status/2135194257719972238
-https://x.com/NFL/status/2135228666758246878
-https://x.com/NFL/status/2135234787577332093
 https://x.com/NFL/status/2136250424428757025
 https://x.com/NFL/status/2136263636851265797
 https://x.com/NFL/status/2136281754323546294
@@ -1526,7 +1519,6 @@ https://x.com/Patriots/status/2106805476864213145
 https://x.com/Patriots/status/2106821007151452454
 https://x.com/Patriots/status/2129700240282341841
 https://x.com/Patriots/status/2129700522479308970
-https://x.com/Patriots/status/2135228471487975764
 https://x.com/Philouimette_/status/2098217922950783404
 https://x.com/RCBTweets/status/2095858475142390244
 https://x.com/RamsNFL/status/2106811657834115420
