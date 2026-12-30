@@ -7003,6 +7003,21 @@ window.__STATIC_DATA__ = {
           "search_rank": 135
         },
         {
+          "player_id": "11579",
+          "espn_id": null,
+          "name": "Audric Estime",
+          "position": "RB",
+          "team": "NO",
+          "birth_date": "2003-09-06",
+          "college": "Notre Dame",
+          "height": "71",
+          "weight": "227",
+          "years_exp": 2,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 190
+        },
+        {
           "player_id": "11628",
           "espn_id": null,
           "name": "Marvin Harrison Jr.",
@@ -7016,6 +7031,21 @@ window.__STATIC_DATA__ = {
           "status": "Active",
           "injury_status": null,
           "search_rank": 73
+        },
+        {
+          "player_id": "13281",
+          "espn_id": null,
+          "name": "Jordyn Tyson",
+          "position": "WR",
+          "team": "NO",
+          "birth_date": "2004-08-12",
+          "college": "Arizona State",
+          "height": "74",
+          "weight": "200",
+          "years_exp": 0,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 62
         },
         {
           "player_id": "13337",
@@ -7061,6 +7091,21 @@ window.__STATIC_DATA__ = {
           "status": "Active",
           "injury_status": null,
           "search_rank": 615
+        },
+        {
+          "player_id": "2306",
+          "espn_id": 2969939,
+          "name": "Jameis Winston",
+          "position": "QB",
+          "team": "NYG",
+          "birth_date": "1994-01-06",
+          "college": "Florida State",
+          "height": "76",
+          "weight": "231",
+          "years_exp": 11,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 468
         },
         {
           "player_id": "4983",
@@ -7168,21 +7213,6 @@ window.__STATIC_DATA__ = {
           "search_rank": 58
         },
         {
-          "player_id": "7694",
-          "espn_id": null,
-          "name": "Tommy Tremble",
-          "position": "TE",
-          "team": "CAR",
-          "birth_date": "2000-06-02",
-          "college": "Notre Dame",
-          "height": "76",
-          "weight": "247",
-          "years_exp": 5,
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 597
-        },
-        {
           "player_id": "8131",
           "espn_id": null,
           "name": "Isaiah Likely",
@@ -7243,21 +7273,6 @@ window.__STATIC_DATA__ = {
           "search_rank": 19
         },
         {
-          "player_id": "8154",
-          "espn_id": null,
-          "name": "Brian Robinson Jr.",
-          "position": "RB",
-          "team": "ATL",
-          "birth_date": "1999-03-22",
-          "college": "Alabama",
-          "height": "73",
-          "weight": "225",
-          "years_exp": 4,
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 80
-        },
-        {
           "player_id": "8155",
           "espn_id": null,
           "name": "Breece Hall",
@@ -7271,21 +7286,6 @@ window.__STATIC_DATA__ = {
           "status": "Active",
           "injury_status": null,
           "search_rank": 27
-        },
-        {
-          "player_id": "9229",
-          "espn_id": null,
-          "name": "Anthony Richardson Sr.",
-          "position": "QB",
-          "team": "IND",
-          "birth_date": "2002-05-22",
-          "college": "Florida",
-          "height": "76",
-          "weight": "244",
-          "years_exp": 3,
-          "status": "Active",
-          "injury_status": "Questionable",
-          "search_rank": 473
         },
         {
           "player_id": "9506",
@@ -7303,11 +7303,11 @@ window.__STATIC_DATA__ = {
           "search_rank": 155
         },
         {
-          "player_id": "HOU",
+          "player_id": "BUF",
           "espn_id": null,
-          "name": "Houston Texans",
+          "name": "Buffalo Bills",
           "position": "DEF",
-          "team": "HOU",
+          "team": "BUF",
           "birth_date": null,
           "college": null,
           "height": null,
@@ -10064,6 +10064,118 @@ window.__STATIC_DATA__ = {
     }
   ],
   "transactions": [
+    {
+      "season": "2026",
+      "week": 17,
+      "created": "Dec 30, 2026 • 12:29 AM PT",
+      "transaction_id": "1443917925286187008",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "ddhk"
+      ],
+      "added": [
+        {
+          "name": "Jordyn Tyson",
+          "position": "WR",
+          "team": "NO"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Brian Robinson Jr.",
+          "position": "RB",
+          "team": "ATL"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 17,
+      "created": "Dec 30, 2026 • 12:28 AM PT",
+      "transaction_id": "1443917736165007360",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "ddhk"
+      ],
+      "added": [
+        {
+          "name": "Jameis Winston",
+          "position": "QB",
+          "team": "NYG"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Anthony Richardson Sr.",
+          "position": "QB",
+          "team": "IND"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 17,
+      "created": "Dec 30, 2026 • 12:27 AM PT",
+      "transaction_id": "1443917309033840640",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "ddhk"
+      ],
+      "added": [
+        {
+          "name": "Buffalo Bills",
+          "position": "DEF",
+          "team": "BUF"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Houston Texans",
+          "position": "DEF",
+          "team": "HOU"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 17,
+      "created": "Dec 30, 2026 • 12:26 AM PT",
+      "transaction_id": "1443917215203069952",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "ddhk"
+      ],
+      "added": [
+        {
+          "name": "Audric Estime",
+          "position": "RB",
+          "team": "NO"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Tommy Tremble",
+          "position": "TE",
+          "team": "CAR"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
     {
       "season": "2026",
       "week": 16,
@@ -35113,7 +35225,9 @@ window.__STATIC_DATA__ = {
     "Konata Mumpfield": "12718",
     "Tyrone Tracy Jr.": "11655",
     "Savion Williams": "12482",
-    "Demarcus Robinson": "3286"
+    "Demarcus Robinson": "3286",
+    "Audric Estime": "11579",
+    "Jameis Winston": "2306"
   },
   "player_values": {},
   "finished_week": 16
