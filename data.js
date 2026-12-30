@@ -8758,21 +8758,6 @@ window.__STATIC_DATA__ = {
       "roster_id": 6,
       "players": [
         {
-          "player_id": "11564",
-          "espn_id": null,
-          "name": "Drake Maye",
-          "position": "QB",
-          "team": "NE",
-          "birth_date": "2002-08-30",
-          "college": "North Carolina",
-          "height": "76",
-          "weight": "225",
-          "years_exp": 2,
-          "status": "Active",
-          "injury_status": "Out",
-          "search_rank": 11
-        },
-        {
           "player_id": "11584",
           "espn_id": null,
           "name": "Bucky Irving",
@@ -8818,6 +8803,21 @@ window.__STATIC_DATA__ = {
           "search_rank": 260
         },
         {
+          "player_id": "12482",
+          "espn_id": null,
+          "name": "Savion Williams",
+          "position": "WR",
+          "team": "GB",
+          "birth_date": "2001-11-22",
+          "college": "TCU",
+          "height": "76",
+          "weight": "222",
+          "years_exp": 1,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 679
+        },
+        {
           "player_id": "12495",
           "espn_id": null,
           "name": "Ollie Gordon II",
@@ -8831,21 +8831,6 @@ window.__STATIC_DATA__ = {
           "status": "Active",
           "injury_status": null,
           "search_rank": 385
-        },
-        {
-          "player_id": "12499",
-          "espn_id": null,
-          "name": "Elic Ayomanor",
-          "position": "WR",
-          "team": "TEN",
-          "birth_date": "2003-06-03",
-          "college": "Stanford",
-          "height": "74",
-          "weight": "206",
-          "years_exp": 1,
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 185
         },
         {
           "player_id": "12502",
@@ -8936,6 +8921,21 @@ window.__STATIC_DATA__ = {
           "status": "Active",
           "injury_status": null,
           "search_rank": 199
+        },
+        {
+          "player_id": "3286",
+          "espn_id": 3043116,
+          "name": "Demarcus Robinson",
+          "position": "WR",
+          "team": "SF",
+          "birth_date": "1994-09-21",
+          "college": "Florida",
+          "height": "73",
+          "weight": "202",
+          "years_exp": 10,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 679
         },
         {
           "player_id": "3294",
@@ -10064,6 +10064,62 @@ window.__STATIC_DATA__ = {
     }
   ],
   "transactions": [
+    {
+      "season": "2026",
+      "week": 16,
+      "created": "Dec 29, 2026 • 8:01 PM PT",
+      "transaction_id": "1443850369212887040",
+      "type": "waiver",
+      "status": "complete",
+      "teams": [
+        "avocadoshake"
+      ],
+      "added": [
+        {
+          "name": "Demarcus Robinson",
+          "position": "WR",
+          "team": "SF"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Elic Ayomanor",
+          "position": "WR",
+          "team": "TEN"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": "Your waiver claim was processed successfully!"
+    },
+    {
+      "season": "2026",
+      "week": 16,
+      "created": "Dec 29, 2026 • 7:57 PM PT",
+      "transaction_id": "1443849394334994432",
+      "type": "waiver",
+      "status": "complete",
+      "teams": [
+        "avocadoshake"
+      ],
+      "added": [
+        {
+          "name": "Savion Williams",
+          "position": "WR",
+          "team": "GB"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Drake Maye",
+          "position": "QB",
+          "team": "NE"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": "Your waiver claim was processed successfully!"
+    },
     {
       "season": "2026",
       "week": 16,
@@ -35055,7 +35111,9 @@ window.__STATIC_DATA__ = {
     "Xavier Hutchinson": "10218",
     "Chris Rodriguez Jr.": "10219",
     "Konata Mumpfield": "12718",
-    "Tyrone Tracy Jr.": "11655"
+    "Tyrone Tracy Jr.": "11655",
+    "Savion Williams": "12482",
+    "Demarcus Robinson": "3286"
   },
   "player_values": {},
   "finished_week": 16
