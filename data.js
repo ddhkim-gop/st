@@ -8758,21 +8758,6 @@ window.__STATIC_DATA__ = {
       "roster_id": 6,
       "players": [
         {
-          "player_id": "11584",
-          "espn_id": null,
-          "name": "Bucky Irving",
-          "position": "RB",
-          "team": "TB",
-          "birth_date": "2002-08-19",
-          "college": "Oregon",
-          "height": "70",
-          "weight": "195",
-          "years_exp": 2,
-          "status": "Active",
-          "injury_status": "Out",
-          "search_rank": 32
-        },
-        {
           "player_id": "11604",
           "espn_id": null,
           "name": "Brock Bowers",
@@ -8891,6 +8876,21 @@ window.__STATIC_DATA__ = {
           "status": "Active",
           "injury_status": null,
           "search_rank": 116
+        },
+        {
+          "player_id": "12533",
+          "espn_id": null,
+          "name": "Jacory Croskey-Merritt",
+          "position": "RB",
+          "team": "WAS",
+          "birth_date": "2001-04-12",
+          "college": "Arizona",
+          "height": "71",
+          "weight": "208",
+          "years_exp": 1,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 95
         },
         {
           "player_id": "13287",
@@ -10064,6 +10064,34 @@ window.__STATIC_DATA__ = {
     }
   ],
   "transactions": [
+    {
+      "season": "2026",
+      "week": 17,
+      "created": "Dec 30, 2026 • 6:14 AM PT",
+      "transaction_id": "1444004715087024128",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "avocadoshake"
+      ],
+      "added": [
+        {
+          "name": "Jacory Croskey-Merritt",
+          "position": "RB",
+          "team": "WAS"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Bucky Irving",
+          "position": "RB",
+          "team": "TB"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
     {
       "season": "2026",
       "week": 17,
