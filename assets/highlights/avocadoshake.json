@@ -1,6 +1,6 @@
 {
   "team": "avocadoshake",
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -168,27 +168,6 @@
       "author_verified": true
     },
     {
-      "url": "https://x.com/Titans/status/2137306289743257909",
-      "player": "Elic Ayomanor",
-      "meta": "WR \u00b7 TEN",
-      "date": "2026-12-27",
-      "author": "Titans",
-      "text": "Cam with a strike to Elic \n\n\ud83d\udcfa: @NFLonFOX",
-      "verified": true,
-      "faves": 202,
-      "secs": 30,
-      "game_id": "401873152",
-      "game_time": "Q2 10:43",
-      "play_key": "401873152:4018731521202",
-      "played_at": "2026-12-27T21:53:39Z",
-      "poster": "https://pbs.twimg.com/amplify_video_thumb/2137306111753486337/img/KSee0lHShiFQa695.jpg",
-      "published": "2026-12-27T21:55:03Z",
-      "video": "https://video.twimg.com/amplify_video/2137306111753486337/vid/avc1/1920x1080/RminFI5YER5Vh1T4.mp4",
-      "author_name": "Tennessee Titans",
-      "avatar": "",
-      "author_verified": true
-    },
-    {
       "url": "https://x.com/NFL/status/2137289259002564866",
       "player": "DK Metcalf",
       "meta": "WR \u00b7 PIT",
@@ -248,6 +227,27 @@
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/ec233915-1dfe-4eb0-a84a-692d882c5e47/ec233915-1dfe-4eb0-a84a-692d882c5e47.mp4"
     },
     {
+      "url": "https://x.com/Commanders/status/2137018203490431464",
+      "player": "Jacory Croskey-Merritt",
+      "meta": "RB \u00b7 WAS",
+      "date": "2026-12-27",
+      "author": "Commanders",
+      "text": "BILL!!!\n\n\ud83d\udcfa\u00a0#WASvsMIN NFL Network",
+      "verified": true,
+      "faves": 436,
+      "secs": 21,
+      "game_id": "401873147",
+      "game_time": "Q3 10:46",
+      "play_key": "401873147:4018731472231",
+      "played_at": "2026-12-27T02:49:13Z",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2137018082488946688/img/XL5KIWprkpWEkq1e.jpg",
+      "published": "2026-12-27T02:50:18Z",
+      "video": "https://video.twimg.com/amplify_video/2137018082488946688/vid/avc1/1920x1080/6sSxp09KkzGtDkA1.mp4",
+      "author_name": "Washington Commanders",
+      "avatar": "",
+      "author_verified": true
+    },
+    {
       "url": "https://www.espn.com/video/clip/_/id/50887980/kirk-cousins-plows-minnesota-td",
       "player": "Kirk Cousins",
       "meta": "QB \u00b7 MIN",
@@ -265,6 +265,27 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1226/5b05edceba984fe683a50929fdcc08451236/5b05edceba984fe683a50929fdcc08451236.jpg",
       "published": "2026-12-27T01:30:11Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/5b05edce-ba98-4fe6-83a5-0929fdcc0845/5b05edce-ba98-4fe6-83a5-0929fdcc0845.mp4"
+    },
+    {
+      "url": "https://x.com/packers/status/2136568778305462604",
+      "player": "Savion Williams",
+      "meta": "WR \u00b7 GB",
+      "date": "2026-12-25",
+      "author": "packers",
+      "text": "LET'S GO!!!\n\n#ProBowlVote | Savion Williams\n\n\ud83d\udcfa: Netflix",
+      "verified": true,
+      "faves": 485,
+      "secs": 13,
+      "game_id": "401873141",
+      "game_time": "Q4 1:16",
+      "play_key": "401873141:4018731414242",
+      "played_at": "2026-12-25T21:03:26Z",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2136568661498339328/img/DdZzUc7muQM0-Tud.jpg",
+      "published": "2026-12-25T21:04:26Z",
+      "video": "https://video.twimg.com/amplify_video/2136568661498339328/vid/avc1/1920x1080/jCyALjuRUFdSS5s9.mp4",
+      "author_name": "Green Bay Packers",
+      "avatar": "https://pbs.twimg.com/profile_images/2132537994246508544/NjWElK-U_normal.jpg",
+      "author_verified": true
     },
     {
       "url": "https://www.espn.com/video/clip/_/id/50876332/tank-bigsby-marches-eagles-rushing-td",
