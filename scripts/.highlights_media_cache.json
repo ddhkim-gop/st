@@ -7147,6 +7147,46 @@
   "published": "2026-12-29T03:42:13Z",
   "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1228/ss_20261228_224214114_3809100/ss_20261228_224214114_3809100.mp4"
  },
+ "https://www.espn.com/video/clip/_/id/50934110/joe-burrow-connects-jamarr-chase-bengals-td": {
+  "espn_game": "401873156",
+  "game_id": "401873156",
+  "game_time": "Q1 6:33",
+  "play_key": "401873156:401873156420",
+  "played_at": "2027-01-01T01:29:44Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1231/80d7e6c4af3f4c0798e0b9b0394b352f1249/80d7e6c4af3f4c0798e0b9b0394b352f1249.jpg",
+  "published": "2027-01-01T01:44:35Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2027/0101/80d7e6c4-af3f-4c07-98e0-b9b0394b352f/80d7e6c4-af3f-4c07-98e0-b9b0394b352f.mp4"
+ },
+ "https://www.espn.com/video/clip/_/id/50934720/derrick-henry-runs-untouched-second-td": {
+  "espn_game": "401873156",
+  "game_id": "401873156",
+  "game_time": "Q2 1:48",
+  "play_key": "401873156:4018731561735",
+  "played_at": "2027-01-01T02:29:01Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1231/805d9081cdfa4ee6af639ffd8de4c05e1430/805d9081cdfa4ee6af639ffd8de4c05e1430.jpg",
+  "published": "2027-01-01T02:40:29Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2027/0101/805d9081-cdfa-4ee6-af63-9ffd8de4c05e/805d9081-cdfa-4ee6-af63-9ffd8de4c05e.mp4"
+ },
+ "https://www.espn.com/video/clip/_/id/50934776/jamarr-chase-ties-his-second-td-bengals": {
+  "espn_game": "401873156",
+  "game_id": "401873156",
+  "game_time": "Q2 0:25",
+  "play_key": "401873156:4018731561954",
+  "played_at": "2027-01-01T02:37:09Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1231/490be1237f304f62935a1037bc086d921432/490be1237f304f62935a1037bc086d921432.jpg",
+  "published": "2027-01-01T02:47:09Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2027/0101/490be123-7f30-4f62-935a-1037bc086d92/490be123-7f30-4f62-935a-1037bc086d92.mp4"
+ },
+ "https://www.espn.com/video/clip/_/id/50935291/jamarr-chase-joe-burrow-team-third-td-tie-game": {
+  "espn_game": "401873156",
+  "game_id": "401873156",
+  "game_time": "Q4 3:00",
+  "play_key": "401873156:4018731563815",
+  "played_at": "2027-01-01T04:03:14Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1231/46e588e1078848ab8b2a57845c2957b31435/46e588e1078848ab8b2a57845c2957b31435.jpg",
+  "published": "2027-01-01T04:16:41Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2027/0101/46e588e1-0788-48ab-8b2a-57845c2957b3/46e588e1-0788-48ab-8b2a-57845c2957b3.mp4"
+ },
  "https://www.youtube.com/shorts/-9mLHMkLMRw": {
   "poster": "https://i.ytimg.com/vi/-9mLHMkLMRw/hqdefault.jpg",
   "published": "2026-09-21T18:33:52Z",
@@ -9027,6 +9067,11 @@
   "poster": "https://i.ytimg.com/vi/Dp4DWfd1-Vo/hqdefault.jpg",
   "published": "2026-12-11T04:58:37Z",
   "youtube": "Dp4DWfd1-Vo"
+ },
+ "https://www.youtube.com/shorts/DwfdtO20CJU": {
+  "poster": "https://i.ytimg.com/vi/DwfdtO20CJU/hqdefault.jpg",
+  "published": "2026-12-31T23:34:12Z",
+  "youtube": "DwfdtO20CJU"
  },
  "https://www.youtube.com/shorts/DyveDd1muUI": {
   "poster": "https://i.ytimg.com/vi/DyveDd1muUI/hqdefault.jpg",
@@ -11841,6 +11886,11 @@
   "poster": "https://i.ytimg.com/vi/_N5mxg3-Mrw/hqdefault.jpg",
   "published": "2026-10-04T19:30:40Z",
   "youtube": "_N5mxg3-Mrw"
+ },
+ "https://www.youtube.com/shorts/_NFm9PdZJi4": {
+  "poster": "https://i.ytimg.com/vi/_NFm9PdZJi4/hqdefault.jpg",
+  "published": "2026-12-31T22:32:13Z",
+  "youtube": "_NFm9PdZJi4"
  },
  "https://www.youtube.com/shorts/_NumSDcTbCA": {
   "poster": "https://i.ytimg.com/vi/_NumSDcTbCA/hqdefault.jpg",
@@ -15232,6 +15282,11 @@
   "poster": "https://i.ytimg.com/vi/zX27JDx4Djk/hqdefault.jpg",
   "published": "2026-09-27T20:47:03Z",
   "youtube": "zX27JDx4Djk"
+ },
+ "https://www.youtube.com/shorts/zYuPsMirlkI": {
+  "poster": "https://i.ytimg.com/vi/zYuPsMirlkI/hqdefault.jpg",
+  "published": "2026-12-31T22:17:20Z",
+  "youtube": "zYuPsMirlkI"
  },
  "https://www.youtube.com/shorts/zZtMWR3QICg": {
   "poster": "https://i.ytimg.com/vi/zZtMWR3QICg/hqdefault.jpg",
@@ -26080,6 +26135,24 @@
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2138819204463947776/img/iEa8hin8vFg2ph2n.jpg",
   "published": "2027-01-01T02:07:41Z",
   "video": "https://video.twimg.com/amplify_video/2138819204463947776/vid/avc1/1920x1080/cR82NLhs5OGkwETN.mp4"
+ },
+ "https://x.com/NFL/status/2138855283363545509": {
+  "game_id": "401873156",
+  "game_time": "Q5 7:07",
+  "play_key": "401873156:4018731564502",
+  "played_at": "2027-01-01T04:31:32Z",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2138855175389679617/img/h7BUojPZR6vmlElk.jpg",
+  "published": "2027-01-01T04:30:12Z",
+  "video": "https://video.twimg.com/amplify_video/2138855175389679617/vid/avc1/1920x1080/g6kB0gUwpYvAAliR.mp4"
+ },
+ "https://x.com/NFL/status/2138856250045841872": {
+  "game_id": "401873156",
+  "game_time": "Q5 7:07",
+  "play_key": "401873156:4018731564502",
+  "played_at": "2027-01-01T04:31:32Z",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2138855798197694465/img/BA-Z2gojQXzCxYH5.jpg",
+  "published": "2027-01-01T04:34:02Z",
+  "video": "https://video.twimg.com/amplify_video/2138855798197694465/vid/avc1/1920x1080/jkfNDB6G405aKJBy.mp4"
  },
  "https://x.com/NFLBrasil/status/2093514185812431184": {
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2093514163834269696/img/j7GWyppCmf8GOls3.jpg?name=orig",
