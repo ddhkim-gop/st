@@ -785,6 +785,7 @@ https://www.espn.com/video/clip/_/id/50934110/joe-burrow-connects-jamarr-chase-b
 https://www.espn.com/video/clip/_/id/50934720/derrick-henry-runs-untouched-second-td
 https://www.espn.com/video/clip/_/id/50934776/jamarr-chase-ties-his-second-td-bengals
 https://www.espn.com/video/clip/_/id/50935291/jamarr-chase-joe-burrow-team-third-td-tie-game
+https://www.espn.com/video/clip/_/id/50935487/joe-burrow-finds-andrei-iosivas-go-ahead-td-ot
 https://www.youtube.com/shorts/-Prt969WqGo
 https://www.youtube.com/shorts/0Kc6nRU_KTk
 https://www.youtube.com/shorts/0PJGvJzlsoY
@@ -798,6 +799,7 @@ https://www.youtube.com/shorts/1rCPVmBkz0w
 https://www.youtube.com/shorts/2QvtJzOosng
 https://www.youtube.com/shorts/2XMBDo61dm4
 https://www.youtube.com/shorts/2bg0NwRbZgA
+https://www.youtube.com/shorts/2fCulx7sIT0
 https://www.youtube.com/shorts/2yWk5Or6g8A
 https://www.youtube.com/shorts/3KQT59cjQ4c
 https://www.youtube.com/shorts/45JmDgjnNhk
@@ -812,7 +814,6 @@ https://www.youtube.com/shorts/97Lw88ezOU8
 https://www.youtube.com/shorts/98FNigNXulw
 https://www.youtube.com/shorts/9BwBVEgZ1aw
 https://www.youtube.com/shorts/9Goup2vFAY0
-https://www.youtube.com/shorts/9U1iCC1pEuA
 https://www.youtube.com/shorts/9yKIEEH83wg
 https://www.youtube.com/shorts/A6mQgI6VPdk
 https://www.youtube.com/shorts/ANOb5knikpA
@@ -890,11 +891,9 @@ https://www.youtube.com/shorts/Vfc4wBFVGlA
 https://www.youtube.com/shorts/W6AtfrtiHuc
 https://www.youtube.com/shorts/W8gQQSo0yps
 https://www.youtube.com/shorts/WL7vIN09Cps
-https://www.youtube.com/shorts/WmfZKORdZMY
 https://www.youtube.com/shorts/X_dbYtfbEmw
 https://www.youtube.com/shorts/XoUbZRAEe0M
 https://www.youtube.com/shorts/XzSqqWE3OfM
-https://www.youtube.com/shorts/Y678R_uLOIc
 https://www.youtube.com/shorts/Y7sFLyQXYxE
 https://www.youtube.com/shorts/YL5vydEZ2PQ
 https://www.youtube.com/shorts/YqsAbT6MQg4
@@ -925,7 +924,6 @@ https://www.youtube.com/shorts/cKw584gM4Vo
 https://www.youtube.com/shorts/ckz1XjbvBYk
 https://www.youtube.com/shorts/czmmx9T0LGg
 https://www.youtube.com/shorts/d0pzWhk6Tzk
-https://www.youtube.com/shorts/d0rOUCKJLa0
 https://www.youtube.com/shorts/d5pJV4RQp9I
 https://www.youtube.com/shorts/dMiOXxseF0k
 https://www.youtube.com/shorts/dmfTnfHs5A4
@@ -980,6 +978,7 @@ https://www.youtube.com/shorts/qAU-g88R5H4
 https://www.youtube.com/shorts/qSt1l0nBBfM
 https://www.youtube.com/shorts/qbGeiIjJhYI
 https://www.youtube.com/shorts/rZK2zYip9GY
+https://www.youtube.com/shorts/sLLOi8rJRWE
 https://www.youtube.com/shorts/sg6k2QHYsOU
 https://www.youtube.com/shorts/tBNhe74-HEQ
 https://www.youtube.com/shorts/tE3q0WdSjZo
@@ -1103,7 +1102,6 @@ https://x.com/Eagles/status/2129695758433849816
 https://x.com/Eagles/status/2129698653472465293
 https://x.com/Eagles/status/2129701847472689203
 https://x.com/Eagles/status/2129714459744899485
-https://x.com/Eagles/status/2136281859646464422
 https://x.com/FFPhinest/status/2095346301269357032
 https://x.com/FantasyInjuryT/status/2099242235669708959
 https://x.com/FantasyPros/status/2095905904549867837
@@ -1135,8 +1133,6 @@ https://x.com/HoustonTexans/status/2106794028498817525
 https://x.com/HoustonTexans/status/2106819840832868434
 https://x.com/HoustonTexans/status/2106835381911974100
 https://x.com/HoustonTexans/status/2129775135833866470
-https://x.com/HoustonTexans/status/2136274677458768286
-https://x.com/HoustonTexans/status/2136313010914263210
 https://x.com/JDurham_FBall/status/2098220723357597783
 https://x.com/JFowlerESPN/status/2096039707217953172
 https://x.com/JFowlerESPN/status/2096041783343894722
@@ -1343,11 +1339,6 @@ https://x.com/NFL/status/2130110139357397157
 https://x.com/NFL/status/2130112415769710986
 https://x.com/NFL/status/2130121844867187185
 https://x.com/NFL/status/2130129673996968226
-https://x.com/NFL/status/2136250424428757025
-https://x.com/NFL/status/2136263636851265797
-https://x.com/NFL/status/2136281754323546294
-https://x.com/NFL/status/2136297274347290895
-https://x.com/NFL/status/2136311274502041933
 https://x.com/NFL/status/2136532328797163824
 https://x.com/NFL/status/2136534573479542868
 https://x.com/NFL/status/2136552979062739245

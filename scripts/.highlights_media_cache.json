@@ -7187,6 +7187,16 @@
   "published": "2027-01-01T04:16:41Z",
   "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2027/0101/46e588e1-0788-48ab-8b2a-57845c2957b3/46e588e1-0788-48ab-8b2a-57845c2957b3.mp4"
  },
+ "https://www.espn.com/video/clip/_/id/50935487/joe-burrow-finds-andrei-iosivas-go-ahead-td-ot": {
+  "espn_game": "401873156",
+  "game_id": "401873156",
+  "game_time": "Q5 7:07",
+  "play_key": "401873156:4018731564502",
+  "played_at": "2027-01-01T04:31:32Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1231/3ac6b02397db43ce82562df75dd82a971438/3ac6b02397db43ce82562df75dd82a971438.jpg",
+  "published": "2027-01-01T04:47:00Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2027/0101/3ac6b023-97db-43ce-8256-2df75dd82a97/3ac6b023-97db-43ce-8256-2df75dd82a97.mp4"
+ },
  "https://www.youtube.com/shorts/-9mLHMkLMRw": {
   "poster": "https://i.ytimg.com/vi/-9mLHMkLMRw/hqdefault.jpg",
   "published": "2026-09-21T18:33:52Z",
@@ -7637,6 +7647,11 @@
   "poster": "https://i.ytimg.com/vi/2eKuhjS3KIs/hqdefault.jpg",
   "published": "2026-12-20T21:49:15Z",
   "youtube": "2eKuhjS3KIs"
+ },
+ "https://www.youtube.com/shorts/2fCulx7sIT0": {
+  "poster": "https://i.ytimg.com/vi/2fCulx7sIT0/hqdefault.jpg",
+  "published": "2027-01-01T20:01:32Z",
+  "youtube": "2fCulx7sIT0"
  },
  "https://www.youtube.com/shorts/2hba04UdbpE": {
   "poster": "https://i.ytimg.com/vi/2hba04UdbpE/hqdefault.jpg",
@@ -14373,6 +14388,11 @@
   "poster": "https://i.ytimg.com/vi/sFaVxKy9yqI/hqdefault.jpg",
   "published": "2026-11-20T20:35:30Z",
   "youtube": "sFaVxKy9yqI"
+ },
+ "https://www.youtube.com/shorts/sLLOi8rJRWE": {
+  "poster": "https://i.ytimg.com/vi/sLLOi8rJRWE/hqdefault.jpg",
+  "published": "2027-01-01T22:00:31Z",
+  "youtube": "sLLOi8rJRWE"
  },
  "https://www.youtube.com/shorts/sVab8XDQERo": {
   "poster": "https://i.ytimg.com/vi/sVab8XDQERo/hqdefault.jpg",

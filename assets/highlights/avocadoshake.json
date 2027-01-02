@@ -1,6 +1,6 @@
 {
   "team": "avocadoshake",
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -265,46 +265,6 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1226/5b05edceba984fe683a50929fdcc08451236/5b05edceba984fe683a50929fdcc08451236.jpg",
       "published": "2026-12-27T01:30:11Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/5b05edce-ba98-4fe6-83a5-0929fdcc0845/5b05edce-ba98-4fe6-83a5-0929fdcc0845.mp4"
-    },
-    {
-      "url": "https://x.com/packers/status/2136568778305462604",
-      "player": "Savion Williams",
-      "meta": "WR \u00b7 GB",
-      "date": "2026-12-25",
-      "author": "packers",
-      "text": "LET'S GO!!!\n\n#ProBowlVote | Savion Williams\n\n\ud83d\udcfa: Netflix",
-      "verified": true,
-      "faves": 485,
-      "secs": 13,
-      "game_id": "401873141",
-      "game_time": "Q4 1:16",
-      "play_key": "401873141:4018731414242",
-      "played_at": "2026-12-25T21:03:26Z",
-      "poster": "https://pbs.twimg.com/amplify_video_thumb/2136568661498339328/img/DdZzUc7muQM0-Tud.jpg",
-      "published": "2026-12-25T21:04:26Z",
-      "video": "https://video.twimg.com/amplify_video/2136568661498339328/vid/avc1/1920x1080/jCyALjuRUFdSS5s9.mp4",
-      "author_name": "Green Bay Packers",
-      "avatar": "https://pbs.twimg.com/profile_images/2132537994246508544/NjWElK-U_normal.jpg",
-      "author_verified": true
-    },
-    {
-      "url": "https://www.espn.com/video/clip/_/id/50876332/tank-bigsby-marches-eagles-rushing-td",
-      "player": "Tank Bigsby",
-      "meta": "RB \u00b7 PHI",
-      "date": "2026-12-25",
-      "author": "ESPN",
-      "text": "Tank Bigsby marches in for an Eagles rushing TD",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873140",
-      "game_id": "401873140",
-      "game_time": "Q2 8:36",
-      "play_key": "401873140:4018731401270",
-      "played_at": "2026-12-25T02:03:03Z",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1224/f03b334f8dcb4311a6965bd27b142f531419/f03b334f8dcb4311a6965bd27b142f531419.jpg",
-      "published": "2026-12-25T02:11:16Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1225/f03b334f-8dcb-4311-a696-5bd27b142f53/f03b334f-8dcb-4311-a696-5bd27b142f53.mp4"
     },
     {
       "url": "https://x.com/NFL/status/2137286654901796961",
